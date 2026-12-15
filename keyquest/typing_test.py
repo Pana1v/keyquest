@@ -9,6 +9,7 @@ The clock starts on the first key. Time levels end when the clock runs out; word
 import random
 import time
 
+from keyquest import fingers
 from keyquest.sims import base
 
 WORDS = """the be of and a to in he have it that for they with as not on she at by this we you do but from or which one
@@ -170,9 +171,20 @@ class TypingTest:
         out[top - 2] = [(" " * left, "fg"), (status, "accent" if self.started else "dim")]
         for n, line in enumerate(shown):
             out[top + n * 2] = [(" " * left, "fg")] + self._draw_line(line)
+        if self.ended is None:
+            key, finger = self._next_key()
+            out[top + 6] = [(" " * left, "fg"), ("Next  ", "dim"), (key, "accent"), ("  ·  ", "dim"), (finger, "fg")]
         hint = "Esc restarts the test." if self.started else "The clock starts with your first key."
-        out[top + 7] = [(" " * left, "fg"), (hint, "dim")]
+        out[top + 8] = [(" " * left, "fg"), (hint, "dim")]
         return [base.pad(r, cols) for r in out]
+
+    def _next_key(self):
+        """The key to type next and the finger for it, e.g. ('w', 'L ring')."""
+        word, typed = self.words[len(self.typed) - 1], self.typed[-1]
+        if len(typed) >= len(word):
+            return "Space", fingers.step_fingers("space")[0]
+        ch = word[len(typed)]
+        return ch, fingers.step_fingers(ch)[0] or "?"
 
     def _status(self):
         if self.started is None:

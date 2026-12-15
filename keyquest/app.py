@@ -59,6 +59,7 @@ def load_state():
         part = data.get(k)
         part = part if isinstance(part, dict) else {}
         state[k] = {key: v for key, v in part.items() if isinstance(v, int) and not isinstance(v, bool)}
+    state["guide"] = data["guide"] if isinstance(data.get("guide"), bool) else True
     return state
 
 
@@ -138,7 +139,7 @@ def css():
     .path {{ color: {p['text3']}; }}
     .star {{ color: {p['accent']}; }}
     .star.empty {{ color: {p['text3']}; }}
-    .total {{ font-weight: 700; }}
+    .total {{ font-weight: 800; font-size: 1.25em; }}
     .goal {{ font-weight: 800; font-size: 1.35em; }}
     .keycap {{ font-family: "JetBrains Mono"; padding: 2px 8px; border-radius: 6px; background-color: {p['card']};
                border: 1px solid {p['text3']}; border-bottom-width: 3px; color: {p['text']}; }}
@@ -146,6 +147,8 @@ def css():
     .keycap.dead {{ border-color: {p['red']}; }}
     .keysep {{ color: {p['text2']}; }}
     .finger {{ color: {p['text2']}; }}
+    .meter-label {{ font-weight: 700; font-size: 1.1em; }}
+    .next {{ padding: 8px 12px; border-radius: 8px; background-color: {p['card']}; }}
     .which {{ padding: 10px 14px; border-radius: 8px; background-color: {p['card']}; border: 1px solid {p['text3']}; }}
     .result {{ padding: 28px 36px; border-radius: 14px; background-color: {p['card']}; border: 1px solid {p['text3']}; }}
     .result-title {{ font-weight: 800; font-size: 2em; }}
@@ -263,12 +266,14 @@ class Window(Gtk.ApplicationWindow):
         self.title = Gtk.Label(label="keyquest", css_classes=["title"], ellipsize=3, width_chars=12, max_width_chars=90)
         bar.set_title_widget(self.title)
 
-        self.total = Gtk.Label(css_classes=["total"])
+        self.total = Gtk.Label(css_classes=["total"], margin_start=16)
+        total_star = Gtk.Image(icon_name="starred-symbolic", css_classes=["star"], pixel_size=20)
         weak = Gtk.Button(label="Practise weakest")
         weak.set_tooltip_text("Play the level whose keys you know least")
         weak.connect("clicked", lambda *_: self._practise_weakest())
         bar.pack_end(weak)
         bar.pack_end(self.total)
+        bar.pack_end(total_star)
         return bar
 
     # ---- map ----
@@ -361,7 +366,7 @@ class Window(Gtk.ApplicationWindow):
             ms = self._missions(tool)
             got += sum(self._stars(m) for m in ms)
             total += len(ms) * MAX_STARS
-        self.total.set_label(f"{got} / {total} stars")
+        self.total.set_label(f"{got} / {total}")
 
     def _show_map(self):
         self.sim = None
@@ -378,21 +383,27 @@ class Window(Gtk.ApplicationWindow):
         text = Gtk.Box(orientation=Gtk.Orientation.VERTICAL, spacing=2, hexpand=True)
         text.append(self.goal)
         text.append(self.why)
+        self.next_row = Gtk.Box(spacing=10, margin_top=8, css_classes=["next"])
+        text.append(self.next_row)
 
         self.meter = Gtk.LevelBar(min_value=0, max_value=1, width_request=160)
         for name in ("low", "high", "full"):  # theme offsets colour the bar yellow below par
             self.meter.remove_offset_value(name)
-        self.meter_label = Gtk.Label(css_classes=["numeric", "dim-label"])
+        self.meter_label = Gtk.Label(css_classes=["numeric", "meter-label"])
         self.meter_box = Gtk.Box(orientation=Gtk.Orientation.VERTICAL, spacing=4, valign=Gtk.Align.CENTER)
         self.meter_box.append(self.meter)
         self.meter_box.append(self.meter_label)
-        self.hint_btn = Gtk.Button(label="Hint", valign=Gtk.Align.CENTER, tooltip_text="Hint (F7)")
+        self.live_stars = Gtk.Box(valign=Gtk.Align.CENTER, tooltip_text="Stars still possible on this level")
+        self.guide = Gtk.ToggleButton(label="Guide", valign=Gtk.Align.CENTER, active=self.state["guide"],
+                                      tooltip_text="Show the next key and finger as you play. Caps the level at 2 stars")
+        self.guide.connect("toggled", self._on_guide)
+        self.hint_btn = Gtk.Button(label="Hint (F7)", valign=Gtk.Align.CENTER)
         self.hint_btn.connect("clicked", lambda *_: self._hint())
         restart = Gtk.Button(icon_name="view-refresh-symbolic", tooltip_text="Restart level (Shift+F7)",
                              valign=Gtk.Align.CENTER)
         restart.connect("clicked", lambda *_: self._start(self.tool, self.index))
         hud = Gtk.Box(spacing=16)
-        for w in (text, self.meter_box, self.hint_btn, restart):
+        for w in (text, self.live_stars, self.meter_box, self.guide, self.hint_btn, restart):
             hud.append(w)
 
         self.stage = TermStage()
@@ -434,14 +445,14 @@ class Window(Gtk.ApplicationWindow):
             self.km = keys.Keymap(tool, self.table[tool], self.mode)
             self.sim = sims.sim_class(tool)(self.km, m.get("start"))
             self.par = base.chords_for(self.km, base.solution_for(m, self.mode))
-        self.pressed, self.hints, self.done, self.used = [], 0, False, set()
+        self.pressed, self.hints, self.done, self.used, self.guided = [], 0, False, set(), False
 
         count = len(self._missions(tool))
         self.title.set_label(f"{LABELS[tool]}  ·  level {index + 1} of {count}  ·  {m['title']}")
         self.back.set_visible(True)
         self.goal.set_label(m["goal"])
         self.why.set_label(m.get("why", ""))
-        for w in (self.meter_box, self.hint_btn, self.feed):
+        for w in (self.meter_box, self.hint_btn, self.feed, self.live_stars, self.guide, self.next_row):
             w.set_visible(not typing)
         self.keys_note.set_label("Esc restarts  ·  Ctrl+F7 all tools" if typing else
                                  "F7 hint  ·  Shift+F7 restart  ·  Ctrl+F7 all tools")
@@ -449,7 +460,7 @@ class Window(Gtk.ApplicationWindow):
         self.which.set_visible(False)
         self.cheat.set_visible(False)
         self.cheat.remove_all()
-        self.hint_btn.set_label("Hint")
+        self.hint_btn.set_label("Hint (F7)")
         self.hint_btn.set_sensitive(True)
         self.feedback.set_label("")
         self.stage.show(self.sim.render)
@@ -550,12 +561,54 @@ class Window(Gtk.ApplicationWindow):
         else:
             self.meter.remove_css_class("over")
         self.meter_label.set_label(f"{n} of {par} keys" + ("  ·  over par" if n > par else ""))
+        self._refresh_next()
+        clear(self.live_stars)
+        self.live_stars.append(star_row(stars_for(max(n, par), par, self._hints_used()), 30))
 
         clear(self.feed)
         recent = self.pressed[-FEED:]
         for i, (c, kind) in enumerate(recent):
             extra = ["dead"] if kind == "unbound" else ["fresh"] if i == len(recent) - 1 else []
             self.feed.append(keycaps(c, extra))
+
+    def _hints_used(self):
+        """F7 presses, with a guided run counting as one."""
+        return max(self.hints, 1) if self.guided else self.hints
+
+    def _refresh_next(self):
+        """Guide: the next par key and its fingers, while the presses so far follow par."""
+        clear(self.next_row)
+        if not self.guide.get_active() or self.done:
+            self.next_row.set_visible(False)
+            return
+        self.next_row.set_visible(True)
+        n = len(self.pressed)
+        self.next_row.append(Gtk.Label(label="Next", css_classes=["heading"], valign=Gtk.Align.START, margin_top=4))
+        if [c for c, _ in self.pressed] != self.par[:n]:
+            self.next_row.append(Gtk.Label(label="Off the par route. Shift+F7 restarts the level.",
+                                           css_classes=["dim-label"], valign=Gtk.Align.START, margin_top=4))
+            return
+        if n < len(self.par):
+            self.guided = True
+            self.next_row.append(keycaps(self.par[n], hands=True))
+            desc = self._par_desc(n)
+            if desc:
+                self.next_row.append(Gtk.Label(label=desc, css_classes=["dim-label"], valign=Gtk.Align.START,
+                                               margin_top=4))
+
+    def _par_desc(self, n):
+        """What the next par key does, when one taught action owns it."""
+        for a in self.mission.get("teaches", []):
+            if a in self.km.table and self.par[n] in self.km.keys(a):
+                return self.km.table[a]["desc"]
+        return ""
+
+    def _on_guide(self, button):
+        self.state["guide"] = button.get_active()
+        save_state(self.state)
+        if self.stack.get_visible_child_name() == "play" and self.sim is not None and self.tool != "typing":
+            self._refresh()
+        self.stage.grab_focus()
 
     def _finish(self):
         m = self.mission
@@ -569,10 +622,10 @@ class Window(Gtk.ApplicationWindow):
             self.state["wpm"][m["id"]] = best
         else:
             n, par = len(self.pressed), len(self.par)
-            stars = stars_for(n, par, self.hints)
+            stars = stars_for(n, par, self._hints_used())
             self.state["best"][key] = min(n, self.state["best"].get(key, n))
             # Leitner: only actions this run used, and that have a key in this mode, earn credit or lose it.
-            clean = self.hints == 0 and n <= par * 1.5
+            clean = self._hints_used() == 0 and n <= par * 1.5
             for a in m.get("teaches", []):
                 if a not in self.used or a not in self.km.table or not self.km.keys(a):
                     continue
@@ -660,7 +713,7 @@ class Window(Gtk.ApplicationWindow):
                     desc += "  (your binding)"
                 row.append(Gtk.Label(label=desc, xalign=0, css_classes=["dim-label"]))
                 self.cheat.append(row)
-            self.hint_btn.set_label("Show par")
+            self.hint_btn.set_label("Show par (F7)")
         else:
             row = Gtk.Box(spacing=6)
             row.append(Gtk.Label(label="Par", css_classes=["heading"]))
