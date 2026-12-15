@@ -1,0 +1,231 @@
+[
+  {
+    "id": "terminator-zoom-pane",
+    "title": "Zoom a pane, then back",
+    "goal": "The bottom-right pane has a long colcon error. Zoom it to read it, then put the layout back.",
+    "why": "A full-window pane makes a build failure readable without closing the other panes.",
+    "start": {
+      "tabs": [
+        {
+          "side": [
+            "~/rover_ws/src/rover-nav",
+            {
+              "stack": [
+                "~/rover_ws",
+                "~/rover_ws/log"
+              ]
+            }
+          ]
+        }
+      ],
+      "focus": 2
+    },
+    "check": {
+      "zooms": 1,
+      "zoomed": false,
+      "active_at": "bottom-right"
+    },
+    "solution": [
+      "toggle_zoom",
+      "toggle_zoom"
+    ],
+    "teaches": [
+      "toggle_zoom"
+    ]
+  },
+  {
+    "id": "terminator-split-three",
+    "title": "Split into three panes",
+    "goal": "Make an editor pane on the left, a build pane top right, a log pane bottom right, and end in the editor.",
+    "why": "Every colcon session starts with edit, build and log panes side by side.",
+    "start": {
+      "tabs": [
+        "~/rover_ws"
+      ]
+    },
+    "check": {
+      "panes": 3,
+      "layout": "side(pane,stack(pane,pane))",
+      "active_at": "left"
+    },
+    "solution": [
+      "split_vert",
+      "split_horiz",
+      "go_left"
+    ],
+    "teaches": [
+      "split_vert",
+      "split_horiz",
+      "go_left"
+    ]
+  },
+  {
+    "id": "terminator-pane-hop",
+    "title": "Hop to the log pane",
+    "goal": "Go from the top-left pane to the bottom-middle one where the Nav2 log runs.",
+    "why": "Moving by direction keeps your hands on the keys while you watch a launch and a bag side by side.",
+    "start": {
+      "tabs": [
+        {
+          "side": [
+            {
+              "stack": [
+                "~/rover_ws/src/rover-nav",
+                "~/rover_ws"
+              ]
+            },
+            {
+              "side": [
+                {
+                  "stack": [
+                    "~/bags",
+                    "~/rover_ws/log"
+                  ]
+                },
+                {
+                  "stack": [
+                    "~/nav2_planner",
+                    "~/rover_ws/install"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "focus": 0
+    },
+    "check": {
+      "active_at": "bottom"
+    },
+    "solution": [
+      "go_right",
+      "go_down"
+    ],
+    "teaches": [
+      "go_down",
+      "go_right",
+      "go_left",
+      "go_up"
+    ]
+  },
+  {
+    "id": "terminator-open-tabs",
+    "title": "Open tabs, return to the first",
+    "goal": "Open two more tabs for the bag and the worktree, then come back to the first tab.",
+    "why": "One tab per worktree keeps fix/odom-drift builds apart from dev.",
+    "start": {
+      "tabs": [
+        "~/rover_ws"
+      ]
+    },
+    "check": {
+      "tabs": 3,
+      "tab": 1
+    },
+    "solution": {
+      "mine": [
+        "new_tab",
+        "new_tab",
+        "switch_to_tab_1"
+      ],
+      "stock": [
+        "new_tab",
+        "new_tab",
+        "next_tab"
+      ]
+    },
+    "teaches": [
+      "new_tab",
+      "switch_to_tab_1",
+      "next_tab"
+    ]
+  },
+  {
+    "id": "terminator-tab-jump",
+    "title": "Jump to the fourth tab",
+    "goal": "Five tabs are open. Get to the fourth one.",
+    "why": "A direct tab key reaches any tab at once instead of paging past the rest.",
+    "start": {
+      "tabs": [
+        "~/rover_ws",
+        "~/rover_ws_wt/fix-odom-drift",
+        "~/bags",
+        "~/rover_ws/src/rover-nav",
+        "~/nav2_planner"
+      ]
+    },
+    "check": {
+      "tab": 4
+    },
+    "solution": {
+      "mine": [
+        "switch_to_tab_4"
+      ],
+      "stock": [
+        "prev_tab",
+        "prev_tab"
+      ]
+    },
+    "teaches": [
+      "switch_to_tab_4",
+      "prev_tab",
+      "next_tab"
+    ]
+  },
+  {
+    "id": "terminator-broadcast",
+    "title": "Run one command in every pane",
+    "goal": "Source install/setup.bash in all three panes at once, then stop broadcasting.",
+    "why": "After a colcon build every pane on the robot needs the new overlay sourced.",
+    "start": {
+      "tabs": [
+        {
+          "side": [
+            "~/rover_ws",
+            {
+              "stack": [
+                "~/rover_ws",
+                "~/rover_ws"
+              ]
+            }
+          ]
+        }
+      ],
+      "focus": 0
+    },
+    "check": {
+      "all_ran": "source install/setup.bash",
+      "fanned": true,
+      "sending": "off"
+    },
+    "solution": {
+      "mine": [
+        "broadcast_all",
+        {
+          "type": "source install/setup.bash"
+        },
+        {
+          "keys": "Return"
+        },
+        "broadcast_off"
+      ],
+      "stock": [
+        "group_all",
+        {
+          "type": "source install/setup.bash"
+        },
+        {
+          "keys": "Return"
+        },
+        "ungroup_all"
+      ]
+    },
+    "teaches": [
+      "broadcast_all",
+      "broadcast_off",
+      "group_all",
+      "ungroup_all"
+    ]
+  }
+]

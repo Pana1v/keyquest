@@ -1,0 +1,54 @@
+[
+  {
+    "id": "tmux-new-window",
+    "title": "Open a window, come back",
+    "goal": "Open a second window for a scratch shell, then jump back to the launch window.",
+    "why": "Keeps the nav launch running in window 0 while you try commands elsewhere.",
+    "start": {},
+    "check": {"windows": 2, "window": 0},
+    "solution": [{"keys": "Ctrl+b"}, "prefix.new-window", {"keys": "Ctrl+b"}, "prefix.select-window -t :=0"],
+    "teaches": ["prefix.new-window", "prefix.select-window -t :=0", "prefix.last-window"]
+  },
+  {
+    "id": "tmux-split-right",
+    "title": "Split, then split the right",
+    "goal": "Put two panes side by side, then split the right one into top and bottom.",
+    "why": "Launch on the left, colcon build and a topic echo stacked on the right.",
+    "start": {},
+    "check": {"layout": "h(p,v(p,p))"},
+    "solution": [{"keys": "Ctrl+b"}, "prefix.split-window -h", {"keys": "Ctrl+b"}, "prefix.split-window"],
+    "teaches": ["prefix.split-window -h", "prefix.split-window"]
+  },
+  {
+    "id": "tmux-zoom-left",
+    "title": "Zoom the left pane",
+    "goal": "Move to the launch pane on the left and zoom it to full screen.",
+    "why": "Reading a long Nav2 launch log is easier when the pane takes the whole terminal.",
+    "start": {"layout": ["h", "p", "p"], "active": 1},
+    "check": {"active": 0, "zoomed": true},
+    "solution": [{"keys": "Ctrl+b"}, "prefix.select-pane -L", {"keys": "Ctrl+b"}, "prefix.resize-pane -Z"],
+    "teaches": ["prefix.select-pane -L", "prefix.resize-pane -Z"]
+  },
+  {
+    "id": "tmux-find-error",
+    "title": "Find ERROR in scrollback",
+    "goal": "Search the launch log backwards and stop on the ERROR line.",
+    "why": "Scrolling by hand through a bringup log buries the one line that says why it failed.",
+    "start": {},
+    "check": {"copy_mode": true, "on_error": true, "search": "ERROR", "search_back": true},
+    "solution": [{"keys": "Ctrl+b"}, "prefix.copy-mode",
+                 "copy-mode.command-prompt -i -I \"#{pane_search_string}\" -T search -p \"(search up)\" { send-keys -X search-backward-incremental -- \"%%\" }",
+                 {"type": "ERROR"}, {"keys": "Return"}],
+    "teaches": ["prefix.copy-mode", "copy-mode.command-prompt -i -I \"#{pane_search_string}\" -T search -p \"(search up)\" { send-keys -X search-backward-incremental -- \"%%\" }"]
+  },
+  {
+    "id": "tmux-save-session",
+    "title": "Save the session layout",
+    "goal": "Save the windows and panes so they survive a reboot.",
+    "why": "After a restart one restore brings back the bringup, bag and build layout.",
+    "start": {"layout": ["h", "p", ["v", "p", "p"]], "active": 2},
+    "check": {"saved": true},
+    "solution": {"mine": [{"keys": "Ctrl+b"}, "prefix.resurrect save"]},
+    "teaches": ["prefix.resurrect save", "prefix.resurrect restore"]
+  }
+]

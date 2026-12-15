@@ -1,0 +1,181 @@
+[
+  {
+    "id": "shell-swap-package",
+    "title": "Swap the last argument",
+    "goal": "The build line names nav2_planner but I want rover_bringup. Replace that last word and run it.",
+    "why": "Reusing a long colcon build line with a different package is most of my day in a ROS 2 workspace.",
+    "start": {
+      "cwd": "~/rover_ws",
+      "line": "colcon build --symlink-install --packages-select nav2_planner"
+    },
+    "check": {
+      "last_run": "colcon build --symlink-install --packages-select rover_bringup"
+    },
+    "solution": [
+      "readline.unix-word-rubout",
+      {
+        "type": "rover_bringup"
+      },
+      {
+        "keys": "Return"
+      }
+    ],
+    "teaches": [
+      "readline.unix-word-rubout",
+      "readline.accept-line"
+    ]
+  },
+  {
+    "id": "shell-z-worktree",
+    "title": "Jump to the jazzy worktree",
+    "goal": "Go to the jazzy worktree without typing its path.",
+    "why": "Worktrees live deep under rover_wt, and z reaches them in a few keys from anywhere.",
+    "start": {
+      "cwd": "~/rover_ws"
+    },
+    "check": {
+      "cwd": "~/workspaces/rover_wt/jazzy"
+    },
+    "solution": [
+      {
+        "type": "z j"
+      },
+      {
+        "keys": "Return"
+      }
+    ],
+    "teaches": [
+      "readline.accept-line"
+    ]
+  },
+  {
+    "id": "shell-fix-map-arg",
+    "title": "Fix a word mid-line",
+    "goal": "The launch line says map:=warehouse_b. Change it to warehouse_a without retyping the line.",
+    "why": "Relaunching bringup with another map or flag is a one-word edit in the middle of a long line.",
+    "start": {
+      "cwd": "~/rover_ws",
+      "line": "ros2 launch rover_bringup bringup.launch.py map:=warehouse_b | tee launch.log"
+    },
+    "check": {
+      "line": "ros2 launch rover_bringup bringup.launch.py map:=warehouse_a | tee launch.log"
+    },
+    "solution": [
+      "readline.backward-word",
+      "readline.backward-word",
+      "readline.backward-word",
+      "readline.backward-word",
+      "readline.kill-word",
+      {
+        "type": "a"
+      }
+    ],
+    "teaches": [
+      "readline.backward-word",
+      "readline.kill-word"
+    ]
+  },
+  {
+    "id": "shell-prefix-recall",
+    "title": "Rerun a command from history",
+    "goal": "Run my last colcon test again without retyping it.",
+    "why": "After every fix I rerun the same colcon test, and a letter or two finds it in history.",
+    "start": {
+      "cwd": "~/rover_ws"
+    },
+    "check": {
+      "last_run": "colcon test --packages-select rover_nav"
+    },
+    "solution": {
+      "mine": [
+        {
+          "type": "c"
+        },
+        "readline.history-search-backward",
+        {
+          "keys": "Return"
+        }
+      ],
+      "stock": [
+        "readline.reverse-search-history",
+        {
+          "type": "te"
+        },
+        {
+          "keys": "Return"
+        }
+      ]
+    },
+    "teaches": [
+      "readline.history-search-backward",
+      "readline.reverse-search-history"
+    ]
+  },
+  {
+    "id": "shell-atuin-rate",
+    "title": "Find a command by one value",
+    "goal": "Replay the rosbag with the slowed-down rate I used before.",
+    "why": "Bag replays have long flag lists I never remember; searching for one value finds the whole command.",
+    "start": {
+      "cwd": "~/bags"
+    },
+    "check": {
+      "last_run": "ros2 bag play run_11 --rate 0.5"
+    },
+    "solution": {
+      "mine": [
+        "atuin.search history",
+        {
+          "type": ".5"
+        },
+        {
+          "keys": "Return"
+        },
+        {
+          "keys": "Return"
+        }
+      ],
+      "stock": [
+        "readline.reverse-search-history",
+        {
+          "type": ".5"
+        },
+        {
+          "keys": "Return"
+        }
+      ]
+    },
+    "teaches": [
+      "atuin.search history",
+      "readline.reverse-search-history",
+      "readline.accept-line"
+    ]
+  },
+  {
+    "id": "shell-fzf-path",
+    "title": "Insert a config path",
+    "goal": "Load mppi.yaml into the controller: put its path on the line without typing it.",
+    "why": "Config files sit three folders deep in each package, and the picker finds them from the workspace root.",
+    "start": {
+      "cwd": "~/rover_ws",
+      "line": "ros2 param load /controller_server "
+    },
+    "check": {
+      "line": "ros2 param load /controller_server src/rover_nav/config/mppi.yaml "
+    },
+    "solution": {
+      "mine": [
+        "fzf.insert a file path",
+        {
+          "type": "mp"
+        },
+        {
+          "keys": "Return"
+        }
+      ]
+    },
+    "teaches": [
+      "fzf.insert a file path"
+    ]
+  }
+]

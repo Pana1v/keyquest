@@ -1,0 +1,62 @@
+[
+  {
+    "id": "popshell-flip-split",
+    "title": "Stack terminal over bag",
+    "goal": "Terminator and Foxglove sit side by side. Put Foxglove under Terminator.",
+    "why": "Log lines and a bag timeline both read better across the full screen width.",
+    "start": {"tree": ["H", 50, "Terminator", "Foxglove"], "focus": "Terminator"},
+    "check": {"layout": "V(Terminator,Foxglove)", "focus": "Terminator", "mode": "normal"},
+    "solution": ["tile-orientation"],
+    "teaches": ["tile-orientation"]
+  },
+  {
+    "id": "popshell-focus-obsidian",
+    "title": "Jump to Obsidian",
+    "goal": "I am in Terminator. Move focus to Obsidian without the mouse.",
+    "why": "Switching between the build terminal, the docs and notes all day adds up when each hop is a click.",
+    "start": {"tree": ["H", 50, "Terminator", ["V", 60, "Brave", ["H", 50, "VS Code", ["V", 50, "Foxglove", "Obsidian"]]]], "focus": "Terminator"},
+    "check": {"focus": "Obsidian"},
+    "solution": ["focus-down", "focus-down"],
+    "teaches": ["focus-down", "focus-right", "focus-up", "focus-left"]
+  },
+  {
+    "id": "popshell-float-foxglove",
+    "title": "Float Foxglove",
+    "goal": "Take Foxglove out of the tiles so Terminator and Brave share the screen.",
+    "why": "Foxglove is only needed for a quick look at a bag; floating it keeps the layout I built for colcon and docs.",
+    "start": {"tree": ["H", 50, "Terminator", ["V", 60, "Brave", "Foxglove"]], "focus": "Terminator"},
+    "check": {"floating": ["Foxglove"], "layout": "H(Terminator,Brave)", "focus": "Foxglove"},
+    "solution": ["focus-down", "toggle-floating"],
+    "teaches": ["toggle-floating", "focus-down"]
+  },
+  {
+    "id": "popshell-widen-foxglove",
+    "title": "Widen Foxglove",
+    "goal": "Make Foxglove 60 percent of the screen width and accept.",
+    "why": "A dock-approach bag needs a wide 3D panel to see the rover line up with the dock.",
+    "start": {"tree": ["H", 50, "Foxglove", ["V", 50, "Terminator", "VS Code"]], "focus": "Foxglove"},
+    "check": {"width:Foxglove": 60, "mode": "normal", "focus": "Foxglove"},
+    "solution": ["tile-enter", "tile-resize-right", "tile-resize-right", "tile-resize-right", "tile-accept"],
+    "teaches": ["tile-enter", "tile-resize-right", "tile-accept"]
+  },
+  {
+    "id": "popshell-swap-panes",
+    "title": "Swap two windows",
+    "goal": "Swap Terminator and Foxglove, then accept. Brave stays where it is.",
+    "why": "Moving a window to a far slot with a swap is one chord, no dragging through the layout.",
+    "start": {"tree": ["H", 50, "Terminator", ["V", 40, "Brave", "Foxglove"]], "focus": "Terminator"},
+    "check": {"layout": "H(Foxglove,V(Brave,Terminator))", "focus": "Terminator", "mode": "normal"},
+    "solution": ["tile-enter", "tile-swap-right", "tile-accept"],
+    "teaches": ["tile-enter", "tile-swap-right", "tile-accept"]
+  },
+  {
+    "id": "popshell-move-under",
+    "title": "Move under Terminator",
+    "goal": "Put Foxglove in the left column, under Terminator, and accept.",
+    "why": "Logs and the bag timeline stacked in one column while Brave keeps the docs column.",
+    "start": {"tree": ["H", 50, "Terminator", ["V", 40, "Brave", "Foxglove"]], "focus": "Foxglove"},
+    "check": {"layout": "H(V(Terminator,Foxglove),Brave)", "focus": "Foxglove", "mode": "normal"},
+    "solution": ["tile-enter", "tile-move-left", "tile-accept"],
+    "teaches": ["tile-enter", "tile-move-left", "tile-accept"]
+  }
+]

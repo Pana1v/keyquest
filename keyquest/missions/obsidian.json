@@ -1,0 +1,65 @@
+[
+  {
+    "id": "obsidian-quick-switch",
+    "title": "Jump to a note",
+    "goal": "Open the Dock approach note without clicking through the file list.",
+    "why": "Hopping between project notes mid-debug, with the bag and the terminal already open.",
+    "start": {"open": "Inbox"},
+    "check": {"note": "Dock approach"},
+    "solution": ["switcher:open", {"type": "d"}, {"keys": "Return"}],
+    "teaches": ["switcher:open"]
+  },
+  {
+    "id": "obsidian-check-item",
+    "title": "Tick a checklist item",
+    "goal": "Mark the MPPI critics item in today's note as done.",
+    "why": "Daily note doubles as the standup list, so ticking items has to be instant.",
+    "start": {"open": "2026-12-14", "cursor": [6, 0]},
+    "check": {"line_text": "- [x] Retune MPPI critics in mppi.yaml"},
+    "solution": ["editor:toggle-checklist-status"],
+    "teaches": ["editor:toggle-checklist-status"]
+  },
+  {
+    "id": "obsidian-strike",
+    "title": "Strike a finished line",
+    "goal": "Cross out the selected rebase item so it reads as done and dropped.",
+    "why": "Mark merged branches and dead leads in the worktree notes without retyping them.",
+    "start": {"open": "2026-12-14", "sel": [8, 6, 34]},
+    "check": {"line_text": "- [x] ~~Rebase fix/odom-drift on dev~~"},
+    "solution": {
+      "mine": ["editor:toggle-strikethrough"],
+      "stock": ["command-palette:open", {"type": "sk"}, {"keys": "Return"}]
+    },
+    "teaches": ["editor:toggle-strikethrough", "command-palette:open"]
+  },
+  {
+    "id": "obsidian-bold-reading",
+    "title": "Bold a phrase, check it",
+    "goal": "Make the selected lateral error phrase bold, then flip to reading view to see it.",
+    "why": "Highlight the number that matters in a status note before pasting it into a Linear ticket.",
+    "start": {"open": "Dock approach", "sel": [5, 2, 15]},
+    "check": {"line_text": "- **Lateral error** after relocalization: 4 cm, target under 1 cm", "mode": "read"},
+    "solution": ["editor:toggle-bold", "markdown:toggle-preview"],
+    "teaches": ["editor:toggle-bold", "editor:toggle-italics", "markdown:toggle-preview"]
+  },
+  {
+    "id": "obsidian-back-forward",
+    "title": "Peek back, return",
+    "goal": "Look at the Daily and Dock approach notes you came from, then end up on Nav2 tuning again.",
+    "why": "Copy a number from an earlier note and land back exactly where you were reading.",
+    "start": {"history": ["Dock approach", "2026-12-14", "Nav2 tuning"]},
+    "check": {"note": "Nav2 tuning", "visited": ["2026-12-14", "Dock approach", "Nav2 tuning"]},
+    "solution": ["app:go-back", "app:go-back", "app:go-forward", "app:go-forward"],
+    "teaches": ["app:go-back", "app:go-forward"]
+  },
+  {
+    "id": "obsidian-new-link",
+    "title": "New note with a link",
+    "goal": "Create a note called Bag notes and start it with a link to Dock approach.",
+    "why": "Each bag replay session gets its own note, linked back to the project it belongs to.",
+    "start": {"open": "Dock approach"},
+    "check": {"note": "Bag notes", "line_text": "[Dock approach]()"},
+    "solution": ["file-explorer:new-file", {"type": "Bag notes"}, {"keys": "Return"}, "editor:insert-link", {"type": "Dock approach"}],
+    "teaches": ["file-explorer:new-file", "editor:insert-link"]
+  }
+]

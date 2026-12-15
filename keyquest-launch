@@ -1,0 +1,9 @@
+#!/usr/bin/env python3
+"""Launcher. Symlinked to ~/.local/bin/keyquest; resolves the link so the package and the dotfiles superproject are found."""
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from keyquest.app import main  # noqa: E402
+
+sys.exit(main())

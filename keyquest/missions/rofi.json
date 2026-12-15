@@ -1,0 +1,140 @@
+[
+ {
+  "id": "rofi-open-foxglove",
+  "title": "Launch Foxglove",
+  "goal": "Open Foxglove Studio to look at the last run.",
+  "why": "Two letters narrow the app list to Foxglove, so launching takes three keys.",
+  "start": {
+   "mode": "drun"
+  },
+  "check": {
+   "launched": "Foxglove Studio"
+  },
+  "solution": [
+   {
+    "type": "fo"
+   },
+   "kb-accept-entry"
+  ],
+  "teaches": [
+   "kb-accept-entry"
+  ]
+ },
+ {
+  "id": "rofi-clear-line",
+  "title": "Clear the line",
+  "goal": "Wipe the old search and open Obsidian.",
+  "why": "A stale query stays in the box after a mistyped launch; one key clears it so you can type a new one.",
+  "start": {
+   "mode": "drun",
+   "query": "slack"
+  },
+  "check": {
+   "launched": "Obsidian"
+  },
+  "solution": [
+   "kb-clear-line",
+   {
+    "type": "o"
+   },
+   "kb-accept-entry"
+  ],
+  "teaches": [
+   "kb-clear-line",
+   "kb-accept-entry"
+  ]
+ },
+ {
+  "id": "rofi-window-foxglove",
+  "title": "Switch to a window",
+  "goal": "Jump to the open Foxglove window.",
+  "why": "Faster than alt-tabbing through a terminal, Brave and VS Code when a bag is playing.",
+  "start": {
+   "mode": "drun"
+  },
+  "check": {
+   "focused": "nav_run_0412.mcap"
+  },
+  "solution": [
+   "kb-mode-next",
+   "kb-row-down",
+   "kb-accept-entry"
+  ],
+  "teaches": [
+   "kb-mode-next",
+   "kb-row-down",
+   "kb-accept-entry"
+  ]
+ },
+ {
+  "id": "rofi-run-colcon",
+  "title": "Run a typed command",
+  "goal": "Run colcon build from the run prompt.",
+  "why": "Starts a quick build without opening a terminal first; typed text with arguments never matches a list entry.",
+  "start": {
+   "mode": "drun"
+  },
+  "check": {
+   "ran": "colcon build",
+   "mode": "run"
+  },
+  "solution": [
+   "kb-mode-next",
+   "kb-mode-next",
+   {
+    "type": "colcon build"
+   },
+   "kb-accept-custom"
+  ],
+  "teaches": [
+   "kb-mode-next",
+   "kb-accept-custom"
+  ]
+ },
+ {
+  "id": "rofi-ssh-robot2",
+  "title": "SSH to a robot",
+  "goal": "Open an SSH session to robot2.",
+  "why": "From FILES, SSH is one mode back. Going forward would cross seven more modes.",
+  "start": {
+   "mode": "filebrowser"
+  },
+  "check": {
+   "ran": "ssh robot2"
+  },
+  "solution": [
+   "kb-mode-previous",
+   "kb-row-down",
+   "kb-accept-entry"
+  ],
+  "teaches": [
+   "kb-mode-previous",
+   "kb-row-down",
+   "kb-accept-entry"
+  ]
+ },
+ {
+  "id": "rofi-prefix-time",
+  "title": "Edit the front of a command",
+  "goal": "Run 'time colcon build' by adding time before the command.",
+  "why": "Timing a colcon build means editing the front of a command you already typed.",
+  "start": {
+   "mode": "run",
+   "query": "colcon build"
+  },
+  "check": {
+   "ran": "time colcon build"
+  },
+  "solution": [
+   "kb-move-front",
+   {
+    "type": "time "
+   },
+   "kb-accept-custom"
+  ],
+  "teaches": [
+   "kb-move-front",
+   "kb-accept-custom"
+  ]
+ }
+]

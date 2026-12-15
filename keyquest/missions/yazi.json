@@ -1,0 +1,427 @@
+[
+  {
+    "id": "yazi-show-hidden",
+    "title": "Show hidden files",
+    "goal": "Open .bashrc from the home folder. Dotfiles stay hidden until you show them.",
+    "why": ".bashrc, .envrc and .colcon live in dotfiles; one key shows them and the file opens from the list.",
+    "start": {
+      "cwd": "~",
+      "show_hidden": false
+    },
+    "check": {
+      "opened": ".bashrc"
+    },
+    "solution": [
+      "mgr.hidden toggle",
+      "mgr.arrow bot",
+      "mgr.open"
+    ],
+    "teaches": [
+      "mgr.hidden toggle",
+      "mgr.arrow bot",
+      "mgr.open"
+    ]
+  },
+  {
+    "id": "yazi-newest-bag",
+    "title": "Find the newest bag",
+    "goal": "Sort the bags by modified time and hover the newest one.",
+    "why": "Bag names say nothing about age. Sorting by modified time puts the latest recording at one end of the list.",
+    "start": {
+      "cwd": "~/bags"
+    },
+    "check": {
+      "hovered": "slam_map.mcap",
+      "sort_by": "mtime"
+    },
+    "solution": [
+      "mgr.sort mtime --reverse=no; linemode mtime",
+      "mgr.arrow bot"
+    ],
+    "teaches": [
+      "mgr.sort mtime --reverse=no; linemode mtime",
+      "mgr.sort mtime --reverse=yes; linemode mtime",
+      "mgr.arrow bot"
+    ]
+  },
+  {
+    "id": "yazi-back-forward",
+    "title": "Go back where you were",
+    "goal": "Go back to the install folder you visited earlier, then forward again to where you are now.",
+    "why": "History keeps every folder you visited, so checking a log folder and returning costs no navigation.",
+    "start": {
+      "cwd": "~/Documents/repositories/keyquest/keyquest",
+      "history": [
+        "~/workspaces/rover_ws/install",
+        "~/Documents/repositories/dotfiles"
+      ]
+    },
+    "check": {
+      "cwd": "~/Documents/repositories/keyquest/keyquest",
+      "oldest_back": "~/workspaces/rover_ws/install"
+    },
+    "solution": [
+      "mgr.back",
+      "mgr.back",
+      "mgr.forward",
+      "mgr.forward"
+    ],
+    "teaches": [
+      "mgr.back",
+      "mgr.forward"
+    ]
+  },
+  {
+    "id": "yazi-trash-bags",
+    "title": "Trash both rosbags",
+    "goal": "Delete the two rosbag .mcap files in Downloads and keep everything else.",
+    "why": "Old bags fill the disk after a test day; select both in visual mode and trash them in one go.",
+    "start": {
+      "cwd": "~/Downloads"
+    },
+    "check": {
+      "missing": [
+        "~/Downloads/rosbag_2026_12_09.mcap",
+        "~/Downloads/rosbag_2026_12_11.mcap"
+      ],
+      "exists": [
+        "~/Downloads/params.yaml",
+        "~/Downloads/notes.md"
+      ]
+    },
+    "solution": [
+      "mgr.arrow bot",
+      "mgr.visual_mode",
+      "mgr.arrow prev",
+      "mgr.remove",
+      {
+        "keys": "y"
+      }
+    ],
+    "teaches": [
+      "mgr.arrow bot",
+      "mgr.visual_mode",
+      "mgr.remove"
+    ]
+  },
+  {
+    "id": "yazi-search-name",
+    "title": "Find a file by name",
+    "goal": "Open bringup.launch.py from the home folder without walking down to it.",
+    "why": "Launch files sit five folders deep. Searching by name from here finds them in a few keys.",
+    "start": {
+      "cwd": "~"
+    },
+    "check": {
+      "opened": "bringup.launch.py"
+    },
+    "solution": [
+      "mgr.search --via=fd",
+      {
+        "type": "br"
+      },
+      {
+        "keys": "Return"
+      },
+      "mgr.open"
+    ],
+    "teaches": [
+      "mgr.search --via=fd",
+      "mgr.open",
+      "mgr.escape --search"
+    ]
+  },
+  {
+    "id": "yazi-filter-nav2",
+    "title": "Filter the config folder",
+    "goal": "In the repo's config folder, filter the list down to nav2 files and keep the filter.",
+    "why": "Config folders grow .bak and per-site copies; filtering finds nav2_params.yaml without scrolling.",
+    "start": {
+      "cwd": "@project/config"
+    },
+    "check": {
+      "filter": "nav2",
+      "typing": false
+    },
+    "solution": [
+      "mgr.filter --smart",
+      {
+        "type": "nav2"
+      },
+      {
+        "keys": "Return"
+      }
+    ],
+    "teaches": [
+      "mgr.filter --smart",
+      "mgr.escape"
+    ]
+  },
+  {
+    "id": "yazi-rename-params",
+    "title": "Rename a file, keep the extension",
+    "goal": "Rename params.yaml to params_old.yaml.",
+    "why": "Keep the old Nav2 params next to the new ones before overwriting.",
+    "start": {
+      "cwd": "~/Downloads"
+    },
+    "check": {
+      "exists": [
+        "~/Downloads/params_old.yaml"
+      ],
+      "missing": [
+        "~/Downloads/params.yaml"
+      ]
+    },
+    "solution": [
+      "mgr.arrow next",
+      "mgr.rename --cursor=before_ext",
+      {
+        "type": "_old"
+      },
+      {
+        "keys": "Return"
+      }
+    ],
+    "teaches": [
+      "mgr.rename --cursor=before_ext",
+      "mgr.arrow next"
+    ]
+  },
+  {
+    "id": "yazi-jump-launch",
+    "title": "Jump to the launch folder",
+    "goal": "Get from my home folder into the project's launch folder.",
+    "why": "Most launch edits start in the project's launch folder; walking down from home wastes the first ten keys.",
+    "start": {
+      "cwd": "~"
+    },
+    "check": {
+      "project_cwd": "launch"
+    },
+    "solution": {
+      "mine": [
+        "mgr.cd @project",
+        "mgr.arrow next",
+        "mgr.arrow next",
+        "mgr.plugin smart-enter"
+      ],
+      "stock": [
+        "mgr.arrow bot",
+        "mgr.enter",
+        "mgr.enter",
+        "mgr.arrow bot",
+        "mgr.enter",
+        "mgr.enter",
+        "mgr.arrow next",
+        "mgr.enter"
+      ],
+      "mine_stepwise": [
+        "mgr.arrow bot",
+        "mgr.arrow prev",
+        "mgr.plugin smart-enter",
+        "mgr.plugin smart-enter",
+        "mgr.arrow bot",
+        "mgr.plugin smart-enter",
+        "mgr.plugin smart-enter",
+        "mgr.arrow next",
+        "mgr.arrow next",
+        "mgr.plugin smart-enter"
+      ]
+    },
+    "teaches": [
+      "mgr.cd @project",
+      "mgr.arrow next",
+      "mgr.arrow bot",
+      "mgr.plugin smart-enter",
+      "mgr.enter"
+    ]
+  },
+  {
+    "id": "yazi-copy-path",
+    "title": "Copy a file's full path",
+    "goal": "Copy the full path of nav2_params.yaml to the clipboard.",
+    "why": "Paste the path into a PR comment or a ros2 launch argument without retyping it.",
+    "start": {
+      "cwd": "~"
+    },
+    "check": {
+      "project_clipboard": "config/nav2_params.yaml"
+    },
+    "solution": {
+      "mine": [
+        "mgr.cd @project",
+        "mgr.arrow next",
+        "mgr.plugin smart-enter",
+        "mgr.arrow next",
+        "mgr.copy path"
+      ],
+      "stock": [
+        "mgr.arrow bot",
+        "mgr.enter",
+        "mgr.enter",
+        "mgr.arrow bot",
+        "mgr.enter",
+        "mgr.enter",
+        "mgr.enter",
+        "mgr.arrow next",
+        "mgr.copy path"
+      ],
+      "mine_stepwise": [
+        "mgr.arrow bot",
+        "mgr.arrow prev",
+        "mgr.plugin smart-enter",
+        "mgr.plugin smart-enter",
+        "mgr.arrow bot",
+        "mgr.plugin smart-enter",
+        "mgr.plugin smart-enter",
+        "mgr.arrow next",
+        "mgr.plugin smart-enter",
+        "mgr.arrow next",
+        "mgr.copy path"
+      ]
+    },
+    "teaches": [
+      "mgr.copy path",
+      "mgr.cd @project",
+      "mgr.arrow next",
+      "mgr.arrow bot"
+    ]
+  },
+  {
+    "id": "yazi-copy-params",
+    "title": "Copy params into the repo",
+    "goal": "Copy params.yaml from Downloads into the repo's config folder.",
+    "why": "Site params arrive in Downloads; yank, jump, paste is faster than cp with a long path.",
+    "start": {
+      "cwd": "~/Downloads"
+    },
+    "check": {
+      "exists": [
+        "@project/config/params.yaml",
+        "~/Downloads/params.yaml"
+      ]
+    },
+    "solution": {
+      "mine": [
+        "mgr.arrow next",
+        "mgr.yank",
+        "mgr.cd @project",
+        "mgr.arrow next",
+        "mgr.plugin smart-enter",
+        "mgr.paste"
+      ],
+      "stock": [
+        "mgr.arrow next",
+        "mgr.yank",
+        "mgr.leave",
+        "mgr.arrow bot",
+        "mgr.enter",
+        "mgr.enter",
+        "mgr.arrow bot",
+        "mgr.enter",
+        "mgr.enter",
+        "mgr.enter",
+        "mgr.paste"
+      ],
+      "mine_stepwise": [
+        "mgr.arrow next",
+        "mgr.yank",
+        "mgr.leave",
+        "mgr.arrow next",
+        "mgr.enter",
+        "mgr.enter",
+        "mgr.arrow bot",
+        "mgr.enter",
+        "mgr.enter",
+        "mgr.arrow next",
+        "mgr.enter",
+        "mgr.paste"
+      ]
+    },
+    "teaches": [
+      "mgr.yank",
+      "mgr.paste",
+      "mgr.cd @project",
+      "mgr.arrow next",
+      "mgr.arrow bot"
+    ]
+  },
+  {
+    "id": "yazi-tabs-copy",
+    "title": "Copy across with a second tab",
+    "goal": "Open the install folder in a second tab, copy params.yaml into it from tab 1, and finish on tab 1.",
+    "why": "A second tab keeps the source folder open: yank in one tab, paste in the other, switch with 1 and 2 or [ and ].",
+    "start": {
+      "cwd": "~/Downloads"
+    },
+    "check": {
+      "tabs": 2,
+      "tab": 1,
+      "exists": [
+        "~/workspaces/rover_ws/install/params.yaml",
+        "~/Downloads/params.yaml"
+      ]
+    },
+    "solution": {
+      "mine": [
+        "mgr.arrow next",
+        "mgr.yank",
+        "mgr.tab_create --current",
+        "mgr.leave",
+        "mgr.arrow bot",
+        "mgr.arrow prev",
+        "mgr.plugin smart-enter",
+        "mgr.plugin smart-enter",
+        "mgr.arrow next",
+        "mgr.plugin smart-enter",
+        "mgr.paste",
+        "mgr.tab_switch 0"
+      ],
+      "stock": [
+        "mgr.arrow next",
+        "mgr.yank",
+        "mgr.tab_create --current",
+        "mgr.leave",
+        "mgr.arrow bot",
+        "mgr.enter",
+        "mgr.enter",
+        "mgr.arrow next",
+        "mgr.enter",
+        "mgr.paste",
+        "mgr.tab_switch 0"
+      ]
+    },
+    "teaches": [
+      "mgr.tab_create --current",
+      "mgr.tab_switch 0",
+      "mgr.tab_switch 1",
+      "mgr.yank",
+      "mgr.paste"
+    ]
+  },
+  {
+    "id": "yazi-jump-path",
+    "title": "Jump to a typed path",
+    "goal": "Go to ~/workspaces/rover_ws/log by typing its path.",
+    "why": "A path from an error message or a chat goes straight in; no walking down folder by folder.",
+    "start": {
+      "cwd": "~/Documents/repositories/dotfiles"
+    },
+    "check": {
+      "cwd": "~/workspaces/rover_ws/log"
+    },
+    "solution": [
+      "mgr.cd --interactive",
+      {
+        "type": "~/workspaces/rover_ws/log"
+      },
+      {
+        "keys": "Return"
+      }
+    ],
+    "teaches": [
+      "mgr.cd --interactive"
+    ]
+  }
+]

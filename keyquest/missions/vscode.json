@@ -1,0 +1,62 @@
+[
+  {
+    "id": "vscode-open-file",
+    "title": "Open a file by name",
+    "goal": "Open mppi.yaml without touching the explorer.",
+    "why": "Nav2 tuning means hopping between mppi.yaml, nav2_params.yaml and the bringup launch files all day.",
+    "start": {"open": ["README.md"]},
+    "check": {"file": "mppi.yaml"},
+    "solution": ["workbench.action.quickOpen", {"type": "p"}, {"keys": "Return"}],
+    "teaches": ["workbench.action.quickOpen"]
+  },
+  {
+    "id": "vscode-terminal-room",
+    "title": "Terminal and more room",
+    "goal": "Show the terminal for colcon build and hide the side bar to get width back.",
+    "why": "Build output next to the code, without leaving the keyboard for the panel buttons.",
+    "start": {"open": ["dock_aligner.cpp"], "panel": "problems"},
+    "check": {"panel": "terminal", "sidebar": false},
+    "solution": ["workbench.action.terminal.toggleTerminal", "workbench.action.toggleSidebarVisibility"],
+    "teaches": ["workbench.action.terminal.toggleTerminal", "workbench.action.toggleSidebarVisibility", "workbench.action.togglePanel"]
+  },
+  {
+    "id": "vscode-jump-symbol",
+    "title": "Jump to a function",
+    "goal": "Put the cursor on compute_offset in dock_aligner.cpp.",
+    "why": "Reading the dock approach controller without scrolling through 300 lines of Nav2 glue.",
+    "start": {"open": ["dock_aligner.cpp"]},
+    "check": {"file": "dock_aligner.cpp", "line": 17, "col": 21},
+    "solution": ["workbench.action.gotoSymbol", {"type": "m"}, {"keys": "Return"}],
+    "teaches": ["workbench.action.gotoSymbol", "workbench.action.showAllSymbols"]
+  },
+  {
+    "id": "vscode-split-second",
+    "title": "Split and open the header",
+    "goal": "Keep dock_aligner.cpp on the left and open its header on the right.",
+    "why": "Implementation and header side by side while changing a node's interface.",
+    "start": {"open": ["dock_aligner.cpp"]},
+    "check": {"groups": 2, "left_file": "dock_aligner.cpp", "right_file": "dock_aligner.hpp"},
+    "solution": ["workbench.action.splitEditor", "workbench.action.quickOpen", {"type": "o"}, {"keys": "Return"}],
+    "teaches": ["workbench.action.splitEditor", "workbench.action.quickOpen"]
+  },
+  {
+    "id": "vscode-comment-save",
+    "title": "Comment out a param, save",
+    "goal": "Turn off use_astar on line 22 of nav2_params.yaml and save the file.",
+    "why": "Quick A/B of a planner setting before a test run on the bot.",
+    "start": {"open": ["nav2_params.yaml"]},
+    "check": {"file": "nav2_params.yaml", "line_text": "      # use_astar: true", "dirty": false},
+    "solution": ["workbench.action.gotoLine", {"type": "22"}, {"keys": "Return"}, "editor.action.commentLine", "workbench.action.files.save"],
+    "teaches": ["workbench.action.gotoLine", "editor.action.commentLine", "workbench.action.files.save"]
+  },
+  {
+    "id": "vscode-rename-matches",
+    "title": "Rename 3 matches",
+    "goal": "Rename lat_err to lateral_error in compute_offset, all three spots at once.",
+    "why": "Variable cleanup across a function without a language server round trip.",
+    "start": {"open": ["dock_aligner.cpp"], "at": "lat_err", "watch": ["lat_err", "lateral_error"]},
+    "check": {"n:lat_err": 0, "n:lateral_error": 3},
+    "solution": ["editor.action.selectHighlights", {"type": "lateral_error"}],
+    "teaches": ["editor.action.selectHighlights", "editor.action.addSelectionToNextFindMatch", "editor.action.rename"]
+  }
+]

@@ -1,0 +1,145 @@
+[
+ {
+  "id": "fresh-comment-line",
+  "title": "Comment out one line",
+  "goal": "Comment out use_astar in nav2_params.yaml at line 17 and save.",
+  "why": "Toggling a planner flag for one test run without retyping the line, straight from a yazi open.",
+  "start": {
+   "open": "nav2_params.yaml"
+  },
+  "check": {
+   "disk:nav2_params.yaml:17": "#       use_astar: false"
+  },
+  "solution": [
+   "normal.goto_line",
+   {
+    "type": "17"
+   },
+   {
+    "keys": "Return"
+   },
+   "normal.toggle_comment",
+   "normal.save"
+  ],
+  "teaches": [
+   "normal.goto_line",
+   "normal.toggle_comment",
+   "normal.save"
+  ]
+ },
+ {
+  "id": "fresh-line-up-twice",
+  "title": "Move a line up twice",
+  "goal": "Move allow_unknown above tolerance in the GridBased block and save.",
+  "why": "Reordering planner params in nav2_params.yaml without cut and paste.",
+  "start": {
+   "open": "nav2_params.yaml",
+   "line": 18
+  },
+  "check": {
+   "disk:nav2_params.yaml:16": "      allow_unknown: true",
+   "disk:nav2_params.yaml:17": "      tolerance: 0.5"
+  },
+  "solution": [
+   "normal.move_line_up",
+   "normal.move_line_up",
+   "normal.save"
+  ],
+  "teaches": [
+   "normal.move_line_up",
+   "normal.save"
+  ]
+ },
+ {
+  "id": "fresh-comment-block",
+  "title": "Comment out a block",
+  "goal": "Comment out the three TrajectoryVisualizer lines (15 to 17) in mppi.yaml and save. Leave line 18 alone.",
+  "why": "Disabling the MPPI debug visualizer before a robot run, then restoring it with the same keys.",
+  "start": {
+   "open": "config/mppi.yaml",
+   "at": "TrajectoryVisualizer"
+  },
+  "check": {
+   "disk:config/mppi.yaml:15": "#       TrajectoryVisualizer:",
+   "disk:config/mppi.yaml:16": "#         trajectory_step: 5",
+   "disk:config/mppi.yaml:17": "#         time_step: 3",
+   "disk:config/mppi.yaml:18": "local_costmap:"
+  },
+  "solution": [
+   "normal.select_down",
+   "normal.select_down",
+   "normal.toggle_comment",
+   "normal.save"
+  ],
+  "teaches": [
+   "normal.select_down",
+   "normal.toggle_comment",
+   "normal.save"
+  ]
+ },
+ {
+  "id": "fresh-rename-all",
+  "title": "Rename at three places",
+  "goal": "Change base_link to base_footprint at all three places in mppi.yaml and save.",
+  "why": "The same frame name sits in several costmap and BT sections; one pass beats three find-and-replace prompts.",
+  "start": {
+   "open": "config/mppi.yaml",
+   "at": "base_link",
+   "count": [
+    "base_link",
+    "base_footprint"
+   ]
+  },
+  "check": {
+   "disk_count:config/mppi.yaml:base_link": 0,
+   "disk_count:config/mppi.yaml:base_footprint": 3
+  },
+  "solution": [
+   "normal.add_cursor_next_match",
+   "normal.add_cursor_next_match",
+   "normal.add_cursor_next_match",
+   {
+    "type": "base_footprint"
+   },
+   "normal.save"
+  ],
+  "teaches": [
+   "normal.add_cursor_next_match",
+   "normal.save"
+  ]
+ },
+ {
+  "id": "fresh-open-and-search",
+  "title": "Open a file, find a key",
+  "goal": "Open the bringup launch file with quick open, then search for executable.",
+  "why": "Hopping from mppi.yaml to nav_bringup.launch.py to check which node loads the params.",
+  "start": {
+   "open": "config/mppi.yaml"
+  },
+  "check": {
+   "active": "launch/nav_bringup.launch.py",
+   "search": "executable",
+   "line": 16
+  },
+  "solution": [
+   "global.quick_open_files",
+   {
+    "type": "b"
+   },
+   {
+    "keys": "Return"
+   },
+   "normal.search",
+   {
+    "type": "executable"
+   },
+   {
+    "keys": "Return"
+   }
+  ],
+  "teaches": [
+   "global.quick_open_files",
+   "normal.search"
+  ]
+ }
+]

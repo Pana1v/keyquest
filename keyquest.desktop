@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=keyquest
+Comment=Practise shortcuts for yazi, lazygit, tmux, Terminator, Pop Shell, GNOME and more
+Exec=keyquest
+Icon=input-keyboard
+Terminal=false
+Categories=Education;Utility;
+StartupWMClass=io.github.keyquest

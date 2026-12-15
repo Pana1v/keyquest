@@ -1,0 +1,6519 @@
+{
+ "fresh": {
+  "completion.completion_accept": {
+   "desc": "Completion popup context - Tab accepts the selected completion",
+   "keys": [
+    "Tab"
+   ]
+  },
+  "completion.completion_dismiss": {
+   "desc": "Completion popup context - Esc dismisses the popup",
+   "keys": [
+    "Escape"
+   ]
+  },
+  "compositeBuffer.close": {
+   "desc": "Composite buffer context - Close view (q)",
+   "keys": [
+    "q",
+    "Escape"
+   ]
+  },
+  "compositeBuffer.composite_next_hunk": {
+   "desc": "Composite buffer context - Next hunk (n)",
+   "keys": [
+    "n",
+    "]"
+   ]
+  },
+  "compositeBuffer.composite_prev_hunk": {
+   "desc": "Composite buffer context - Previous hunk (p)",
+   "keys": [
+    "p",
+    "["
+   ]
+  },
+  "compositeBuffer.focus_next_sidebar_section": {
+   "desc": "Focus next sidebar section",
+   "keys": [
+    "Alt+Shift+n"
+   ]
+  },
+  "compositeBuffer.focus_prev_sidebar_section": {
+   "desc": "Focus prev sidebar section",
+   "keys": [
+    "Alt+Shift+p"
+   ]
+  },
+  "compositeBuffer.toggle_dock_focus": {
+   "desc": "Toggle dock focus",
+   "keys": [
+    "Alt+o"
+   ]
+  },
+  "dock.focus_next_sidebar_section": {
+   "desc": "Focus next sidebar section",
+   "keys": [
+    "Alt+Shift+n"
+   ]
+  },
+  "dock.focus_prev_sidebar_section": {
+   "desc": "Focus prev sidebar section",
+   "keys": [
+    "Alt+Shift+p"
+   ]
+  },
+  "dock.toggle_dock_focus": {
+   "desc": "Toggle dock focus",
+   "keys": [
+    "Alt+o"
+   ]
+  },
+  "fileExplorer.focus_next_sidebar_section": {
+   "desc": "Focus next sidebar section",
+   "keys": [
+    "Alt+Shift+n"
+   ]
+  },
+  "fileExplorer.focus_prev_sidebar_section": {
+   "desc": "Focus prev sidebar section",
+   "keys": [
+    "Alt+Shift+p"
+   ]
+  },
+  "fileExplorer.open": {
+   "desc": "Ctrl+O - Open file (also available when the file explorer is focused)",
+   "keys": [
+    "Ctrl+o"
+   ]
+  },
+  "fileExplorer.popup_focus": {
+   "desc": "Popup focus",
+   "keys": [
+    "Alt+t"
+   ]
+  },
+  "fileExplorer.toggle_dock_focus": {
+   "desc": "Toggle dock focus",
+   "keys": [
+    "Alt+o"
+   ]
+  },
+  "file_explorer.copy": {
+   "desc": "Copy",
+   "keys": [
+    "Ctrl+c"
+   ]
+  },
+  "file_explorer.cut": {
+   "desc": "Cut",
+   "keys": [
+    "Ctrl+x"
+   ]
+  },
+  "file_explorer.file_explorer_collapse": {
+   "desc": "File explorer collapse",
+   "keys": [
+    "Left"
+   ]
+  },
+  "file_explorer.file_explorer_delete": {
+   "desc": "File explorer delete",
+   "keys": [
+    "Delete"
+   ]
+  },
+  "file_explorer.file_explorer_down": {
+   "desc": "File explorer down",
+   "keys": [
+    "Down"
+   ]
+  },
+  "file_explorer.file_explorer_expand": {
+   "desc": "File explorer expand",
+   "keys": [
+    "Right"
+   ]
+  },
+  "file_explorer.file_explorer_extend_selection_down": {
+   "desc": "File explorer extend selection down",
+   "keys": [
+    "Shift+Down"
+   ]
+  },
+  "file_explorer.file_explorer_extend_selection_up": {
+   "desc": "File explorer extend selection up",
+   "keys": [
+    "Shift+Up"
+   ]
+  },
+  "file_explorer.file_explorer_new_directory": {
+   "desc": "File explorer new directory",
+   "keys": [
+    "Ctrl+Shift+n"
+   ]
+  },
+  "file_explorer.file_explorer_new_file": {
+   "desc": "File explorer new file",
+   "keys": [
+    "Ctrl+n"
+   ]
+  },
+  "file_explorer.file_explorer_open": {
+   "desc": "File explorer open",
+   "keys": [
+    "Return"
+   ]
+  },
+  "file_explorer.file_explorer_page_down": {
+   "desc": "File explorer page down",
+   "keys": [
+    "Page_Down"
+   ]
+  },
+  "file_explorer.file_explorer_page_up": {
+   "desc": "File explorer page up",
+   "keys": [
+    "Page_Up"
+   ]
+  },
+  "file_explorer.file_explorer_refresh": {
+   "desc": "File explorer refresh",
+   "keys": [
+    "Ctrl+r"
+   ]
+  },
+  "file_explorer.file_explorer_rename": {
+   "desc": "File explorer rename",
+   "keys": [
+    "F2"
+   ]
+  },
+  "file_explorer.file_explorer_search_backspace": {
+   "desc": "File explorer search backspace",
+   "keys": [
+    "BackSpace"
+   ]
+  },
+  "file_explorer.file_explorer_search_clear": {
+   "desc": "File explorer search clear",
+   "keys": [
+    "Escape"
+   ]
+  },
+  "file_explorer.file_explorer_select_all": {
+   "desc": "File explorer select all",
+   "keys": [
+    "Ctrl+a"
+   ]
+  },
+  "file_explorer.file_explorer_toggle_gitignored": {
+   "desc": "File explorer toggle gitignored",
+   "keys": [
+    "Ctrl+i"
+   ]
+  },
+  "file_explorer.file_explorer_toggle_select": {
+   "desc": "File explorer toggle select",
+   "keys": [
+    "space"
+   ]
+  },
+  "file_explorer.file_explorer_up": {
+   "desc": "File Explorer context",
+   "keys": [
+    "Up"
+   ]
+  },
+  "file_explorer.focus_editor": {
+   "desc": "Ctrl+E -> Focus editor (switch focus from explorer to editor)",
+   "keys": [
+    "Ctrl+e",
+    "Alt+]"
+   ]
+  },
+  "file_explorer.paste": {
+   "desc": "Paste",
+   "keys": [
+    "Ctrl+v"
+   ]
+  },
+  "file_explorer.toggle_file_explorer": {
+   "desc": "Ctrl+B -> Toggle sidebar/file explorer visibility",
+   "keys": [
+    "Ctrl+b"
+   ]
+  },
+  "global.menu_activate": {
+   "desc": "Menu activate",
+   "keys": [
+    "F10"
+   ]
+  },
+  "global.menu_open": {
+   "desc": "Menu open",
+   "keys": [
+    "Alt+f",
+    "Alt+e",
+    "Alt+v",
+    "Alt+s",
+    "Alt+g",
+    "Alt+h",
+    "Alt+x"
+   ]
+  },
+  "global.quick_open": {
+   "desc": "Quick Open - files, commands (>), buffers (#), go to line (:)",
+   "keys": [
+    "Ctrl+p"
+   ]
+  },
+  "global.quick_open_buffers": {
+   "desc": "Quick Open buffers - switch between open tabs",
+   "keys": [
+    "Ctrl+;"
+   ]
+  },
+  "global.quick_open_files": {
+   "desc": "Quick Open files - find files in project",
+   "keys": [
+    "Ctrl+'"
+   ]
+  },
+  "global.show_remote_indicator_menu": {
+   "desc": "Global - Open the Remote Indicator menu (Local / SSH / Container actions)",
+   "keys": [
+    "F6"
+   ]
+  },
+  "menu.menu_close": {
+   "desc": "Menu close",
+   "keys": [
+    "Escape"
+   ]
+  },
+  "menu.menu_down": {
+   "desc": "Menu down",
+   "keys": [
+    "Down"
+   ]
+  },
+  "menu.menu_execute": {
+   "desc": "Menu execute",
+   "keys": [
+    "Return"
+   ]
+  },
+  "menu.menu_left": {
+   "desc": "Menu context",
+   "keys": [
+    "Left"
+   ]
+  },
+  "menu.menu_right": {
+   "desc": "Menu right",
+   "keys": [
+    "Right"
+   ]
+  },
+  "menu.menu_up": {
+   "desc": "Menu up",
+   "keys": [
+    "Up"
+   ]
+  },
+  "normal.add_cursor_above": {
+   "desc": "Add cursor above",
+   "keys": [
+    "Ctrl+Alt+Up"
+   ]
+  },
+  "normal.add_cursor_below": {
+   "desc": "Add cursor below",
+   "keys": [
+    "Ctrl+Alt+Down"
+   ]
+  },
+  "normal.add_cursor_next_match": {
+   "desc": "Normal context - Multi-cursor",
+   "keys": [
+    "Ctrl+d"
+   ]
+  },
+  "normal.add_cursors_to_line_ends": {
+   "desc": "VSCode-compatible 'Add Cursor to Line Ends' (Shift+Alt+I) \u2014 places a cursor at the end of every line covered by the selection.",
+   "keys": [
+    "Alt+Shift+i"
+   ]
+  },
+  "normal.block_select_down": {
+   "desc": "Block select down",
+   "keys": [
+    "Alt+Shift+Down"
+   ]
+  },
+  "normal.block_select_left": {
+   "desc": "Normal context - Block selection",
+   "keys": [
+    "Alt+Shift+Left"
+   ]
+  },
+  "normal.block_select_right": {
+   "desc": "Block select right",
+   "keys": [
+    "Alt+Shift+Right"
+   ]
+  },
+  "normal.block_select_up": {
+   "desc": "Block select up",
+   "keys": [
+    "Alt+Shift+Up"
+   ]
+  },
+  "normal.close_tab": {
+   "desc": "Normal context - Close tab",
+   "keys": [
+    "Alt+w"
+   ]
+  },
+  "normal.compare_next_difference": {
+   "desc": "Step through the differences of an open Compare Files view (fresh --diff A B) \u2014 handled by the compare_files plugin. Alt+F5 / Shift+Alt+F5 are the diff-editor keys VS Code users already know, and are free here. No-ops (with a status message) when no comparison is open.",
+   "keys": [
+    "Alt+F5"
+   ]
+  },
+  "normal.compare_prev_difference": {
+   "desc": "Compare prev difference",
+   "keys": [
+    "Alt+Shift+F5"
+   ]
+  },
+  "normal.compare_switch_side": {
+   "desc": "Move between the two panels of a Compare Files view. Next/Previous Split (Alt+]/Alt+[) step between the editor's splits, not between the panels inside one tab, and both panels are ordinary file buffers that keep every typing key. Ctrl+F6 is the long-standing 'next document pane' key, and free here.",
+   "keys": [
+    "Ctrl+F6"
+   ]
+  },
+  "normal.copy": {
+   "desc": "Normal context - Clipboard",
+   "keys": [
+    "Ctrl+c"
+   ]
+  },
+  "normal.cut": {
+   "desc": "Cut",
+   "keys": [
+    "Ctrl+x"
+   ]
+  },
+  "normal.dedent_selection": {
+   "desc": "Dedent selection",
+   "keys": [
+    "Shift+Tab"
+   ]
+  },
+  "normal.delete_backward": {
+   "desc": "Delete backward",
+   "keys": [
+    "BackSpace"
+   ]
+  },
+  "normal.delete_forward": {
+   "desc": "Delete forward",
+   "keys": [
+    "Delete"
+   ]
+  },
+  "normal.delete_to_line_end": {
+   "desc": "Normal context - Delete to end of line (Ctrl+K)",
+   "keys": [
+    "Ctrl+k"
+   ]
+  },
+  "normal.delete_word_backward": {
+   "desc": "Normal context - Word deletion",
+   "keys": [
+    "Ctrl+BackSpace",
+    "Ctrl+h"
+   ]
+  },
+  "normal.delete_word_forward": {
+   "desc": "Delete word forward",
+   "keys": [
+    "Ctrl+Delete"
+   ]
+  },
+  "normal.expand_line_selection": {
+   "desc": "Expand line selection",
+   "keys": [
+    "Ctrl+l"
+   ]
+  },
+  "normal.find_next": {
+   "desc": "Find next",
+   "keys": [
+    "F3"
+   ]
+  },
+  "normal.find_previous": {
+   "desc": "Find previous",
+   "keys": [
+    "Shift+F3",
+    "Ctrl+Shift+n"
+   ]
+  },
+  "normal.find_selection_next": {
+   "desc": "Quick find - search for next occurrence of selection",
+   "keys": [
+    "Ctrl+F3",
+    "Alt+n"
+   ]
+  },
+  "normal.find_selection_previous": {
+   "desc": "Quick find - search for previous occurrence of selection",
+   "keys": [
+    "Ctrl+Shift+F3",
+    "Alt+p"
+   ]
+  },
+  "normal.focus_file_explorer": {
+   "desc": "Ctrl+E -> Focus file explorer (switch focus between explorer and editor)",
+   "keys": [
+    "Ctrl+e"
+   ]
+  },
+  "normal.focus_next_sidebar_section": {
+   "desc": "Sidebar sections \u2014 cycle keyboard focus through the sidebar column: the file explorer, then each plugin section under it (the Markdown Contents outline, say), then back to the editor. Alt+Shift+P runs the same cycle the other way. Bound per context, like toggle_dock_focus, so the cycle continues out of the explorer, a section, the dock and a terminal rather than restarting from the editor. A hidden sidebar is shown and its explorer focused first.",
+   "keys": [
+    "Alt+Shift+n"
+   ]
+  },
+  "normal.focus_prev_sidebar_section": {
+   "desc": "Focus prev sidebar section",
+   "keys": [
+    "Alt+Shift+p"
+   ]
+  },
+  "normal.goto_line": {
+   "desc": "Goto line",
+   "keys": [
+    "Ctrl+g"
+   ]
+  },
+  "normal.goto_matching_bracket": {
+   "desc": "Goto matching bracket",
+   "keys": [
+    "Ctrl+]"
+   ]
+  },
+  "normal.insert_newline": {
+   "desc": "Insert newline",
+   "keys": [
+    "Return"
+   ]
+  },
+  "normal.insert_tab": {
+   "desc": "Insert tab",
+   "keys": [
+    "Tab"
+   ]
+  },
+  "normal.jump_to_bookmark": {
+   "desc": "Normal context - Jump to Bookmarks (Alt+0-9)",
+   "keys": [
+    "Alt+0",
+    "Alt+1",
+    "Alt+2",
+    "Alt+3",
+    "Alt+4",
+    "Alt+5",
+    "Alt+6",
+    "Alt+7",
+    "Alt+8",
+    "Alt+9"
+   ]
+  },
+  "normal.jump_to_next_error": {
+   "desc": "Normal context - Error navigation",
+   "keys": [
+    "F8"
+   ]
+  },
+  "normal.jump_to_previous_error": {
+   "desc": "Jump to previous error",
+   "keys": [
+    "Shift+F8"
+   ]
+  },
+  "normal.keyboard_shortcuts": {
+   "desc": "Keyboard shortcuts",
+   "keys": [
+    "Shift+F1"
+   ]
+  },
+  "normal.lsp_code_actions": {
+   "desc": "Lsp code actions",
+   "keys": [
+    "Alt+."
+   ]
+  },
+  "normal.lsp_completion": {
+   "desc": "Normal context - LSP",
+   "keys": [
+    "Ctrl+space"
+   ]
+  },
+  "normal.lsp_goto_definition": {
+   "desc": "Lsp goto definition",
+   "keys": [
+    "F12"
+   ]
+  },
+  "normal.lsp_hover": {
+   "desc": "Lsp hover",
+   "keys": [
+    "Alt+k"
+   ]
+  },
+  "normal.lsp_implementation": {
+   "desc": "Lsp implementation",
+   "keys": [
+    "Ctrl+F12"
+   ]
+  },
+  "normal.lsp_references": {
+   "desc": "Lsp references",
+   "keys": [
+    "Shift+F12"
+   ]
+  },
+  "normal.lsp_rename": {
+   "desc": "Lsp rename",
+   "keys": [
+    "F2"
+   ]
+  },
+  "normal.move_document_end": {
+   "desc": "Move document end",
+   "keys": [
+    "Ctrl+End"
+   ]
+  },
+  "normal.move_document_start": {
+   "desc": "Normal context - Document navigation",
+   "keys": [
+    "Ctrl+Home"
+   ]
+  },
+  "normal.move_down": {
+   "desc": "Move down",
+   "keys": [
+    "Down"
+   ]
+  },
+  "normal.move_left": {
+   "desc": "Normal context - Basic movement",
+   "keys": [
+    "Left"
+   ]
+  },
+  "normal.move_line_down": {
+   "desc": "Move line down",
+   "keys": [
+    "Alt+Down"
+   ]
+  },
+  "normal.move_line_end": {
+   "desc": "Move line end",
+   "keys": [
+    "End"
+   ]
+  },
+  "normal.move_line_up": {
+   "desc": "Normal context - Move line/selection up/down",
+   "keys": [
+    "Alt+Up"
+   ]
+  },
+  "normal.move_page_down": {
+   "desc": "Move page down",
+   "keys": [
+    "Page_Down"
+   ]
+  },
+  "normal.move_page_up": {
+   "desc": "Move page up",
+   "keys": [
+    "Page_Up"
+   ]
+  },
+  "normal.move_right": {
+   "desc": "Move right",
+   "keys": [
+    "Right"
+   ]
+  },
+  "normal.move_up": {
+   "desc": "Move up",
+   "keys": [
+    "Up"
+   ]
+  },
+  "normal.move_word_end": {
+   "desc": "Move word end",
+   "keys": [
+    "Ctrl+Right"
+   ]
+  },
+  "normal.move_word_left": {
+   "desc": "Normal context - Word movement",
+   "keys": [
+    "Ctrl+Left",
+    "Alt+b"
+   ]
+  },
+  "normal.navigate_back": {
+   "desc": "Normal context - Position history",
+   "keys": [
+    "Alt+Left"
+   ]
+  },
+  "normal.navigate_forward": {
+   "desc": "Navigate forward",
+   "keys": [
+    "Alt+Right"
+   ]
+  },
+  "normal.new": {
+   "desc": "New",
+   "keys": [
+    "Ctrl+n"
+   ]
+  },
+  "normal.next_buffer": {
+   "desc": "Next buffer",
+   "keys": [
+    "Ctrl+Page_Down"
+   ]
+  },
+  "normal.next_split": {
+   "desc": "Normal context - Split navigation",
+   "keys": [
+    "Alt+]"
+   ]
+  },
+  "normal.open": {
+   "desc": "Open",
+   "keys": [
+    "Ctrl+o"
+   ]
+  },
+  "normal.open_live_grep": {
+   "desc": "Live Grep \u2014 open as floating overlay (issue #1796). Bound to Alt+/ rather than Ctrl+Shift+F because most terminals collapse Ctrl+Shift+F to Ctrl+F (which is already buffer-local search). Mnemonic: '/' is the search character in many editors.",
+   "keys": [
+    "Alt+/"
+   ]
+  },
+  "normal.open_terminal_in_dock": {
+   "desc": "Utility Dock \u2014 open a terminal inside the dock (mnemonic: backtick like tmux/VSCode terminal)",
+   "keys": [
+    "Alt+`"
+   ]
+  },
+  "normal.paste": {
+   "desc": "Paste",
+   "keys": [
+    "Ctrl+v"
+   ]
+  },
+  "normal.play_last_macro": {
+   "desc": "Play last recorded macro (F4)",
+   "keys": [
+    "F4"
+   ]
+  },
+  "normal.popup_focus": {
+   "desc": "Transfer keyboard focus to the topmost popup (LSP popups appear unfocused so they don't swallow the next keystroke). Bound in normal/fileExplorer rather than global so a user's own alt+t binding in either context wins at the same precedence level \u2014 global defaults would shadow the user's normal-context override.",
+   "keys": [
+    "Alt+t"
+   ]
+  },
+  "normal.prev_buffer": {
+   "desc": "Normal context - Buffer navigation",
+   "keys": [
+    "Ctrl+Page_Up"
+   ]
+  },
+  "normal.prev_split": {
+   "desc": "Prev split",
+   "keys": [
+    "Alt+["
+   ]
+  },
+  "normal.query_replace": {
+   "desc": "Query replace",
+   "keys": [
+    "Ctrl+Alt+r"
+   ]
+  },
+  "normal.quit": {
+   "desc": "Quit",
+   "keys": [
+    "Ctrl+q"
+   ]
+  },
+  "normal.redo": {
+   "desc": "Redo",
+   "keys": [
+    "Ctrl+y"
+   ]
+  },
+  "normal.remove_secondary_cursors": {
+   "desc": "Normal context - Cancel/Escape",
+   "keys": [
+    "Escape"
+   ]
+  },
+  "normal.replace": {
+   "desc": "Replace",
+   "keys": [
+    "Ctrl+r"
+   ]
+  },
+  "normal.resume_live_grep": {
+   "desc": "Live Grep \u2014 Resume with prior query, selection, and cached results without re-running ripgrep (issue #1796). Mnemonic: 'r' for Resume. The same physical key is `toggle_search_regex` in `prompt` context \u2014 disjoint contexts, no conflict.",
+   "keys": [
+    "Alt+r"
+   ]
+  },
+  "normal.save": {
+   "desc": "Normal context - File operations",
+   "keys": [
+    "Ctrl+s"
+   ]
+  },
+  "normal.scroll_down": {
+   "desc": "Scroll down",
+   "keys": [
+    "Ctrl+Down"
+   ]
+  },
+  "normal.scroll_tabs_left": {
+   "desc": "Normal context - Tab scrolling",
+   "keys": [
+    "Alt+Page_Up"
+   ]
+  },
+  "normal.scroll_tabs_right": {
+   "desc": "Scroll tabs right",
+   "keys": [
+    "Alt+Page_Down"
+   ]
+  },
+  "normal.scroll_up": {
+   "desc": "Normal context - Scrolling",
+   "keys": [
+    "Ctrl+Up"
+   ]
+  },
+  "normal.search": {
+   "desc": "Normal context - Search and replace",
+   "keys": [
+    "Ctrl+f"
+   ]
+  },
+  "normal.search_replace_next_match": {
+   "desc": "Jump to the next/previous Project Search & Replace match without leaving the editor (issue #2434). Lets you review a large result set one keystroke at a time instead of Down+Enter in the panel then Alt+] back. Ctrl+Alt+Arrow chosen because Alt+n/p and F3 are taken and arrows avoid the Ctrl+[ (ESC) / shifted-punctuation pitfalls.",
+   "keys": [
+    "Ctrl+Alt+Right"
+   ]
+  },
+  "normal.search_replace_prev_match": {
+   "desc": "Search replace prev match",
+   "keys": [
+    "Ctrl+Alt+Left"
+   ]
+  },
+  "normal.select_all": {
+   "desc": "Select all",
+   "keys": [
+    "Ctrl+a"
+   ]
+  },
+  "normal.select_document_end": {
+   "desc": "Select document end",
+   "keys": [
+    "Ctrl+Shift+End"
+   ]
+  },
+  "normal.select_document_start": {
+   "desc": "Select document start",
+   "keys": [
+    "Ctrl+Shift+Home"
+   ]
+  },
+  "normal.select_down": {
+   "desc": "Select down",
+   "keys": [
+    "Shift+Down"
+   ]
+  },
+  "normal.select_left": {
+   "desc": "Normal context - Selection",
+   "keys": [
+    "Shift+Left"
+   ]
+  },
+  "normal.select_line_end": {
+   "desc": "Select line end",
+   "keys": [
+    "Shift+End"
+   ]
+  },
+  "normal.select_page_down": {
+   "desc": "Select page down",
+   "keys": [
+    "Shift+Page_Down"
+   ]
+  },
+  "normal.select_page_up": {
+   "desc": "Select page up",
+   "keys": [
+    "Shift+Page_Up"
+   ]
+  },
+  "normal.select_right": {
+   "desc": "Select right",
+   "keys": [
+    "Shift+Right"
+   ]
+  },
+  "normal.select_smart_home": {
+   "desc": "Select smart home",
+   "keys": [
+    "Shift+Home"
+   ]
+  },
+  "normal.select_to_paragraph_down": {
+   "desc": "Jump to next empty line with selection",
+   "keys": [
+    "Ctrl+Shift+Down"
+   ]
+  },
+  "normal.select_to_paragraph_up": {
+   "desc": "Jump to previous empty line with selection",
+   "keys": [
+    "Ctrl+Shift+Up"
+   ]
+  },
+  "normal.select_up": {
+   "desc": "Select up",
+   "keys": [
+    "Shift+Up"
+   ]
+  },
+  "normal.select_word": {
+   "desc": "Normal context - Advanced selection",
+   "keys": [
+    "Ctrl+w"
+   ]
+  },
+  "normal.select_word_end": {
+   "desc": "Select word end",
+   "keys": [
+    "Ctrl+Shift+Right"
+   ]
+  },
+  "normal.select_word_left": {
+   "desc": "Select word left",
+   "keys": [
+    "Ctrl+Shift+Left"
+   ]
+  },
+  "normal.set_bookmark": {
+   "desc": "Normal context - Set Bookmarks (Ctrl+Shift+0-9)",
+   "keys": [
+    "Ctrl+Shift+0",
+    "Ctrl+Shift+1",
+    "Ctrl+Shift+2",
+    "Ctrl+Shift+3",
+    "Ctrl+Shift+4",
+    "Ctrl+Shift+5",
+    "Ctrl+Shift+6",
+    "Ctrl+Shift+7",
+    "Ctrl+Shift+8",
+    "Ctrl+Shift+9"
+   ]
+  },
+  "normal.shell_command": {
+   "desc": "Shell command - pipe buffer/selection through shell command to new buffer",
+   "keys": [
+    "Alt+Shift+\\"
+   ]
+  },
+  "normal.shell_command_replace": {
+   "desc": "Shell command replace - pipe buffer/selection through shell command and replace",
+   "keys": [
+    "Alt+Shift+\\"
+   ]
+  },
+  "normal.show_help": {
+   "desc": "Normal context - Help",
+   "keys": [
+    "F1"
+   ]
+  },
+  "normal.smart_home": {
+   "desc": "Smart home",
+   "keys": [
+    "Home"
+   ]
+  },
+  "normal.start_search_replace": {
+   "desc": "Project-wide Search and Replace panel. Mnemonic: 'A' for All files. Avoids Ctrl+Shift+F because many terminals collapse Ctrl+Shift+letter to Ctrl+letter (Ctrl+Shift+H \u2261 Ctrl+H \u2261 Backspace, Ctrl+Shift+L \u2261 Ctrl+L \u2261 form feed). Implements \u00a710 of docs/internal/search-replace-scope-replan-on-widgets.md.",
+   "keys": [
+    "Alt+a"
+   ]
+  },
+  "normal.stop_macro_recording": {
+   "desc": "Stop macro recording",
+   "keys": [
+    "F5"
+   ]
+  },
+  "normal.to_lower_case": {
+   "desc": "Transform to lowercase (Alt+L - Emacs M-l style)",
+   "keys": [
+    "Alt+l"
+   ]
+  },
+  "normal.to_upper_case": {
+   "desc": "Transform to uppercase (Alt+U)",
+   "keys": [
+    "Alt+u"
+   ]
+  },
+  "normal.toggle_comment": {
+   "desc": "Normal context - Smart editing",
+   "keys": [
+    "Ctrl+/"
+   ]
+  },
+  "normal.toggle_dock_focus": {
+   "desc": "Orchestrator dock \u2014 toggle keyboard focus between the editor/explorer area and the persistent left session dock (the dog-picture column). Press once to dive into the dock, again to return to the editor \u2014 same key both ways (the Zed/Yazelix focus-toggle model). When the dock is hidden it is opened and focused. Mnemonic: 'O' for Orchestrator. Bound per-context rather than globally so it does not shadow the live-grep prompt's Alt+O (toggle whole-word). The 'dock' binding lets you blur back out from inside the focused dock.",
+   "keys": [
+    "Alt+o"
+   ]
+  },
+  "normal.toggle_file_explorer": {
+   "desc": "Normal context - Toggle sidebar/file explorer visibility",
+   "keys": [
+    "Ctrl+b"
+   ]
+  },
+  "normal.toggle_utility_dock": {
+   "desc": "Utility Dock \u2014 focus / unfocus toggle. Avoids Alt+D because Ctrl+D (add_cursor_next_match) is in the multi-cursor cluster and the adjacency is muscle-memory-risky. Mnemonic: 'j' is 'down' in vim-ish navigation, matching the dock's bottom-of-screen home position.",
+   "keys": [
+    "Alt+j"
+   ]
+  },
+  "normal.tour_next": {
+   "desc": "Step through an open Code Tour without leaving the editor split, so you can read the code the step is about and still advance. Mnemonic n/p, matching the keys the tour panel itself uses. NOT Ctrl+Alt+brackets: terminals send Ctrl+[ as ESC, so Ctrl+Alt+[ arrived as Escape and closed the tour instead of stepping back \u2014 the same pitfall the Search & Replace binding below avoids. Alt+n/p are find-selection, plain Alt+brackets are split navigation. No-ops when no tour is open.",
+   "keys": [
+    "Ctrl+Alt+n"
+   ]
+  },
+  "normal.tour_prev": {
+   "desc": "Tour prev",
+   "keys": [
+    "Ctrl+Alt+p"
+   ]
+  },
+  "normal.transpose_chars": {
+   "desc": "Transpose characters (swap char before cursor with char at cursor)",
+   "keys": [
+    "Ctrl+t"
+   ]
+  },
+  "normal.undo": {
+   "desc": "Normal context - Editing",
+   "keys": [
+    "Ctrl+z"
+   ]
+  },
+  "popup.popup_cancel": {
+   "desc": "Popup cancel",
+   "keys": [
+    "Escape"
+   ]
+  },
+  "popup.popup_confirm": {
+   "desc": "Popup confirm",
+   "keys": [
+    "Return"
+   ]
+  },
+  "popup.popup_page_down": {
+   "desc": "Popup page down",
+   "keys": [
+    "Page_Down"
+   ]
+  },
+  "popup.popup_page_up": {
+   "desc": "Popup page up",
+   "keys": [
+    "Page_Up"
+   ]
+  },
+  "popup.popup_select_next": {
+   "desc": "Popup select next",
+   "keys": [
+    "Down"
+   ]
+  },
+  "popup.popup_select_prev": {
+   "desc": "Popup context - Navigation",
+   "keys": [
+    "Up"
+   ]
+  },
+  "prompt.cycle_live_grep_provider": {
+   "desc": "Live Grep prompt \u2014 cycle to the next *available* search provider. Built-ins are git-grep \u2192 rg \u2192 ag \u2192 ack \u2192 grep (git-grep first when inside a repo, falls through otherwise); user plugins can register more via editor.getPluginApi(\"live-grep\")?.registerProvider(...). Skips providers whose isAvailable() returns false. Mnemonic: 'p' for Provider.",
+   "keys": [
+    "Alt+p"
+   ]
+  },
+  "prompt.file_browser_toggle_detect_encoding": {
+   "desc": "File browser - toggle encoding detection (mnemonic: E for Encoding)",
+   "keys": [
+    "Alt+e"
+   ]
+  },
+  "prompt.file_browser_toggle_hidden": {
+   "desc": "File browser - toggle hidden files (mnemonic: dotfiles start with '.')",
+   "keys": [
+    "Alt+."
+   ]
+  },
+  "prompt.live_grep_export_quickfix": {
+   "desc": "Live Grep prompt \u2014 export current results to Utility Dock as Quickfix (Alt+Q; Ctrl+Q is reserved for quit)",
+   "keys": [
+    "Alt+q",
+    "Alt+m"
+   ]
+  },
+  "prompt.live_grep_toggle_buffers": {
+   "desc": "Universal Search overlay \u2014 toggle the 'Open buffers' (unsaved edits) scope. Mnemonic: 'u' for Unsaved ('b' is taken by prompt_move_word_left).",
+   "keys": [
+    "Alt+u"
+   ]
+  },
+  "prompt.live_grep_toggle_case": {
+   "desc": "Universal Search overlay \u2014 toggle the 'Case' match mode (off by default: a search for 'todo' finds 'TODO'). Alt+C in the *narrower* searchPrompt context is the find prompt's own toggle_search_case_sensitive, which wins there, so one chord means 'flip case sensitivity' in both search UIs.",
+   "keys": [
+    "Alt+c"
+   ]
+  },
+  "prompt.live_grep_toggle_diagnostics": {
+   "desc": "Universal Search overlay \u2014 toggle the 'Diagnostics' scope (off by default). Mnemonic: 'd' for Diagnostics.",
+   "keys": [
+    "Alt+d"
+   ]
+  },
+  "prompt.live_grep_toggle_files": {
+   "desc": "Universal Search overlay \u2014 toggle the 'Project files' scope. Resolves to the live_grep plugin handler (unknown action names dispatch as plugin actions). Mnemonic: 'l' for fiLes ('f' is taken by prompt_move_word_right).",
+   "keys": [
+    "Alt+l"
+   ]
+  },
+  "prompt.live_grep_toggle_ignored": {
+   "desc": "Universal Search overlay \u2014 toggle the 'Ignored & hidden files' scope (off by default). Mnemonic: 'i' for Ignored, the letter the toolbar underlines. The search/replace prompt's own Alt+I (toggle_search_confirm_each) is bound in `searchPrompt`, which is consulted before `prompt`, so the two never collide.",
+   "keys": [
+    "Alt+i"
+   ]
+  },
+  "prompt.live_grep_toggle_regex": {
+   "desc": "Universal Search overlay \u2014 toggle the 'Regex' match mode (on by default). Mnemonic: 'g' for reGex ('r' is taken by toggle_search_regex in the find prompt).",
+   "keys": [
+    "Alt+g"
+   ]
+  },
+  "prompt.live_grep_toggle_terminals": {
+   "desc": "Universal Search overlay \u2014 toggle the 'Terminals' scope (terminal scrollback; on by default). Mnemonic: 't' for Terminals.",
+   "keys": [
+    "Alt+t"
+   ]
+  },
+  "prompt.live_grep_toggle_word": {
+   "desc": "Universal Search overlay \u2014 toggle the 'Whole word' match mode. Mnemonic: 'o' for wOrd ('w' is taken by toggle_search_whole_word in the find prompt).",
+   "keys": [
+    "Alt+o"
+   ]
+  },
+  "prompt.live_grep_toggle_workspaces": {
+   "desc": "Universal Search overlay \u2014 toggle 'All workspaces' (off by default): search every open workspace, results grouped by workspace. Mnemonic: 'a' for All. Alt+A in the normal context is start_search_replace; inside a prompt this binding wins.",
+   "keys": [
+    "Alt+a"
+   ]
+  },
+  "prompt.prompt_accept_suggestion": {
+   "desc": "Prompt accept suggestion",
+   "keys": [
+    "Tab"
+   ]
+  },
+  "prompt.prompt_backspace": {
+   "desc": "Prompt backspace",
+   "keys": [
+    "BackSpace"
+   ]
+  },
+  "prompt.prompt_cancel": {
+   "desc": "Prompt cancel",
+   "keys": [
+    "Escape"
+   ]
+  },
+  "prompt.prompt_confirm": {
+   "desc": "Prompt context - Navigation",
+   "keys": [
+    "Return",
+    "Ctrl+f"
+   ]
+  },
+  "prompt.prompt_copy": {
+   "desc": "Prompt context - Clipboard",
+   "keys": [
+    "Ctrl+c"
+   ]
+  },
+  "prompt.prompt_cut": {
+   "desc": "Prompt cut",
+   "keys": [
+    "Ctrl+x"
+   ]
+  },
+  "prompt.prompt_delete": {
+   "desc": "Prompt delete",
+   "keys": [
+    "Delete"
+   ]
+  },
+  "prompt.prompt_delete_to_line_end": {
+   "desc": "Prompt context - Delete to end of line (Ctrl+K)",
+   "keys": [
+    "Ctrl+k"
+   ]
+  },
+  "prompt.prompt_delete_word_backward": {
+   "desc": "Prompt context - Word deletion",
+   "keys": [
+    "Ctrl+BackSpace",
+    "Ctrl+h",
+    "Ctrl+w"
+   ]
+  },
+  "prompt.prompt_delete_word_forward": {
+   "desc": "Prompt delete word forward",
+   "keys": [
+    "Ctrl+Delete"
+   ]
+  },
+  "prompt.prompt_move_end": {
+   "desc": "Prompt move end",
+   "keys": [
+    "End",
+    "Ctrl+e"
+   ]
+  },
+  "prompt.prompt_move_end_selecting": {
+   "desc": "Prompt move end selecting",
+   "keys": [
+    "Shift+End"
+   ]
+  },
+  "prompt.prompt_move_home_selecting": {
+   "desc": "Prompt move home selecting",
+   "keys": [
+    "Shift+Home"
+   ]
+  },
+  "prompt.prompt_move_left": {
+   "desc": "Prompt move left",
+   "keys": [
+    "Left"
+   ]
+  },
+  "prompt.prompt_move_left_selecting": {
+   "desc": "Prompt context - Selection",
+   "keys": [
+    "Shift+Left"
+   ]
+  },
+  "prompt.prompt_move_right": {
+   "desc": "Prompt move right",
+   "keys": [
+    "Right"
+   ]
+  },
+  "prompt.prompt_move_right_selecting": {
+   "desc": "Prompt move right selecting",
+   "keys": [
+    "Shift+Right"
+   ]
+  },
+  "prompt.prompt_move_start": {
+   "desc": "Prompt move start",
+   "keys": [
+    "Home"
+   ]
+  },
+  "prompt.prompt_move_word_left": {
+   "desc": "Prompt move word left",
+   "keys": [
+    "Ctrl+Left",
+    "Alt+b"
+   ]
+  },
+  "prompt.prompt_move_word_right": {
+   "desc": "Prompt move word right",
+   "keys": [
+    "Ctrl+Right",
+    "Alt+f"
+   ]
+  },
+  "prompt.prompt_page_down": {
+   "desc": "Prompt page down",
+   "keys": [
+    "Page_Down"
+   ]
+  },
+  "prompt.prompt_page_up": {
+   "desc": "Prompt page up",
+   "keys": [
+    "Page_Up"
+   ]
+  },
+  "prompt.prompt_paste": {
+   "desc": "Prompt paste",
+   "keys": [
+    "Ctrl+v"
+   ]
+  },
+  "prompt.prompt_select_all": {
+   "desc": "Prompt select all",
+   "keys": [
+    "Ctrl+a"
+   ]
+  },
+  "prompt.prompt_select_next": {
+   "desc": "Prompt select next",
+   "keys": [
+    "Down"
+   ]
+  },
+  "prompt.prompt_select_prev": {
+   "desc": "Prompt select prev",
+   "keys": [
+    "Up"
+   ]
+  },
+  "prompt.prompt_select_word_left": {
+   "desc": "Prompt select word left",
+   "keys": [
+    "Ctrl+Shift+Left"
+   ]
+  },
+  "prompt.prompt_select_word_right": {
+   "desc": "Prompt select word right",
+   "keys": [
+    "Ctrl+Shift+Right"
+   ]
+  },
+  "searchPrompt.find_next": {
+   "desc": "Step through matches without closing the search bar (VS Code / browser find)",
+   "keys": [
+    "F3"
+   ]
+  },
+  "searchPrompt.find_previous": {
+   "desc": "Find previous",
+   "keys": [
+    "Shift+F3",
+    "Ctrl+Shift+n"
+   ]
+  },
+  "searchPrompt.toggle_search_case_sensitive": {
+   "desc": "Search options \u2014 bound in the narrower 'searchPrompt' context (a sub-context of 'prompt' that is active only while a find/replace prompt is up). This keeps Alt+C/Alt+W/Alt+R/Alt+I from firing in unrelated prompts (e.g. the save/discard/cancel close confirmation), where Alt+W previously toggled whole-word match mode instead of being inert. searchPrompt falls through to 'prompt' for all generic editing keys.",
+   "keys": [
+    "Alt+c"
+   ]
+  },
+  "searchPrompt.toggle_search_confirm_each": {
+   "desc": "Toggle confirm each in search/replace (mnemonic: I for Interactive)",
+   "keys": [
+    "Alt+i"
+   ]
+  },
+  "searchPrompt.toggle_search_regex": {
+   "desc": "Toggle search regex",
+   "keys": [
+    "Alt+r"
+   ]
+  },
+  "searchPrompt.toggle_search_whole_word": {
+   "desc": "Toggle search whole word",
+   "keys": [
+    "Alt+w"
+   ]
+  },
+  "settings.close_settings": {
+   "desc": "Settings context - Navigation and actions",
+   "keys": [
+    "Escape"
+   ]
+  },
+  "settings.settings_activate": {
+   "desc": "Settings activate",
+   "keys": [
+    "Return"
+   ]
+  },
+  "settings.settings_help": {
+   "desc": "Settings help",
+   "keys": [
+    "?"
+   ]
+  },
+  "settings.settings_inherit": {
+   "desc": "Settings inherit",
+   "keys": [
+    "Delete"
+   ]
+  },
+  "settings.settings_search": {
+   "desc": "Settings search",
+   "keys": [
+    "/"
+   ]
+  },
+  "terminal.focus_next_sidebar_section": {
+   "desc": "Focus next sidebar section",
+   "keys": [
+    "Alt+Shift+n"
+   ]
+  },
+  "terminal.focus_prev_sidebar_section": {
+   "desc": "Focus prev sidebar section",
+   "keys": [
+    "Alt+Shift+p"
+   ]
+  },
+  "terminal.terminal_escape": {
+   "desc": "Terminal context - Exit terminal mode (Ctrl+Space)",
+   "keys": [
+    "Ctrl+space",
+    "Ctrl+]"
+   ]
+  },
+  "terminal.terminal_paste": {
+   "desc": "Terminal context - Paste clipboard contents (Ctrl+V)",
+   "keys": [
+    "Ctrl+v"
+   ]
+  },
+  "terminal.toggle_dock_focus": {
+   "desc": "Toggle dock focus",
+   "keys": [
+    "Alt+o"
+   ]
+  },
+  "terminal.toggle_keyboard_capture": {
+   "desc": "Terminal context - Toggle keyboard capture (F9)",
+   "keys": [
+    "F9"
+   ]
+  }
+ },
+ "gnome": {
+  "media.battery-status": {
+   "desc": "Battery status",
+   "keys": []
+  },
+  "media.battery-status-static": {
+   "desc": "Battery status static",
+   "keys": [
+    "XF86Battery"
+   ]
+  },
+  "media.calculator": {
+   "desc": "Calculator",
+   "keys": []
+  },
+  "media.calculator-static": {
+   "desc": "Calculator static",
+   "keys": [
+    "XF86Calculator"
+   ]
+  },
+  "media.control-center": {
+   "desc": "Control center",
+   "keys": []
+  },
+  "media.control-center-static": {
+   "desc": "Control center static",
+   "keys": [
+    "XF86Tools"
+   ]
+  },
+  "media.decrease-text-size": {
+   "desc": "Decrease text size",
+   "keys": []
+  },
+  "media.eject": {
+   "desc": "Eject",
+   "keys": []
+  },
+  "media.eject-static": {
+   "desc": "Eject static",
+   "keys": [
+    "XF86Eject"
+   ]
+  },
+  "media.email": {
+   "desc": "Email",
+   "keys": []
+  },
+  "media.email-static": {
+   "desc": "Email static",
+   "keys": [
+    "XF86Mail"
+   ]
+  },
+  "media.help": {
+   "desc": "Help",
+   "keys": [
+    "Super+F1"
+   ]
+  },
+  "media.hibernate": {
+   "desc": "Hibernate",
+   "keys": []
+  },
+  "media.hibernate-static": {
+   "desc": "Hibernate static",
+   "keys": [
+    "XF86Suspend",
+    "XF86Hibernate"
+   ]
+  },
+  "media.home": {
+   "desc": "Home",
+   "keys": []
+  },
+  "media.home-static": {
+   "desc": "Home static",
+   "keys": [
+    "XF86Explorer"
+   ]
+  },
+  "media.increase-text-size": {
+   "desc": "Increase text size",
+   "keys": []
+  },
+  "media.keyboard-brightness-down": {
+   "desc": "Keyboard brightness down",
+   "keys": []
+  },
+  "media.keyboard-brightness-down-static": {
+   "desc": "Keyboard brightness down static",
+   "keys": [
+    "XF86KbdBrightnessDown"
+   ]
+  },
+  "media.keyboard-brightness-toggle": {
+   "desc": "Keyboard brightness toggle",
+   "keys": []
+  },
+  "media.keyboard-brightness-toggle-static": {
+   "desc": "Keyboard brightness toggle static",
+   "keys": [
+    "XF86KbdLightOnOff"
+   ]
+  },
+  "media.keyboard-brightness-up": {
+   "desc": "Keyboard brightness up",
+   "keys": []
+  },
+  "media.keyboard-brightness-up-static": {
+   "desc": "Keyboard brightness up static",
+   "keys": [
+    "XF86KbdBrightnessUp"
+   ]
+  },
+  "media.logout": {
+   "desc": "Logout",
+   "keys": [
+    "Ctrl+Alt+Delete"
+   ]
+  },
+  "media.magnifier": {
+   "desc": "Magnifier",
+   "keys": [
+    "Alt+Super+8"
+   ]
+  },
+  "media.magnifier-zoom-in": {
+   "desc": "Magnifier zoom in",
+   "keys": [
+    "Alt+Super+="
+   ]
+  },
+  "media.magnifier-zoom-out": {
+   "desc": "Magnifier zoom out",
+   "keys": [
+    "Alt+Super+-"
+   ]
+  },
+  "media.media": {
+   "desc": "Media",
+   "keys": []
+  },
+  "media.media-static": {
+   "desc": "Media static",
+   "keys": [
+    "XF86AudioMedia"
+   ]
+  },
+  "media.mic-mute": {
+   "desc": "Mic mute",
+   "keys": []
+  },
+  "media.mic-mute-static": {
+   "desc": "Mic mute static",
+   "keys": [
+    "XF86AudioMicMute"
+   ]
+  },
+  "media.next": {
+   "desc": "Next",
+   "keys": []
+  },
+  "media.next-static": {
+   "desc": "Next static",
+   "keys": [
+    "XF86AudioNext",
+    "Ctrl+XF86AudioNext"
+   ]
+  },
+  "media.on-screen-keyboard": {
+   "desc": "On screen keyboard",
+   "keys": []
+  },
+  "media.pause": {
+   "desc": "Pause",
+   "keys": []
+  },
+  "media.pause-static": {
+   "desc": "Pause static",
+   "keys": [
+    "XF86AudioPause"
+   ]
+  },
+  "media.play": {
+   "desc": "Play",
+   "keys": []
+  },
+  "media.play-static": {
+   "desc": "Play static",
+   "keys": [
+    "XF86AudioPlay",
+    "Ctrl+XF86AudioPlay"
+   ]
+  },
+  "media.playback-forward": {
+   "desc": "Playback forward",
+   "keys": []
+  },
+  "media.playback-forward-static": {
+   "desc": "Playback forward static",
+   "keys": [
+    "XF86AudioForward"
+   ]
+  },
+  "media.playback-random": {
+   "desc": "Playback random",
+   "keys": []
+  },
+  "media.playback-random-static": {
+   "desc": "Playback random static",
+   "keys": [
+    "XF86AudioRandomPlay"
+   ]
+  },
+  "media.playback-repeat": {
+   "desc": "Playback repeat",
+   "keys": []
+  },
+  "media.playback-repeat-static": {
+   "desc": "Playback repeat static",
+   "keys": [
+    "XF86AudioRepeat"
+   ]
+  },
+  "media.playback-rewind": {
+   "desc": "Playback rewind",
+   "keys": []
+  },
+  "media.playback-rewind-static": {
+   "desc": "Playback rewind static",
+   "keys": [
+    "XF86AudioRewind"
+   ]
+  },
+  "media.power": {
+   "desc": "Power",
+   "keys": []
+  },
+  "media.power-static": {
+   "desc": "Power static",
+   "keys": [
+    "XF86PowerOff"
+   ]
+  },
+  "media.previous": {
+   "desc": "Previous",
+   "keys": []
+  },
+  "media.previous-static": {
+   "desc": "Previous static",
+   "keys": [
+    "XF86AudioPrev",
+    "Ctrl+XF86AudioPrev"
+   ]
+  },
+  "media.reboot": {
+   "desc": "Reboot",
+   "keys": []
+  },
+  "media.rfkill": {
+   "desc": "Rfkill",
+   "keys": []
+  },
+  "media.rfkill-bluetooth": {
+   "desc": "Rfkill bluetooth",
+   "keys": []
+  },
+  "media.rfkill-bluetooth-static": {
+   "desc": "Rfkill bluetooth static",
+   "keys": [
+    "XF86Bluetooth"
+   ]
+  },
+  "media.rfkill-static": {
+   "desc": "Rfkill static",
+   "keys": [
+    "XF86WLAN",
+    "XF86UWB",
+    "XF86RFKill"
+   ]
+  },
+  "media.rotate-video-lock": {
+   "desc": "Rotate video lock",
+   "keys": []
+  },
+  "media.rotate-video-lock-static": {
+   "desc": "Rotate video lock static",
+   "keys": [
+    "Super+o",
+    "XF86RotationLockToggle"
+   ]
+  },
+  "media.screenreader": {
+   "desc": "Screenreader",
+   "keys": [
+    "Alt+Super+s"
+   ]
+  },
+  "media.screensaver": {
+   "desc": "Screensaver",
+   "keys": [
+    "Super+l"
+   ]
+  },
+  "media.screensaver-static": {
+   "desc": "Screensaver static",
+   "keys": [
+    "XF86ScreenSaver"
+   ]
+  },
+  "media.search": {
+   "desc": "Search",
+   "keys": []
+  },
+  "media.search-static": {
+   "desc": "Search static",
+   "keys": [
+    "XF86Search"
+   ]
+  },
+  "media.shutdown": {
+   "desc": "Shutdown",
+   "keys": []
+  },
+  "media.stop": {
+   "desc": "Stop",
+   "keys": []
+  },
+  "media.stop-static": {
+   "desc": "Stop static",
+   "keys": [
+    "XF86AudioStop"
+   ]
+  },
+  "media.suspend": {
+   "desc": "Suspend",
+   "keys": []
+  },
+  "media.suspend-static": {
+   "desc": "Suspend static",
+   "keys": [
+    "XF86Sleep"
+   ]
+  },
+  "media.terminal": {
+   "desc": "Terminal",
+   "keys": [
+    "Ctrl+Alt+t"
+   ]
+  },
+  "media.toggle-contrast": {
+   "desc": "Toggle contrast",
+   "keys": []
+  },
+  "media.touchpad-off": {
+   "desc": "Touchpad off",
+   "keys": []
+  },
+  "media.touchpad-off-static": {
+   "desc": "Touchpad off static",
+   "keys": [
+    "XF86TouchpadOff"
+   ]
+  },
+  "media.touchpad-on": {
+   "desc": "Touchpad on",
+   "keys": []
+  },
+  "media.touchpad-on-static": {
+   "desc": "Touchpad on static",
+   "keys": [
+    "XF86TouchpadOn"
+   ]
+  },
+  "media.touchpad-toggle": {
+   "desc": "Touchpad toggle",
+   "keys": []
+  },
+  "media.touchpad-toggle-static": {
+   "desc": "Touchpad toggle static",
+   "keys": [
+    "XF86TouchpadToggle",
+    "Ctrl+Super+XF86TouchpadToggle"
+   ]
+  },
+  "media.volume-down": {
+   "desc": "Volume down",
+   "keys": []
+  },
+  "media.volume-down-precise": {
+   "desc": "Volume down precise",
+   "keys": []
+  },
+  "media.volume-down-precise-static": {
+   "desc": "Volume down precise static",
+   "keys": [
+    "Shift+XF86AudioLowerVolume",
+    "Ctrl+Shift+XF86AudioLowerVolume"
+   ]
+  },
+  "media.volume-down-quiet": {
+   "desc": "Volume down quiet",
+   "keys": []
+  },
+  "media.volume-down-quiet-static": {
+   "desc": "Volume down quiet static",
+   "keys": [
+    "Alt+XF86AudioLowerVolume",
+    "Ctrl+Alt+XF86AudioLowerVolume"
+   ]
+  },
+  "media.volume-down-static": {
+   "desc": "Volume down static",
+   "keys": [
+    "XF86AudioLowerVolume",
+    "Ctrl+XF86AudioLowerVolume"
+   ]
+  },
+  "media.volume-mute": {
+   "desc": "Volume mute",
+   "keys": []
+  },
+  "media.volume-mute-quiet": {
+   "desc": "Volume mute quiet",
+   "keys": []
+  },
+  "media.volume-mute-quiet-static": {
+   "desc": "Volume mute quiet static",
+   "keys": [
+    "Alt+XF86AudioMute"
+   ]
+  },
+  "media.volume-mute-static": {
+   "desc": "Volume mute static",
+   "keys": [
+    "XF86AudioMute"
+   ]
+  },
+  "media.volume-up": {
+   "desc": "Volume up",
+   "keys": []
+  },
+  "media.volume-up-precise": {
+   "desc": "Volume up precise",
+   "keys": []
+  },
+  "media.volume-up-precise-static": {
+   "desc": "Volume up precise static",
+   "keys": [
+    "Shift+XF86AudioRaiseVolume",
+    "Ctrl+Shift+XF86AudioRaiseVolume"
+   ]
+  },
+  "media.volume-up-quiet": {
+   "desc": "Volume up quiet",
+   "keys": []
+  },
+  "media.volume-up-quiet-static": {
+   "desc": "Volume up quiet static",
+   "keys": [
+    "Alt+XF86AudioRaiseVolume",
+    "Ctrl+Alt+XF86AudioRaiseVolume"
+   ]
+  },
+  "media.volume-up-static": {
+   "desc": "Volume up static",
+   "keys": [
+    "XF86AudioRaiseVolume",
+    "Ctrl+XF86AudioRaiseVolume"
+   ]
+  },
+  "media.www": {
+   "desc": "Www",
+   "keys": []
+  },
+  "media.www-static": {
+   "desc": "Www static",
+   "keys": [
+    "XF86WWW"
+   ]
+  },
+  "mutter.cancel-input-capture": {
+   "desc": "Cancel input capture",
+   "keys": [
+    "Shift+Super+Escape"
+   ]
+  },
+  "mutter.rotate-monitor": {
+   "desc": "Rotate monitor",
+   "keys": [
+    "XF86RotateWindows"
+   ]
+  },
+  "mutter.switch-monitor": {
+   "desc": "Switch monitor",
+   "keys": [
+    "Super+p",
+    "XF86Display"
+   ]
+  },
+  "mutter.toggle-tiled-left": {
+   "desc": "Toggle tiled left",
+   "keys": [
+    "Super+Left"
+   ]
+  },
+  "mutter.toggle-tiled-right": {
+   "desc": "Toggle tiled right",
+   "keys": [
+    "Super+Right"
+   ]
+  },
+  "shell.focus-active-notification": {
+   "desc": "Focus active notification",
+   "keys": [
+    "Super+n"
+   ]
+  },
+  "shell.open-new-window-application-1": {
+   "desc": "Open new window application 1",
+   "keys": [
+    "Ctrl+Super+1"
+   ]
+  },
+  "shell.open-new-window-application-2": {
+   "desc": "Open new window application 2",
+   "keys": [
+    "Ctrl+Super+2"
+   ]
+  },
+  "shell.open-new-window-application-3": {
+   "desc": "Open new window application 3",
+   "keys": [
+    "Ctrl+Super+3"
+   ]
+  },
+  "shell.open-new-window-application-4": {
+   "desc": "Open new window application 4",
+   "keys": [
+    "Ctrl+Super+4"
+   ]
+  },
+  "shell.open-new-window-application-5": {
+   "desc": "Open new window application 5",
+   "keys": [
+    "Ctrl+Super+5"
+   ]
+  },
+  "shell.open-new-window-application-6": {
+   "desc": "Open new window application 6",
+   "keys": [
+    "Ctrl+Super+6"
+   ]
+  },
+  "shell.open-new-window-application-7": {
+   "desc": "Open new window application 7",
+   "keys": [
+    "Ctrl+Super+7"
+   ]
+  },
+  "shell.open-new-window-application-8": {
+   "desc": "Open new window application 8",
+   "keys": [
+    "Ctrl+Super+8"
+   ]
+  },
+  "shell.open-new-window-application-9": {
+   "desc": "Open new window application 9",
+   "keys": [
+    "Ctrl+Super+9"
+   ]
+  },
+  "shell.screen-brightness-cycle": {
+   "desc": "Screen brightness cycle",
+   "keys": [
+    "XF86MonBrightnessCycle"
+   ]
+  },
+  "shell.screen-brightness-cycle-monitor": {
+   "desc": "Screen brightness cycle monitor",
+   "keys": [
+    "Shift+XF86MonBrightnessCycle"
+   ]
+  },
+  "shell.screen-brightness-down": {
+   "desc": "Screen brightness down",
+   "keys": [
+    "XF86MonBrightnessDown"
+   ]
+  },
+  "shell.screen-brightness-down-monitor": {
+   "desc": "Screen brightness down monitor",
+   "keys": [
+    "Shift+XF86MonBrightnessDown"
+   ]
+  },
+  "shell.screen-brightness-up": {
+   "desc": "Screen brightness up",
+   "keys": [
+    "XF86MonBrightnessUp"
+   ]
+  },
+  "shell.screen-brightness-up-monitor": {
+   "desc": "Screen brightness up monitor",
+   "keys": [
+    "Shift+XF86MonBrightnessUp"
+   ]
+  },
+  "shell.screenshot": {
+   "desc": "Screenshot",
+   "keys": [
+    "Shift+Print"
+   ]
+  },
+  "shell.screenshot-window": {
+   "desc": "Screenshot window",
+   "keys": [
+    "Alt+Print"
+   ]
+  },
+  "shell.shift-overview-down": {
+   "desc": "Shift overview down",
+   "keys": [
+    "Alt+Super+Down"
+   ]
+  },
+  "shell.shift-overview-up": {
+   "desc": "Shift overview up",
+   "keys": [
+    "Alt+Super+Up"
+   ]
+  },
+  "shell.show-screen-recording-ui": {
+   "desc": "Show screen recording ui",
+   "keys": [
+    "Ctrl+Alt+Shift+r"
+   ]
+  },
+  "shell.show-screenshot-ui": {
+   "desc": "Show screenshot ui",
+   "keys": [
+    "Print"
+   ]
+  },
+  "shell.switch-to-application-1": {
+   "desc": "Switch to application 1",
+   "keys": [
+    "Super+1"
+   ]
+  },
+  "shell.switch-to-application-2": {
+   "desc": "Switch to application 2",
+   "keys": [
+    "Super+2"
+   ]
+  },
+  "shell.switch-to-application-3": {
+   "desc": "Switch to application 3",
+   "keys": [
+    "Super+3"
+   ]
+  },
+  "shell.switch-to-application-4": {
+   "desc": "Switch to application 4",
+   "keys": [
+    "Super+4"
+   ]
+  },
+  "shell.switch-to-application-5": {
+   "desc": "Switch to application 5",
+   "keys": [
+    "Super+5"
+   ]
+  },
+  "shell.switch-to-application-6": {
+   "desc": "Switch to application 6",
+   "keys": [
+    "Super+6"
+   ]
+  },
+  "shell.switch-to-application-7": {
+   "desc": "Switch to application 7",
+   "keys": [
+    "Super+7"
+   ]
+  },
+  "shell.switch-to-application-8": {
+   "desc": "Switch to application 8",
+   "keys": [
+    "Super+8"
+   ]
+  },
+  "shell.switch-to-application-9": {
+   "desc": "Switch to application 9",
+   "keys": [
+    "Super+9"
+   ]
+  },
+  "shell.toggle-application-view": {
+   "desc": "Toggle application view",
+   "keys": [
+    "Super+a"
+   ]
+  },
+  "shell.toggle-message-tray": {
+   "desc": "Toggle message tray",
+   "keys": [
+    "Super+v",
+    "Super+m"
+   ]
+  },
+  "shell.toggle-quick-settings": {
+   "desc": "Toggle quick settings",
+   "keys": [
+    "Super+s"
+   ]
+  },
+  "wm.activate-window-menu": {
+   "desc": "Activate window menu",
+   "keys": [
+    "Alt+space"
+   ]
+  },
+  "wm.begin-move": {
+   "desc": "Begin move",
+   "keys": [
+    "Alt+F7"
+   ]
+  },
+  "wm.begin-resize": {
+   "desc": "Begin resize",
+   "keys": [
+    "Alt+F8"
+   ]
+  },
+  "wm.close": {
+   "desc": "Close",
+   "keys": [
+    "Alt+F4"
+   ]
+  },
+  "wm.cycle-group": {
+   "desc": "Cycle group",
+   "keys": [
+    "Alt+F6"
+   ]
+  },
+  "wm.cycle-group-backward": {
+   "desc": "Cycle group backward",
+   "keys": [
+    "Alt+Shift+F6"
+   ]
+  },
+  "wm.cycle-panels": {
+   "desc": "Cycle panels",
+   "keys": [
+    "Ctrl+Alt+Escape"
+   ]
+  },
+  "wm.cycle-panels-backward": {
+   "desc": "Cycle panels backward",
+   "keys": [
+    "Ctrl+Alt+Shift+Escape"
+   ]
+  },
+  "wm.cycle-windows": {
+   "desc": "Cycle windows",
+   "keys": [
+    "Alt+Escape"
+   ]
+  },
+  "wm.cycle-windows-backward": {
+   "desc": "Cycle windows backward",
+   "keys": [
+    "Alt+Shift+Escape"
+   ]
+  },
+  "wm.minimize": {
+   "desc": "Minimize",
+   "keys": [
+    "Super+h"
+   ]
+  },
+  "wm.move-to-monitor-down": {
+   "desc": "Move to monitor down",
+   "keys": [
+    "Shift+Super+Down"
+   ]
+  },
+  "wm.move-to-monitor-left": {
+   "desc": "Move to monitor left",
+   "keys": [
+    "Shift+Super+Left"
+   ]
+  },
+  "wm.move-to-monitor-right": {
+   "desc": "Move to monitor right",
+   "keys": [
+    "Shift+Super+Right"
+   ]
+  },
+  "wm.move-to-monitor-up": {
+   "desc": "Move to monitor up",
+   "keys": [
+    "Shift+Super+Up"
+   ]
+  },
+  "wm.move-to-workspace-1": {
+   "desc": "Move to workspace 1",
+   "keys": [
+    "Shift+Super+Home"
+   ]
+  },
+  "wm.move-to-workspace-down": {
+   "desc": "Move to workspace down",
+   "keys": [
+    "Ctrl+Alt+Shift+Down"
+   ]
+  },
+  "wm.move-to-workspace-last": {
+   "desc": "Move to workspace last",
+   "keys": [
+    "Shift+Super+End"
+   ]
+  },
+  "wm.move-to-workspace-left": {
+   "desc": "Move to workspace left",
+   "keys": [
+    "Shift+Super+Page_Up",
+    "Shift+Super+KP_Prior",
+    "Alt+Shift+Super+Left",
+    "Ctrl+Alt+Shift+Left"
+   ]
+  },
+  "wm.move-to-workspace-right": {
+   "desc": "Move to workspace right",
+   "keys": [
+    "Shift+Super+Page_Down",
+    "Shift+Super+KP_Next",
+    "Alt+Shift+Super+Right",
+    "Ctrl+Alt+Shift+Right"
+   ]
+  },
+  "wm.move-to-workspace-up": {
+   "desc": "Move to workspace up",
+   "keys": [
+    "Ctrl+Alt+Shift+Up"
+   ]
+  },
+  "wm.panel-run-dialog": {
+   "desc": "Panel run dialog",
+   "keys": [
+    "Alt+F2"
+   ]
+  },
+  "wm.show-desktop": {
+   "desc": "Show desktop",
+   "keys": [
+    "Ctrl+Super+d",
+    "Ctrl+Alt+d",
+    "Super+d"
+   ]
+  },
+  "wm.switch-applications": {
+   "desc": "Switch applications",
+   "keys": [
+    "Super+Tab"
+   ]
+  },
+  "wm.switch-applications-backward": {
+   "desc": "Switch applications backward",
+   "keys": [
+    "Shift+Super+Tab"
+   ]
+  },
+  "wm.switch-group": {
+   "desc": "Switch group",
+   "keys": [
+    "Super+Above_Tab",
+    "Alt+Above_Tab"
+   ]
+  },
+  "wm.switch-group-backward": {
+   "desc": "Switch group backward",
+   "keys": [
+    "Shift+Super+Above_Tab",
+    "Alt+Shift+Above_Tab"
+   ]
+  },
+  "wm.switch-input-source": {
+   "desc": "Switch input source",
+   "keys": [
+    "Super+space",
+    "XF86Keyboard"
+   ]
+  },
+  "wm.switch-input-source-backward": {
+   "desc": "Switch input source backward",
+   "keys": [
+    "Shift+Super+space",
+    "Shift+XF86Keyboard"
+   ]
+  },
+  "wm.switch-panels": {
+   "desc": "Switch panels",
+   "keys": [
+    "Ctrl+Alt+Tab"
+   ]
+  },
+  "wm.switch-panels-backward": {
+   "desc": "Switch panels backward",
+   "keys": [
+    "Ctrl+Alt+Shift+Tab"
+   ]
+  },
+  "wm.switch-to-workspace-1": {
+   "desc": "Switch to workspace 1",
+   "keys": [
+    "Super+Home"
+   ]
+  },
+  "wm.switch-to-workspace-down": {
+   "desc": "Switch to workspace down",
+   "keys": [
+    "Ctrl+Alt+Down"
+   ]
+  },
+  "wm.switch-to-workspace-last": {
+   "desc": "Switch to workspace last",
+   "keys": [
+    "Super+End"
+   ]
+  },
+  "wm.switch-to-workspace-left": {
+   "desc": "Switch to workspace left",
+   "keys": [
+    "Super+Page_Up",
+    "Super+KP_Prior",
+    "Alt+Super+Left",
+    "Ctrl+Alt+Left"
+   ]
+  },
+  "wm.switch-to-workspace-right": {
+   "desc": "Switch to workspace right",
+   "keys": [
+    "Super+Page_Down",
+    "Super+KP_Next",
+    "Alt+Super+Right",
+    "Ctrl+Alt+Right"
+   ]
+  },
+  "wm.switch-to-workspace-up": {
+   "desc": "Switch to workspace up",
+   "keys": [
+    "Ctrl+Alt+Up"
+   ]
+  },
+  "wm.switch-windows": {
+   "desc": "Switch windows",
+   "keys": [
+    "Alt+Tab"
+   ]
+  },
+  "wm.switch-windows-backward": {
+   "desc": "Switch windows backward",
+   "keys": [
+    "Alt+Shift+Tab"
+   ]
+  },
+  "wm.toggle-maximized": {
+   "desc": "Toggle maximized",
+   "keys": [
+    "Alt+F10"
+   ]
+  }
+ },
+ "lazygit": {
+  "amendAttribute.addCoAuthor": {
+   "desc": "Add co author",
+   "keys": [
+    "c"
+   ]
+  },
+  "amendAttribute.resetAuthor": {
+   "desc": "Reset author",
+   "keys": [
+    "a"
+   ]
+  },
+  "amendAttribute.setAuthor": {
+   "desc": "Set author",
+   "keys": [
+    "A"
+   ]
+  },
+  "branches.addForkRemote": {
+   "desc": "Add fork remote",
+   "keys": [
+    "F"
+   ]
+  },
+  "branches.checkoutBranchByName": {
+   "desc": "Checkout branch by name",
+   "keys": [
+    "c"
+   ]
+  },
+  "branches.checkoutPreviousBranch": {
+   "desc": "Checkout previous branch",
+   "keys": [
+    "-"
+   ]
+  },
+  "branches.copyPullRequestURL": {
+   "desc": "Copy pull request url",
+   "keys": [
+    "Ctrl+y"
+   ]
+  },
+  "branches.createPullRequest": {
+   "desc": "Create pull request",
+   "keys": [
+    "o"
+   ]
+  },
+  "branches.createTag": {
+   "desc": "Create tag",
+   "keys": [
+    "T"
+   ]
+  },
+  "branches.fastForward": {
+   "desc": "Fast forward",
+   "keys": [
+    "f"
+   ]
+  },
+  "branches.fetchRemote": {
+   "desc": "Fetch remote",
+   "keys": [
+    "f"
+   ]
+  },
+  "branches.forceCheckoutBranch": {
+   "desc": "Force checkout branch",
+   "keys": [
+    "F"
+   ]
+  },
+  "branches.mergeIntoCurrentBranch": {
+   "desc": "Merge into current branch",
+   "keys": [
+    "M"
+   ]
+  },
+  "branches.moveCommitsToNewBranch": {
+   "desc": "Move commits to new branch",
+   "keys": [
+    "N"
+   ]
+  },
+  "branches.pushTag": {
+   "desc": "Push tag",
+   "keys": [
+    "P"
+   ]
+  },
+  "branches.rebaseBranch": {
+   "desc": "Rebase branch",
+   "keys": [
+    "r"
+   ]
+  },
+  "branches.renameBranch": {
+   "desc": "Rename branch",
+   "keys": [
+    "R"
+   ]
+  },
+  "branches.setUpstream": {
+   "desc": "Set upstream",
+   "keys": [
+    "u"
+   ]
+  },
+  "branches.sortOrder": {
+   "desc": "Sort order",
+   "keys": [
+    "s"
+   ]
+  },
+  "branches.viewGitFlowOptions": {
+   "desc": "View git flow options",
+   "keys": [
+    "i"
+   ]
+  },
+  "branches.viewPullRequestOptions": {
+   "desc": "View pull request options",
+   "keys": [
+    "O"
+   ]
+  },
+  "commitFiles.checkoutCommitFile": {
+   "desc": "Checkout commit file",
+   "keys": [
+    "c"
+   ]
+  },
+  "commitMessage.commitMenu": {
+   "desc": "Commit menu",
+   "keys": [
+    "Ctrl+o"
+   ]
+  },
+  "commits.amendToCommit": {
+   "desc": "Amend to commit",
+   "keys": [
+    "A"
+   ]
+  },
+  "commits.checkoutCommit": {
+   "desc": "Checkout commit",
+   "keys": [
+    "space"
+   ]
+  },
+  "commits.cherryPickCopy": {
+   "desc": "Cherry pick copy",
+   "keys": [
+    "C"
+   ]
+  },
+  "commits.copyCommitAttributeToClipboard": {
+   "desc": "Copy commit attribute to clipboard",
+   "keys": [
+    "y"
+   ]
+  },
+  "commits.createFixupCommit": {
+   "desc": "Create fixup commit",
+   "keys": [
+    "F"
+   ]
+  },
+  "commits.markCommitAsBaseForRebase": {
+   "desc": "Mark commit as base for rebase",
+   "keys": [
+    "B"
+   ]
+  },
+  "commits.markCommitAsFixup": {
+   "desc": "Mark commit as fixup",
+   "keys": [
+    "f"
+   ]
+  },
+  "commits.moveDownCommit": {
+   "desc": "Move down commit",
+   "keys": [
+    "Ctrl+j"
+   ]
+  },
+  "commits.moveUpCommit": {
+   "desc": "Move up commit",
+   "keys": [
+    "Ctrl+k"
+   ]
+  },
+  "commits.openInBrowser": {
+   "desc": "Open in browser",
+   "keys": [
+    "o"
+   ]
+  },
+  "commits.openLogMenu": {
+   "desc": "Open log menu",
+   "keys": [
+    "Ctrl+l"
+   ]
+  },
+  "commits.pasteCommits": {
+   "desc": "Paste commits",
+   "keys": [
+    "V"
+   ]
+  },
+  "commits.pickCommit": {
+   "desc": "Pick commit",
+   "keys": [
+    "p"
+   ]
+  },
+  "commits.renameCommit": {
+   "desc": "Rename commit",
+   "keys": [
+    "r"
+   ]
+  },
+  "commits.renameCommitWithEditor": {
+   "desc": "Rename commit with editor",
+   "keys": [
+    "R"
+   ]
+  },
+  "commits.resetCherryPick": {
+   "desc": "Reset cherry pick",
+   "keys": [
+    "Ctrl+Shift+r"
+   ]
+  },
+  "commits.resetCommitAuthor": {
+   "desc": "Reset commit author",
+   "keys": [
+    "a"
+   ]
+  },
+  "commits.revertCommit": {
+   "desc": "Revert commit",
+   "keys": [
+    "t"
+   ]
+  },
+  "commits.selectCommitsOfCurrentBranch": {
+   "desc": "Select commits of current branch",
+   "keys": [
+    "*"
+   ]
+  },
+  "commits.squashAboveCommits": {
+   "desc": "Squash above commits",
+   "keys": [
+    "S"
+   ]
+  },
+  "commits.squashDown": {
+   "desc": "Squash down",
+   "keys": [
+    "s"
+   ]
+  },
+  "commits.startInteractiveRebase": {
+   "desc": "Start interactive rebase",
+   "keys": [
+    "i"
+   ]
+  },
+  "commits.tagCommit": {
+   "desc": "Tag commit",
+   "keys": [
+    "T"
+   ]
+  },
+  "commits.viewBisectOptions": {
+   "desc": "View bisect options",
+   "keys": [
+    "b"
+   ]
+  },
+  "commits.viewResetOptions": {
+   "desc": "View reset options",
+   "keys": [
+    "g"
+   ]
+  },
+  "files.amendLastCommit": {
+   "desc": "Amend last commit",
+   "keys": [
+    "A"
+   ]
+  },
+  "files.collapseAll": {
+   "desc": "Collapse all",
+   "keys": [
+    "-"
+   ]
+  },
+  "files.commitChanges": {
+   "desc": "Commit changes",
+   "keys": [
+    "c"
+   ]
+  },
+  "files.commitChangesWithEditor": {
+   "desc": "Commit changes with editor",
+   "keys": [
+    "C"
+   ]
+  },
+  "files.commitChangesWithoutHook": {
+   "desc": "Commit changes without hook",
+   "keys": [
+    "w"
+   ]
+  },
+  "files.confirmDiscard": {
+   "desc": "Confirm discard",
+   "keys": [
+    "x"
+   ]
+  },
+  "files.copyFileInfoToClipboard": {
+   "desc": "Copy file info to clipboard",
+   "keys": [
+    "y"
+   ]
+  },
+  "files.expandAll": {
+   "desc": "Expand all",
+   "keys": [
+    "="
+   ]
+  },
+  "files.fetch": {
+   "desc": "Fetch",
+   "keys": [
+    "f"
+   ]
+  },
+  "files.findBaseCommitForFixup": {
+   "desc": "Find base commit for fixup",
+   "keys": [
+    "Ctrl+f"
+   ]
+  },
+  "files.ignoreFile": {
+   "desc": "Ignore file",
+   "keys": [
+    "i"
+   ]
+  },
+  "files.openMergeOptions": {
+   "desc": "Open merge options",
+   "keys": [
+    "M"
+   ]
+  },
+  "files.openStatusFilter": {
+   "desc": "Open status filter",
+   "keys": [
+    "Ctrl+b"
+   ]
+  },
+  "files.refreshFiles": {
+   "desc": "Refresh files",
+   "keys": [
+    "r"
+   ]
+  },
+  "files.stashAllChanges": {
+   "desc": "Stash all changes",
+   "keys": [
+    "s"
+   ]
+  },
+  "files.toggleStagedAll": {
+   "desc": "Toggle staged all",
+   "keys": [
+    "a"
+   ]
+  },
+  "files.toggleTreeView": {
+   "desc": "Toggle tree view",
+   "keys": [
+    "`"
+   ]
+  },
+  "files.viewResetOptions": {
+   "desc": "View reset options",
+   "keys": [
+    "D"
+   ]
+  },
+  "files.viewStashOptions": {
+   "desc": "View stash options",
+   "keys": [
+    "S"
+   ]
+  },
+  "main.editSelectHunk": {
+   "desc": "Edit select hunk",
+   "keys": [
+    "E"
+   ]
+  },
+  "main.pickBothHunks": {
+   "desc": "Pick both hunks",
+   "keys": [
+    "b"
+   ]
+  },
+  "main.toggleSelectHunk": {
+   "desc": "Toggle select hunk",
+   "keys": [
+    "a"
+   ]
+  },
+  "stash.popStash": {
+   "desc": "Pop stash",
+   "keys": [
+    "g"
+   ]
+  },
+  "stash.renameStash": {
+   "desc": "Rename stash",
+   "keys": [
+    "r"
+   ]
+  },
+  "status.allBranchesLogGraph": {
+   "desc": "All branches log graph",
+   "keys": [
+    "a"
+   ]
+  },
+  "status.checkForUpdate": {
+   "desc": "Check for update",
+   "keys": [
+    "u"
+   ]
+  },
+  "status.recentRepos": {
+   "desc": "Recent repos",
+   "keys": [
+    "Return"
+   ]
+  },
+  "submodules.bulkMenu": {
+   "desc": "Bulk menu",
+   "keys": [
+    "b"
+   ]
+  },
+  "submodules.init": {
+   "desc": "Init",
+   "keys": [
+    "i"
+   ]
+  },
+  "submodules.update": {
+   "desc": "Update",
+   "keys": [
+    "u"
+   ]
+  },
+  "universal.confirm": {
+   "desc": "Confirm",
+   "keys": [
+    "Return"
+   ]
+  },
+  "universal.confirmInEditor": {
+   "desc": "Confirm in editor",
+   "keys": [
+    "Alt+Return",
+    "Ctrl+s"
+   ]
+  },
+  "universal.confirmMenu": {
+   "desc": "Confirm menu",
+   "keys": [
+    "Return"
+   ]
+  },
+  "universal.confirmSuggestion": {
+   "desc": "Confirm suggestion",
+   "keys": [
+    "Return"
+   ]
+  },
+  "universal.copyToClipboard": {
+   "desc": "Copy to clipboard",
+   "keys": [
+    "Ctrl+o"
+   ]
+  },
+  "universal.createPatchOptionsMenu": {
+   "desc": "Create patch options menu",
+   "keys": [
+    "Ctrl+p"
+   ]
+  },
+  "universal.createRebaseOptionsMenu": {
+   "desc": "Create rebase options menu",
+   "keys": [
+    "m"
+   ]
+  },
+  "universal.cyclePagers": {
+   "desc": "Cycle pagers",
+   "keys": [
+    "|"
+   ]
+  },
+  "universal.decreaseContextInDiffView": {
+   "desc": "Decrease context in diff view",
+   "keys": [
+    "{"
+   ]
+  },
+  "universal.decreaseRenameSimilarityThreshold": {
+   "desc": "Decrease rename similarity threshold",
+   "keys": [
+    "("
+   ]
+  },
+  "universal.diffingMenu": {
+   "desc": "Diffing menu",
+   "keys": [
+    "W",
+    "Ctrl+e"
+   ]
+  },
+  "universal.edit": {
+   "desc": "Edit",
+   "keys": [
+    "e"
+   ]
+  },
+  "universal.executeShellCommand": {
+   "desc": "Execute shell command",
+   "keys": [
+    ":"
+   ]
+  },
+  "universal.extrasMenu": {
+   "desc": "Extras menu",
+   "keys": [
+    "@"
+   ]
+  },
+  "universal.filteringMenu": {
+   "desc": "Filtering menu",
+   "keys": [
+    "Ctrl+s"
+   ]
+  },
+  "universal.focusMainView": {
+   "desc": "Focus main view",
+   "keys": [
+    "0"
+   ]
+  },
+  "universal.goInto": {
+   "desc": "Go into",
+   "keys": [
+    "Return"
+   ]
+  },
+  "universal.gotoBottom": {
+   "desc": "Goto bottom",
+   "keys": [
+    ">",
+    "End"
+   ]
+  },
+  "universal.gotoTop": {
+   "desc": "Goto top",
+   "keys": [
+    "<",
+    "Home"
+   ]
+  },
+  "universal.increaseContextInDiffView": {
+   "desc": "Increase context in diff view",
+   "keys": [
+    "}"
+   ]
+  },
+  "universal.increaseRenameSimilarityThreshold": {
+   "desc": "Increase rename similarity threshold",
+   "keys": [
+    ")"
+   ]
+  },
+  "universal.jumpToBlock": {
+   "desc": "Jump to block",
+   "keys": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  "universal.new": {
+   "desc": "New",
+   "keys": [
+    "n"
+   ]
+  },
+  "universal.nextBlock": {
+   "desc": "Next block",
+   "keys": [
+    "Right",
+    "l",
+    "Tab"
+   ]
+  },
+  "universal.nextItem": {
+   "desc": "Next item",
+   "keys": [
+    "Down",
+    "j"
+   ]
+  },
+  "universal.nextMatch": {
+   "desc": "Next match",
+   "keys": [
+    "n"
+   ]
+  },
+  "universal.nextPage": {
+   "desc": "Next page",
+   "keys": [
+    "."
+   ]
+  },
+  "universal.nextScreenMode": {
+   "desc": "Next screen mode",
+   "keys": [
+    "+"
+   ]
+  },
+  "universal.nextTab": {
+   "desc": "Next tab",
+   "keys": [
+    "]"
+   ]
+  },
+  "universal.openDiffTool": {
+   "desc": "Open diff tool",
+   "keys": [
+    "Ctrl+t"
+   ]
+  },
+  "universal.openFile": {
+   "desc": "Open file",
+   "keys": [
+    "o"
+   ]
+  },
+  "universal.openRecentRepos": {
+   "desc": "Open recent repos",
+   "keys": [
+    "Ctrl+r"
+   ]
+  },
+  "universal.optionMenu": {
+   "desc": "Option menu",
+   "keys": [
+    "?"
+   ]
+  },
+  "universal.prevBlock": {
+   "desc": "Prev block",
+   "keys": [
+    "Left",
+    "h",
+    "Shift+Tab"
+   ]
+  },
+  "universal.prevItem": {
+   "desc": "Prev item",
+   "keys": [
+    "Up",
+    "k"
+   ]
+  },
+  "universal.prevMatch": {
+   "desc": "Prev match",
+   "keys": [
+    "N"
+   ]
+  },
+  "universal.prevPage": {
+   "desc": "Prev page",
+   "keys": [
+    ","
+   ]
+  },
+  "universal.prevScreenMode": {
+   "desc": "Prev screen mode",
+   "keys": [
+    "_"
+   ]
+  },
+  "universal.prevTab": {
+   "desc": "Prev tab",
+   "keys": [
+    "["
+   ]
+  },
+  "universal.pullFiles": {
+   "desc": "Pull files",
+   "keys": [
+    "p"
+   ]
+  },
+  "universal.pushFiles": {
+   "desc": "Push files",
+   "keys": [
+    "P"
+   ]
+  },
+  "universal.quit": {
+   "desc": "Quit",
+   "keys": [
+    "q",
+    "Ctrl+c"
+   ]
+  },
+  "universal.quitWithoutChangingDirectory": {
+   "desc": "Quit without changing directory",
+   "keys": [
+    "Q"
+   ]
+  },
+  "universal.rangeSelectDown": {
+   "desc": "Range select down",
+   "keys": [
+    "Shift+Down"
+   ]
+  },
+  "universal.rangeSelectUp": {
+   "desc": "Range select up",
+   "keys": [
+    "Shift+Up"
+   ]
+  },
+  "universal.redo": {
+   "desc": "Redo",
+   "keys": [
+    "Z"
+   ]
+  },
+  "universal.refresh": {
+   "desc": "Refresh",
+   "keys": [
+    "R"
+   ]
+  },
+  "universal.remove": {
+   "desc": "Remove",
+   "keys": [
+    "d"
+   ]
+  },
+  "universal.return": {
+   "desc": "Return",
+   "keys": [
+    "Escape"
+   ]
+  },
+  "universal.scrollDownMain": {
+   "desc": "Scroll down main",
+   "keys": [
+    "Page_Down",
+    "J",
+    "Ctrl+d"
+   ]
+  },
+  "universal.scrollLeft": {
+   "desc": "Scroll left",
+   "keys": [
+    "H"
+   ]
+  },
+  "universal.scrollRight": {
+   "desc": "Scroll right",
+   "keys": [
+    "L"
+   ]
+  },
+  "universal.scrollUpMain": {
+   "desc": "Scroll up main",
+   "keys": [
+    "Page_Up",
+    "K",
+    "Ctrl+u"
+   ]
+  },
+  "universal.select": {
+   "desc": "Select",
+   "keys": [
+    "space"
+   ]
+  },
+  "universal.startSearch": {
+   "desc": "Start search",
+   "keys": [
+    "/"
+   ]
+  },
+  "universal.submitEditorText": {
+   "desc": "Submit editor text",
+   "keys": [
+    "Return"
+   ]
+  },
+  "universal.suspendApp": {
+   "desc": "Suspend app",
+   "keys": [
+    "Ctrl+z"
+   ]
+  },
+  "universal.togglePanel": {
+   "desc": "Toggle panel",
+   "keys": [
+    "Tab"
+   ]
+  },
+  "universal.toggleRangeSelect": {
+   "desc": "Toggle range select",
+   "keys": [
+    "v"
+   ]
+  },
+  "universal.toggleWhitespaceInDiffView": {
+   "desc": "Toggle whitespace in diff view",
+   "keys": [
+    "Ctrl+w"
+   ]
+  },
+  "universal.undo": {
+   "desc": "Undo",
+   "keys": [
+    "z"
+   ]
+  },
+  "worktrees.viewWorktreeOptions": {
+   "desc": "View worktree options",
+   "keys": [
+    "w"
+   ]
+  }
+ },
+ "obsidian": {
+  "app:go-back": {
+   "desc": "Navigate back",
+   "keys": [
+    "Ctrl+Alt+Left"
+   ]
+  },
+  "app:go-forward": {
+   "desc": "Navigate forward",
+   "keys": [
+    "Ctrl+Alt+Right"
+   ]
+  },
+  "app:open-settings": {
+   "desc": "Settings",
+   "keys": [
+    "Ctrl+,"
+   ]
+  },
+  "command-palette:open": {
+   "desc": "Command palette",
+   "keys": [
+    "Ctrl+p"
+   ]
+  },
+  "editor:insert-link": {
+   "desc": "Insert markdown link",
+   "keys": [
+    "Ctrl+k"
+   ]
+  },
+  "editor:toggle-bold": {
+   "desc": "Bold",
+   "keys": [
+    "Ctrl+b"
+   ]
+  },
+  "editor:toggle-checklist-status": {
+   "desc": "Toggle checkbox",
+   "keys": [
+    "Ctrl+l"
+   ]
+  },
+  "editor:toggle-italics": {
+   "desc": "Italic",
+   "keys": [
+    "Ctrl+i"
+   ]
+  },
+  "editor:toggle-strikethrough": {
+   "desc": "Strikethrough",
+   "keys": []
+  },
+  "file-explorer:new-file": {
+   "desc": "New note",
+   "keys": [
+    "Ctrl+n"
+   ]
+  },
+  "global-search:open": {
+   "desc": "Search all notes",
+   "keys": [
+    "Ctrl+Shift+f"
+   ]
+  },
+  "graph:open": {
+   "desc": "Open graph view",
+   "keys": [
+    "Ctrl+g"
+   ]
+  },
+  "markdown:toggle-preview": {
+   "desc": "Toggle reading view",
+   "keys": [
+    "Ctrl+e"
+   ]
+  },
+  "switcher:open": {
+   "desc": "Quick switcher",
+   "keys": [
+    "Ctrl+o"
+   ]
+  },
+  "workspace:close": {
+   "desc": "Close tab",
+   "keys": [
+    "Ctrl+w"
+   ]
+  }
+ },
+ "popshell": {
+  "activate-launcher": {
+   "desc": "Activate launcher",
+   "keys": [
+    "Super+/"
+   ]
+  },
+  "focus-down": {
+   "desc": "Focus down",
+   "keys": [
+    "Super+Down",
+    "Super+KP_Down",
+    "Super+j"
+   ]
+  },
+  "focus-left": {
+   "desc": "Focus left",
+   "keys": [
+    "Super+Left",
+    "Super+KP_Left",
+    "Super+h"
+   ]
+  },
+  "focus-right": {
+   "desc": "Focus right",
+   "keys": [
+    "Super+Right",
+    "Super+KP_Right",
+    "Super+l"
+   ]
+  },
+  "focus-up": {
+   "desc": "Focus up",
+   "keys": [
+    "Super+Up",
+    "Super+KP_Up",
+    "Super+k"
+   ]
+  },
+  "management-orientation": {
+   "desc": "Management orientation",
+   "keys": [
+    "o"
+   ]
+  },
+  "pop-monitor-down": {
+   "desc": "Pop monitor down",
+   "keys": [
+    "Ctrl+Shift+Super+Down",
+    "Ctrl+Shift+Super+KP_Down",
+    "Ctrl+Shift+Super+j"
+   ]
+  },
+  "pop-monitor-left": {
+   "desc": "Pop monitor left",
+   "keys": [
+    "Shift+Super+Left",
+    "Shift+Super+KP_Left",
+    "Shift+Super+h"
+   ]
+  },
+  "pop-monitor-right": {
+   "desc": "Pop monitor right",
+   "keys": [
+    "Shift+Super+Right",
+    "Shift+Super+KP_Right",
+    "Shift+Super+l"
+   ]
+  },
+  "pop-monitor-up": {
+   "desc": "Pop monitor up",
+   "keys": [
+    "Ctrl+Shift+Super+Up",
+    "Ctrl+Shift+Super+KP_Up",
+    "Ctrl+Shift+Super+k"
+   ]
+  },
+  "pop-workspace-down": {
+   "desc": "Pop workspace down",
+   "keys": [
+    "Shift+Super+Down",
+    "Shift+Super+KP_Down",
+    "Shift+Super+j"
+   ]
+  },
+  "pop-workspace-up": {
+   "desc": "Pop workspace up",
+   "keys": [
+    "Shift+Super+Up",
+    "Shift+Super+KP_Up",
+    "Shift+Super+k"
+   ]
+  },
+  "tile-accept": {
+   "desc": "Tile accept",
+   "keys": [
+    "Return",
+    "KP_Enter"
+   ]
+  },
+  "tile-enter": {
+   "desc": "Tile enter",
+   "keys": [
+    "Super+Return",
+    "Super+KP_Enter"
+   ]
+  },
+  "tile-move-down": {
+   "desc": "Tile move down",
+   "keys": [
+    "Down",
+    "KP_Down",
+    "j"
+   ]
+  },
+  "tile-move-left": {
+   "desc": "Tile move left",
+   "keys": [
+    "Left",
+    "KP_Left",
+    "h"
+   ]
+  },
+  "tile-move-right": {
+   "desc": "Tile move right",
+   "keys": [
+    "Right",
+    "KP_Right",
+    "l"
+   ]
+  },
+  "tile-move-up": {
+   "desc": "Tile move up",
+   "keys": [
+    "Up",
+    "KP_Up",
+    "k"
+   ]
+  },
+  "tile-orientation": {
+   "desc": "Tile orientation",
+   "keys": [
+    "Super+o"
+   ]
+  },
+  "tile-reject": {
+   "desc": "Tile reject",
+   "keys": [
+    "Escape"
+   ]
+  },
+  "tile-resize-down": {
+   "desc": "Tile resize down",
+   "keys": [
+    "Shift+Down",
+    "Shift+KP_Down",
+    "J"
+   ]
+  },
+  "tile-resize-left": {
+   "desc": "Tile resize left",
+   "keys": [
+    "Shift+Left",
+    "Shift+KP_Left",
+    "H"
+   ]
+  },
+  "tile-resize-right": {
+   "desc": "Tile resize right",
+   "keys": [
+    "Shift+Right",
+    "Shift+KP_Right",
+    "L"
+   ]
+  },
+  "tile-resize-up": {
+   "desc": "Tile resize up",
+   "keys": [
+    "Shift+Up",
+    "Shift+KP_Up",
+    "K"
+   ]
+  },
+  "tile-swap-down": {
+   "desc": "Tile swap down",
+   "keys": [
+    "Ctrl+Down",
+    "Ctrl+KP_Down",
+    "Ctrl+j"
+   ]
+  },
+  "tile-swap-left": {
+   "desc": "Tile swap left",
+   "keys": [
+    "Ctrl+Left",
+    "Ctrl+KP_Left",
+    "Ctrl+h"
+   ]
+  },
+  "tile-swap-right": {
+   "desc": "Tile swap right",
+   "keys": [
+    "Ctrl+Right",
+    "Ctrl+KP_Right",
+    "Ctrl+l"
+   ]
+  },
+  "tile-swap-up": {
+   "desc": "Tile swap up",
+   "keys": [
+    "Ctrl+Up",
+    "Ctrl+KP_Up",
+    "Ctrl+k"
+   ]
+  },
+  "toggle-floating": {
+   "desc": "Toggle floating",
+   "keys": [
+    "Super+g"
+   ]
+  },
+  "toggle-stacking": {
+   "desc": "Toggle stacking",
+   "keys": [
+    "s"
+   ]
+  },
+  "toggle-stacking-global": {
+   "desc": "Toggle stacking global",
+   "keys": [
+    "Super+s"
+   ]
+  },
+  "toggle-tiling": {
+   "desc": "Toggle tiling",
+   "keys": [
+    "Super+y"
+   ]
+  }
+ },
+ "rofi": {
+  "kb-accept-alt": {
+   "desc": "Accept alt",
+   "keys": [
+    "Shift+Return"
+   ]
+  },
+  "kb-accept-custom": {
+   "desc": "Accept custom",
+   "keys": [
+    "Ctrl+Return"
+   ]
+  },
+  "kb-accept-custom-alt": {
+   "desc": "Accept custom alt",
+   "keys": [
+    "Ctrl+Shift+Return"
+   ]
+  },
+  "kb-accept-entry": {
+   "desc": "Accept entry",
+   "keys": [
+    "Ctrl+j",
+    "Ctrl+m",
+    "Return",
+    "KP_Enter"
+   ]
+  },
+  "kb-cancel": {
+   "desc": "Cancel",
+   "keys": [
+    "Escape",
+    "Ctrl+g",
+    "Ctrl+["
+   ]
+  },
+  "kb-clear-line": {
+   "desc": "Clear line",
+   "keys": [
+    "Ctrl+w"
+   ]
+  },
+  "kb-custom-1": {
+   "desc": "Custom 1",
+   "keys": [
+    "Alt+1"
+   ]
+  },
+  "kb-custom-10": {
+   "desc": "Custom 10",
+   "keys": [
+    "Alt+0"
+   ]
+  },
+  "kb-custom-11": {
+   "desc": "Custom 11",
+   "keys": [
+    "Alt+Shift+1"
+   ]
+  },
+  "kb-custom-12": {
+   "desc": "Custom 12",
+   "keys": [
+    "Alt+Shift+2"
+   ]
+  },
+  "kb-custom-13": {
+   "desc": "Custom 13",
+   "keys": [
+    "Alt+Shift+3"
+   ]
+  },
+  "kb-custom-14": {
+   "desc": "Custom 14",
+   "keys": [
+    "Alt+Shift+4"
+   ]
+  },
+  "kb-custom-15": {
+   "desc": "Custom 15",
+   "keys": [
+    "Alt+Shift+5"
+   ]
+  },
+  "kb-custom-16": {
+   "desc": "Custom 16",
+   "keys": [
+    "Alt+dead_circumflex"
+   ]
+  },
+  "kb-custom-17": {
+   "desc": "Custom 17",
+   "keys": [
+    "Alt+Shift+7"
+   ]
+  },
+  "kb-custom-18": {
+   "desc": "Custom 18",
+   "keys": [
+    "Alt+Shift+8"
+   ]
+  },
+  "kb-custom-19": {
+   "desc": "Custom 19",
+   "keys": [
+    "Alt+Shift+9"
+   ]
+  },
+  "kb-custom-2": {
+   "desc": "Custom 2",
+   "keys": [
+    "Alt+2"
+   ]
+  },
+  "kb-custom-3": {
+   "desc": "Custom 3",
+   "keys": [
+    "Alt+3"
+   ]
+  },
+  "kb-custom-4": {
+   "desc": "Custom 4",
+   "keys": [
+    "Alt+4"
+   ]
+  },
+  "kb-custom-5": {
+   "desc": "Custom 5",
+   "keys": [
+    "Alt+5"
+   ]
+  },
+  "kb-custom-6": {
+   "desc": "Custom 6",
+   "keys": [
+    "Alt+6"
+   ]
+  },
+  "kb-custom-7": {
+   "desc": "Custom 7",
+   "keys": [
+    "Alt+7"
+   ]
+  },
+  "kb-custom-8": {
+   "desc": "Custom 8",
+   "keys": [
+    "Alt+8"
+   ]
+  },
+  "kb-custom-9": {
+   "desc": "Custom 9",
+   "keys": [
+    "Alt+9"
+   ]
+  },
+  "kb-delete-entry": {
+   "desc": "Delete entry",
+   "keys": [
+    "Shift+Delete"
+   ]
+  },
+  "kb-element-next": {
+   "desc": "Element next",
+   "keys": [
+    "Tab"
+   ]
+  },
+  "kb-element-prev": {
+   "desc": "Element prev",
+   "keys": [
+    "Shift+Tab"
+   ]
+  },
+  "kb-ellipsize": {
+   "desc": "Ellipsize",
+   "keys": [
+    "Alt+."
+   ]
+  },
+  "kb-entry-history-down": {
+   "desc": "Entry history down",
+   "keys": [
+    "Ctrl+Down"
+   ]
+  },
+  "kb-entry-history-up": {
+   "desc": "Entry history up",
+   "keys": [
+    "Ctrl+Up"
+   ]
+  },
+  "kb-matcher-down": {
+   "desc": "Matcher down",
+   "keys": [
+    "Super+-"
+   ]
+  },
+  "kb-matcher-up": {
+   "desc": "Matcher up",
+   "keys": [
+    "Super+="
+   ]
+  },
+  "kb-mode-complete": {
+   "desc": "Mode complete",
+   "keys": [
+    "Ctrl+l"
+   ]
+  },
+  "kb-mode-next": {
+   "desc": "Mode next",
+   "keys": [
+    "Shift+Right",
+    "Ctrl+Tab"
+   ]
+  },
+  "kb-mode-previous": {
+   "desc": "Mode previous",
+   "keys": [
+    "Shift+Left",
+    "Ctrl+Shift+Tab"
+   ]
+  },
+  "kb-move-char-back": {
+   "desc": "Move char back",
+   "keys": [
+    "Left",
+    "Ctrl+b"
+   ]
+  },
+  "kb-move-char-forward": {
+   "desc": "Move char forward",
+   "keys": [
+    "Right",
+    "Ctrl+f"
+   ]
+  },
+  "kb-move-end": {
+   "desc": "Move end",
+   "keys": [
+    "Ctrl+e"
+   ]
+  },
+  "kb-move-front": {
+   "desc": "Move front",
+   "keys": [
+    "Ctrl+a"
+   ]
+  },
+  "kb-move-word-back": {
+   "desc": "Move word back",
+   "keys": [
+    "Alt+b",
+    "Ctrl+Left"
+   ]
+  },
+  "kb-move-word-forward": {
+   "desc": "Move word forward",
+   "keys": [
+    "Alt+f",
+    "Ctrl+Right"
+   ]
+  },
+  "kb-page-next": {
+   "desc": "Page next",
+   "keys": [
+    "Page_Down"
+   ]
+  },
+  "kb-page-prev": {
+   "desc": "Page prev",
+   "keys": [
+    "Page_Up"
+   ]
+  },
+  "kb-primary-paste": {
+   "desc": "Primary paste",
+   "keys": [
+    "Ctrl+Shift+v",
+    "Shift+Insert"
+   ]
+  },
+  "kb-remove-char-back": {
+   "desc": "Remove char back",
+   "keys": [
+    "BackSpace",
+    "Shift+BackSpace",
+    "Ctrl+h"
+   ]
+  },
+  "kb-remove-char-forward": {
+   "desc": "Remove char forward",
+   "keys": [
+    "Delete",
+    "Ctrl+d"
+   ]
+  },
+  "kb-remove-to-eol": {
+   "desc": "Remove to eol",
+   "keys": [
+    "Ctrl+k"
+   ]
+  },
+  "kb-remove-to-sol": {
+   "desc": "Remove to sol",
+   "keys": [
+    "Ctrl+u"
+   ]
+  },
+  "kb-remove-word-back": {
+   "desc": "Remove word back",
+   "keys": [
+    "Ctrl+Alt+h",
+    "Ctrl+BackSpace"
+   ]
+  },
+  "kb-remove-word-forward": {
+   "desc": "Remove word forward",
+   "keys": [
+    "Ctrl+Alt+d"
+   ]
+  },
+  "kb-row-down": {
+   "desc": "Row down",
+   "keys": [
+    "Down",
+    "Ctrl+n"
+   ]
+  },
+  "kb-row-first": {
+   "desc": "Row first",
+   "keys": [
+    "Home",
+    "KP_Home"
+   ]
+  },
+  "kb-row-last": {
+   "desc": "Row last",
+   "keys": [
+    "End",
+    "KP_End"
+   ]
+  },
+  "kb-row-left": {
+   "desc": "Row left",
+   "keys": [
+    "Ctrl+Page_Up"
+   ]
+  },
+  "kb-row-right": {
+   "desc": "Row right",
+   "keys": [
+    "Ctrl+Page_Down"
+   ]
+  },
+  "kb-row-select": {
+   "desc": "Row select",
+   "keys": [
+    "Ctrl+space"
+   ]
+  },
+  "kb-row-tab": {
+   "desc": "Row tab",
+   "keys": []
+  },
+  "kb-row-up": {
+   "desc": "Row up",
+   "keys": [
+    "Up",
+    "Ctrl+p"
+   ]
+  },
+  "kb-screenshot": {
+   "desc": "Screenshot",
+   "keys": [
+    "Alt+Shift+s"
+   ]
+  },
+  "kb-secondary-copy": {
+   "desc": "Secondary copy",
+   "keys": [
+    "Ctrl+c"
+   ]
+  },
+  "kb-secondary-paste": {
+   "desc": "Secondary paste",
+   "keys": [
+    "Ctrl+v",
+    "Insert"
+   ]
+  },
+  "kb-select-1": {
+   "desc": "Select 1",
+   "keys": [
+    "Super+1"
+   ]
+  },
+  "kb-select-10": {
+   "desc": "Select 10",
+   "keys": [
+    "Super+0"
+   ]
+  },
+  "kb-select-2": {
+   "desc": "Select 2",
+   "keys": [
+    "Super+2"
+   ]
+  },
+  "kb-select-3": {
+   "desc": "Select 3",
+   "keys": [
+    "Super+3"
+   ]
+  },
+  "kb-select-4": {
+   "desc": "Select 4",
+   "keys": [
+    "Super+4"
+   ]
+  },
+  "kb-select-5": {
+   "desc": "Select 5",
+   "keys": [
+    "Super+5"
+   ]
+  },
+  "kb-select-6": {
+   "desc": "Select 6",
+   "keys": [
+    "Super+6"
+   ]
+  },
+  "kb-select-7": {
+   "desc": "Select 7",
+   "keys": [
+    "Super+7"
+   ]
+  },
+  "kb-select-8": {
+   "desc": "Select 8",
+   "keys": [
+    "Super+8"
+   ]
+  },
+  "kb-select-9": {
+   "desc": "Select 9",
+   "keys": [
+    "Super+9"
+   ]
+  },
+  "kb-toggle-case-sensitivity": {
+   "desc": "Toggle case sensitivity",
+   "keys": [
+    "`",
+    "dead_grave"
+   ]
+  },
+  "kb-toggle-sort": {
+   "desc": "Toggle sort",
+   "keys": [
+    "Alt+`"
+   ]
+  }
+ },
+ "shell": {
+  "readline.abort": {
+   "desc": "Abort",
+   "keys": [
+    "Ctrl+g",
+    "Ctrl+x Ctrl+g"
+   ]
+  },
+  "readline.accept-line": {
+   "desc": "Accept line",
+   "keys": [
+    "Ctrl+j",
+    "Return"
+   ]
+  },
+  "readline.backward-char": {
+   "desc": "Backward char",
+   "keys": [
+    "Ctrl+b",
+    "Left"
+   ]
+  },
+  "readline.backward-delete-char": {
+   "desc": "Backward delete char",
+   "keys": [
+    "Ctrl+h",
+    "BackSpace"
+   ]
+  },
+  "readline.backward-kill-line": {
+   "desc": "Backward kill line",
+   "keys": [
+    "Ctrl+x BackSpace"
+   ]
+  },
+  "readline.backward-word": {
+   "desc": "Backward word",
+   "keys": [
+    "Alt+b"
+   ]
+  },
+  "readline.beginning-of-history": {
+   "desc": "Beginning of history",
+   "keys": [
+    "Alt+Shift+,"
+   ]
+  },
+  "readline.beginning-of-line": {
+   "desc": "Beginning of line",
+   "keys": [
+    "Ctrl+a",
+    "Home"
+   ]
+  },
+  "readline.call-last-kbd-macro": {
+   "desc": "Call last kbd macro",
+   "keys": [
+    "Ctrl+x e"
+   ]
+  },
+  "readline.capitalize-word": {
+   "desc": "Capitalize word",
+   "keys": [
+    "Alt+c"
+   ]
+  },
+  "readline.character-search": {
+   "desc": "Character search",
+   "keys": [
+    "Ctrl+]"
+   ]
+  },
+  "readline.clear-screen": {
+   "desc": "Clear screen",
+   "keys": [
+    "Ctrl+l"
+   ]
+  },
+  "readline.complete": {
+   "desc": "Complete",
+   "keys": [
+    "Tab"
+   ]
+  },
+  "readline.complete-command": {
+   "desc": "Complete command",
+   "keys": [
+    "Alt+Shift+1"
+   ]
+  },
+  "readline.complete-filename": {
+   "desc": "Complete filename",
+   "keys": [
+    "Alt+/"
+   ]
+  },
+  "readline.complete-hostname": {
+   "desc": "Complete hostname",
+   "keys": [
+    "Alt+Shift+2"
+   ]
+  },
+  "readline.complete-into-braces": {
+   "desc": "Complete into braces",
+   "keys": [
+    "Alt+Shift+["
+   ]
+  },
+  "readline.complete-username": {
+   "desc": "Complete username",
+   "keys": [
+    "Alt+Shift+`"
+   ]
+  },
+  "readline.complete-variable": {
+   "desc": "Complete variable",
+   "keys": [
+    "Alt+Shift+4"
+   ]
+  },
+  "readline.delete-char": {
+   "desc": "Delete char",
+   "keys": [
+    "Ctrl+d",
+    "Delete"
+   ]
+  },
+  "readline.digit-argument": {
+   "desc": "Digit argument",
+   "keys": [
+    "Alt+-",
+    "Alt+0",
+    "Alt+1",
+    "Alt+2",
+    "Alt+3",
+    "Alt+4",
+    "Alt+5",
+    "Alt+6",
+    "Alt+7",
+    "Alt+8",
+    "Alt+9"
+   ]
+  },
+  "readline.display-shell-version": {
+   "desc": "Display shell version",
+   "keys": [
+    "Ctrl+x Ctrl+v"
+   ]
+  },
+  "readline.downcase-word": {
+   "desc": "Downcase word",
+   "keys": [
+    "Alt+l"
+   ]
+  },
+  "readline.edit-and-execute-command": {
+   "desc": "Edit and execute command",
+   "keys": [
+    "Ctrl+x Ctrl+e"
+   ]
+  },
+  "readline.end-kbd-macro": {
+   "desc": "End kbd macro",
+   "keys": [
+    "Ctrl+x )"
+   ]
+  },
+  "readline.end-of-history": {
+   "desc": "End of history",
+   "keys": [
+    "Alt+Shift+."
+   ]
+  },
+  "readline.end-of-line": {
+   "desc": "End of line",
+   "keys": [
+    "Ctrl+e",
+    "End"
+   ]
+  },
+  "readline.exchange-point-and-mark": {
+   "desc": "Exchange point and mark",
+   "keys": [
+    "Ctrl+x Ctrl+x"
+   ]
+  },
+  "readline.execute-named-command": {
+   "desc": "Execute named command",
+   "keys": [
+    "Alt+x"
+   ]
+  },
+  "readline.forward-char": {
+   "desc": "Forward char",
+   "keys": [
+    "Ctrl+f",
+    "Right"
+   ]
+  },
+  "readline.forward-search-history": {
+   "desc": "Forward search history",
+   "keys": [
+    "Ctrl+s"
+   ]
+  },
+  "readline.forward-word": {
+   "desc": "Forward word",
+   "keys": [
+    "Alt+f"
+   ]
+  },
+  "readline.glob-complete-word": {
+   "desc": "Glob complete word",
+   "keys": [
+    "Alt+g"
+   ]
+  },
+  "readline.glob-expand-word": {
+   "desc": "Glob expand word",
+   "keys": [
+    "Ctrl+x *"
+   ]
+  },
+  "readline.glob-list-expansions": {
+   "desc": "Glob list expansions",
+   "keys": [
+    "Ctrl+x g"
+   ]
+  },
+  "readline.history-expand-line": {
+   "desc": "History expand line",
+   "keys": [
+    "Alt+Shift+6"
+   ]
+  },
+  "readline.insert-comment": {
+   "desc": "Insert comment",
+   "keys": [
+    "Alt+Shift+3"
+   ]
+  },
+  "readline.insert-completions": {
+   "desc": "Insert completions",
+   "keys": [
+    "Alt+Shift+8"
+   ]
+  },
+  "readline.insert-last-argument": {
+   "desc": "Insert last argument",
+   "keys": [
+    "Alt+.",
+    "Alt+Shift+-"
+   ]
+  },
+  "readline.kill-line": {
+   "desc": "Kill line",
+   "keys": [
+    "Ctrl+k"
+   ]
+  },
+  "readline.kill-word": {
+   "desc": "Kill word",
+   "keys": [
+    "Alt+d"
+   ]
+  },
+  "readline.next-history": {
+   "desc": "Next history",
+   "keys": [
+    "Ctrl+n",
+    "Down"
+   ]
+  },
+  "readline.non-incremental-forward-search-history": {
+   "desc": "Non incremental forward search history",
+   "keys": [
+    "Alt+n"
+   ]
+  },
+  "readline.non-incremental-reverse-search-history": {
+   "desc": "Non incremental reverse search history",
+   "keys": [
+    "Alt+p"
+   ]
+  },
+  "readline.operate-and-get-next": {
+   "desc": "Operate and get next",
+   "keys": [
+    "Ctrl+o"
+   ]
+  },
+  "readline.possible-command-completions": {
+   "desc": "Possible command completions",
+   "keys": [
+    "Ctrl+x !"
+   ]
+  },
+  "readline.possible-completions": {
+   "desc": "Possible completions",
+   "keys": [
+    "Alt+=",
+    "Alt+Shift+/"
+   ]
+  },
+  "readline.possible-filename-completions": {
+   "desc": "Possible filename completions",
+   "keys": [
+    "Ctrl+x /"
+   ]
+  },
+  "readline.possible-hostname-completions": {
+   "desc": "Possible hostname completions",
+   "keys": [
+    "Ctrl+x @"
+   ]
+  },
+  "readline.possible-username-completions": {
+   "desc": "Possible username completions",
+   "keys": [
+    "Ctrl+x ~"
+   ]
+  },
+  "readline.possible-variable-completions": {
+   "desc": "Possible variable completions",
+   "keys": [
+    "Ctrl+x $"
+   ]
+  },
+  "readline.previous-history": {
+   "desc": "Previous history",
+   "keys": [
+    "Ctrl+p",
+    "Up"
+   ]
+  },
+  "readline.quoted-insert": {
+   "desc": "Quoted insert",
+   "keys": [
+    "Ctrl+q",
+    "Ctrl+v"
+   ]
+  },
+  "readline.re-read-init-file": {
+   "desc": "Re read init file",
+   "keys": [
+    "Ctrl+x Ctrl+r"
+   ]
+  },
+  "readline.reverse-search-history": {
+   "desc": "Reverse search history",
+   "keys": [
+    "Ctrl+r"
+   ]
+  },
+  "readline.revert-line": {
+   "desc": "Revert line",
+   "keys": [
+    "Alt+r"
+   ]
+  },
+  "readline.set-mark": {
+   "desc": "Set mark",
+   "keys": [
+    "Ctrl+Shift+2",
+    "Alt+space"
+   ]
+  },
+  "readline.spell-correct-word": {
+   "desc": "Spell correct word",
+   "keys": [
+    "Ctrl+x s"
+   ]
+  },
+  "readline.start-kbd-macro": {
+   "desc": "Start kbd macro",
+   "keys": [
+    "Ctrl+x ("
+   ]
+  },
+  "readline.tilde-expand": {
+   "desc": "Tilde expand",
+   "keys": [
+    "Alt+Shift+7"
+   ]
+  },
+  "readline.transpose-chars": {
+   "desc": "Transpose chars",
+   "keys": [
+    "Ctrl+t"
+   ]
+  },
+  "readline.transpose-words": {
+   "desc": "Transpose words",
+   "keys": [
+    "Alt+t"
+   ]
+  },
+  "readline.undo": {
+   "desc": "Undo",
+   "keys": [
+    "Ctrl+x Ctrl+u",
+    "Ctrl+Shift+-"
+   ]
+  },
+  "readline.unix-line-discard": {
+   "desc": "Unix line discard",
+   "keys": [
+    "Ctrl+u"
+   ]
+  },
+  "readline.unix-word-rubout": {
+   "desc": "Unix word rubout",
+   "keys": [
+    "Ctrl+w"
+   ]
+  },
+  "readline.upcase-word": {
+   "desc": "Upcase word",
+   "keys": [
+    "Alt+u"
+   ]
+  },
+  "readline.yank": {
+   "desc": "Yank",
+   "keys": [
+    "Ctrl+y"
+   ]
+  },
+  "readline.yank-last-arg": {
+   "desc": "Yank last arg",
+   "keys": [
+    "Alt+.",
+    "Alt+Shift+-"
+   ]
+  },
+  "readline.yank-pop": {
+   "desc": "Yank pop",
+   "keys": [
+    "Alt+y"
+   ]
+  }
+ },
+ "terminator": {
+  "close_term": {
+   "desc": "Close term",
+   "keys": [
+    "Ctrl+Shift+w"
+   ]
+  },
+  "close_window": {
+   "desc": "Close window",
+   "keys": [
+    "Ctrl+Shift+q"
+   ]
+  },
+  "copy": {
+   "desc": "Copy",
+   "keys": [
+    "Ctrl+Shift+c"
+   ]
+  },
+  "cycle_next": {
+   "desc": "Cycle next",
+   "keys": [
+    "Ctrl+Tab"
+   ]
+  },
+  "cycle_prev": {
+   "desc": "Cycle prev",
+   "keys": [
+    "Ctrl+Shift+Tab"
+   ]
+  },
+  "edit_tab_title": {
+   "desc": "Edit tab title",
+   "keys": [
+    "Ctrl+Alt+a"
+   ]
+  },
+  "edit_terminal_title": {
+   "desc": "Edit terminal title",
+   "keys": [
+    "Ctrl+Alt+x"
+   ]
+  },
+  "edit_window_title": {
+   "desc": "Edit window title",
+   "keys": [
+    "Ctrl+Alt+w"
+   ]
+  },
+  "full_screen": {
+   "desc": "Full screen",
+   "keys": [
+    "F11"
+   ]
+  },
+  "go_down": {
+   "desc": "Go down",
+   "keys": [
+    "Alt+Down"
+   ]
+  },
+  "go_left": {
+   "desc": "Go left",
+   "keys": [
+    "Alt+Left"
+   ]
+  },
+  "go_next": {
+   "desc": "Go next",
+   "keys": [
+    "Ctrl+Shift+n"
+   ]
+  },
+  "go_prev": {
+   "desc": "Go prev",
+   "keys": [
+    "Ctrl+Shift+p"
+   ]
+  },
+  "go_right": {
+   "desc": "Go right",
+   "keys": [
+    "Alt+Right"
+   ]
+  },
+  "go_up": {
+   "desc": "Go up",
+   "keys": [
+    "Alt+Up"
+   ]
+  },
+  "group_all": {
+   "desc": "Group all",
+   "keys": [
+    "Super+g"
+   ]
+  },
+  "group_tab": {
+   "desc": "Group tab",
+   "keys": [
+    "Super+t"
+   ]
+  },
+  "help": {
+   "desc": "Help",
+   "keys": [
+    "F1"
+   ]
+  },
+  "hide_window": {
+   "desc": "Hide window",
+   "keys": [
+    "Ctrl+Alt+Shift+a"
+   ]
+  },
+  "insert_number": {
+   "desc": "Insert number",
+   "keys": [
+    "Super+1"
+   ]
+  },
+  "insert_padded": {
+   "desc": "Insert padded",
+   "keys": [
+    "Super+0"
+   ]
+  },
+  "layout_launcher": {
+   "desc": "Layout launcher",
+   "keys": [
+    "Alt+l"
+   ]
+  },
+  "move_tab_left": {
+   "desc": "Move tab left",
+   "keys": [
+    "Ctrl+Shift+Page_Up"
+   ]
+  },
+  "move_tab_right": {
+   "desc": "Move tab right",
+   "keys": [
+    "Ctrl+Shift+Page_Down"
+   ]
+  },
+  "new_tab": {
+   "desc": "New tab",
+   "keys": [
+    "Ctrl+Shift+t"
+   ]
+  },
+  "new_terminator": {
+   "desc": "New terminator",
+   "keys": [
+    "Super+i"
+   ]
+  },
+  "new_window": {
+   "desc": "New window",
+   "keys": [
+    "Ctrl+Shift+i"
+   ]
+  },
+  "next_tab": {
+   "desc": "Next tab",
+   "keys": [
+    "Ctrl+Page_Down"
+   ]
+  },
+  "paste": {
+   "desc": "Paste",
+   "keys": [
+    "Ctrl+Shift+v"
+   ]
+  },
+  "preferences_keybindings": {
+   "desc": "Preferences keybindings",
+   "keys": [
+    "Ctrl+Shift+k"
+   ]
+  },
+  "prev_tab": {
+   "desc": "Prev tab",
+   "keys": [
+    "Ctrl+Page_Up"
+   ]
+  },
+  "reset": {
+   "desc": "Reset",
+   "keys": [
+    "Ctrl+Shift+r"
+   ]
+  },
+  "reset_clear": {
+   "desc": "Reset clear",
+   "keys": [
+    "Ctrl+Shift+g"
+   ]
+  },
+  "resize_down": {
+   "desc": "Resize down",
+   "keys": [
+    "Ctrl+Shift+Down"
+   ]
+  },
+  "resize_left": {
+   "desc": "Resize left",
+   "keys": [
+    "Ctrl+Shift+Left"
+   ]
+  },
+  "resize_right": {
+   "desc": "Resize right",
+   "keys": [
+    "Ctrl+Shift+Right"
+   ]
+  },
+  "resize_up": {
+   "desc": "Resize up",
+   "keys": [
+    "Ctrl+Shift+Up"
+   ]
+  },
+  "rotate_ccw": {
+   "desc": "Rotate ccw",
+   "keys": [
+    "Shift+Super+r"
+   ]
+  },
+  "rotate_cw": {
+   "desc": "Rotate cw",
+   "keys": [
+    "Super+r"
+   ]
+  },
+  "scaled_zoom": {
+   "desc": "Scaled zoom",
+   "keys": [
+    "Ctrl+Shift+z"
+   ]
+  },
+  "search": {
+   "desc": "Search",
+   "keys": [
+    "Ctrl+Shift+f"
+   ]
+  },
+  "split_auto": {
+   "desc": "Split auto",
+   "keys": [
+    "Ctrl+Shift+a"
+   ]
+  },
+  "split_horiz": {
+   "desc": "Split horiz",
+   "keys": [
+    "Ctrl+Shift+o"
+   ]
+  },
+  "split_vert": {
+   "desc": "Split vert",
+   "keys": [
+    "Ctrl+Shift+e"
+   ]
+  },
+  "toggle_scrollbar": {
+   "desc": "Toggle scrollbar",
+   "keys": [
+    "Ctrl+Shift+s"
+   ]
+  },
+  "toggle_zoom": {
+   "desc": "Toggle zoom",
+   "keys": [
+    "Ctrl+Shift+x"
+   ]
+  },
+  "ungroup_all": {
+   "desc": "Ungroup all",
+   "keys": [
+    "Shift+Super+g"
+   ]
+  },
+  "ungroup_tab": {
+   "desc": "Ungroup tab",
+   "keys": [
+    "Shift+Super+t"
+   ]
+  },
+  "ungroup_win": {
+   "desc": "Ungroup win",
+   "keys": [
+    "Shift+Super+w"
+   ]
+  },
+  "zoom_in": {
+   "desc": "Zoom in",
+   "keys": [
+    "Ctrl+Shift+="
+   ]
+  },
+  "zoom_normal": {
+   "desc": "Zoom normal",
+   "keys": [
+    "Ctrl+0"
+   ]
+  },
+  "zoom_out": {
+   "desc": "Zoom out",
+   "keys": [
+    "Ctrl+-"
+   ]
+  }
+ },
+ "tmux": {
+  "copy-mode.command-prompt -1 -p \"(jump backward)\" { send-keys -X jump-backward -- \"%%\" }": {
+   "desc": "Command prompt  1  p \"(jump backward)\" { jump backward    \"%%\" }",
+   "keys": [
+    "F"
+   ]
+  },
+  "copy-mode.command-prompt -1 -p \"(jump forward)\" { send-keys -X jump-forward -- \"%%\" }": {
+   "desc": "Search for a pane",
+   "keys": [
+    "f"
+   ]
+  },
+  "copy-mode.command-prompt -1 -p \"(jump to backward)\" { send-keys -X jump-to-backward -- \"%%\" }": {
+   "desc": "Command prompt  1  p \"(jump to backward)\" { jump to backward    \"%%\" }",
+   "keys": [
+    "T"
+   ]
+  },
+  "copy-mode.command-prompt -1 -p \"(jump to forward)\" { send-keys -X jump-to-forward -- \"%%\" }": {
+   "desc": "Show a clock",
+   "keys": [
+    "t"
+   ]
+  },
+  "copy-mode.command-prompt -N -I 1 -p (repeat) { send-keys -N \"%%\" }": {
+   "desc": "Set the even-horizontal layout",
+   "keys": [
+    "Alt+1"
+   ]
+  },
+  "copy-mode.command-prompt -N -I 2 -p (repeat) { send-keys -N \"%%\" }": {
+   "desc": "Set the even-vertical layout",
+   "keys": [
+    "Alt+2"
+   ]
+  },
+  "copy-mode.command-prompt -N -I 3 -p (repeat) { send-keys -N \"%%\" }": {
+   "desc": "Set the main-horizontal layout",
+   "keys": [
+    "Alt+3"
+   ]
+  },
+  "copy-mode.command-prompt -N -I 4 -p (repeat) { send-keys -N \"%%\" }": {
+   "desc": "Set the main-vertical layout",
+   "keys": [
+    "Alt+4"
+   ]
+  },
+  "copy-mode.command-prompt -N -I 5 -p (repeat) { send-keys -N \"%%\" }": {
+   "desc": "Select the tiled layout",
+   "keys": [
+    "Alt+5"
+   ]
+  },
+  "copy-mode.command-prompt -N -I 6 -p (repeat) { send-keys -N \"%%\" }": {
+   "desc": "Set the main-horizontal-mirrored layout",
+   "keys": [
+    "Alt+6"
+   ]
+  },
+  "copy-mode.command-prompt -N -I 7 -p (repeat) { send-keys -N \"%%\" }": {
+   "desc": "Set the main-vertical-mirrored layout",
+   "keys": [
+    "Alt+7"
+   ]
+  },
+  "copy-mode.command-prompt -N -I 8 -p (repeat) { send-keys -N \"%%\" }": {
+   "desc": "Command prompt  n  i 8  p (repeat) { send keys  n \"%%\" }",
+   "keys": [
+    "Alt+8"
+   ]
+  },
+  "copy-mode.command-prompt -N -I 9 -p (repeat) { send-keys -N \"%%\" }": {
+   "desc": "Command prompt  n  i 9  p (repeat) { send keys  n \"%%\" }",
+   "keys": [
+    "Alt+9"
+   ]
+  },
+  "copy-mode.command-prompt -i -I \"#{pane_search_string}\" -T search -p \"(search down)\" { send-keys -X search-forward-incremental -- \"%%\" }": {
+   "desc": "Command prompt  i  i \"#{pane search string}\"  t search  p \"(search down)\" { search forward incremental    \"%%\" }",
+   "keys": [
+    "Ctrl+s"
+   ]
+  },
+  "copy-mode.command-prompt -i -I \"#{pane_search_string}\" -T search -p \"(search up)\" { send-keys -X search-backward-incremental -- \"%%\" }": {
+   "desc": "Command prompt  i  i \"#{pane search string}\"  t search  p \"(search up)\" { search backward incremental    \"%%\" }",
+   "keys": [
+    "Ctrl+r"
+   ]
+  },
+  "copy-mode.command-prompt -p \"(goto line)\" { send-keys -X goto-line -- \"%%\" }": {
+   "desc": "Command prompt  p \"(goto line)\" { goto line    \"%%\" }",
+   "keys": [
+    "g"
+   ]
+  },
+  "copy-mode.select-pane": {
+   "desc": "Select pane",
+   "keys": [
+    "MouseDown1Pane"
+   ]
+  },
+  "copy-mode.select-pane \\; send-keys -X -N 5 scroll-down": {
+   "desc": "Select pane \\;  n 5 scroll down",
+   "keys": [
+    "WheelDownPane"
+   ]
+  },
+  "copy-mode.select-pane \\; send-keys -X -N 5 scroll-up": {
+   "desc": "Select pane \\;  n 5 scroll up",
+   "keys": [
+    "WheelUpPane"
+   ]
+  },
+  "copy-mode.select-pane \\; send-keys -X begin-selection": {
+   "desc": "Select pane \\; begin selection",
+   "keys": [
+    "MouseDrag1Pane"
+   ]
+  },
+  "copy-mode.select-pane \\; send-keys -X select-line \\; run-shell -d 0.3 \\; send-keys -X copy-pipe-and-cancel": {
+   "desc": "Select pane \\; select line \\; run shell  d 0.3 \\; copy pipe and cancel",
+   "keys": [
+    "TripleClick1Pane"
+   ]
+  },
+  "copy-mode.select-pane \\; send-keys -X select-word \\; run-shell -d 0.3 \\; send-keys -X copy-pipe-and-cancel": {
+   "desc": "Select pane \\; select word \\; run shell  d 0.3 \\; copy pipe and cancel",
+   "keys": [
+    "DoubleClick1Pane"
+   ]
+  },
+  "copy-mode.send-keys -X back-to-indentation": {
+   "desc": "Back to indentation",
+   "keys": [
+    "Alt+m"
+   ]
+  },
+  "copy-mode.send-keys -X begin-selection": {
+   "desc": "Begin selection",
+   "keys": [
+    "Ctrl+space"
+   ]
+  },
+  "copy-mode.send-keys -X cancel": {
+   "desc": "Cancel",
+   "keys": [
+    "Escape",
+    "q",
+    "Ctrl+c"
+   ]
+  },
+  "copy-mode.send-keys -X clear-selection": {
+   "desc": "Clear selection",
+   "keys": [
+    "Ctrl+g"
+   ]
+  },
+  "copy-mode.send-keys -X copy-pipe-and-cancel": {
+   "desc": "Copy pipe and cancel",
+   "keys": [
+    "MouseDragEnd1Pane",
+    "Alt+w",
+    "Ctrl+w"
+   ]
+  },
+  "copy-mode.send-keys -X copy-pipe-end-of-line-and-cancel": {
+   "desc": "Copy pipe end of line and cancel",
+   "keys": [
+    "Ctrl+k"
+   ]
+  },
+  "copy-mode.send-keys -X cursor-centre-horizontal": {
+   "desc": "Cursor centre horizontal",
+   "keys": [
+    "Alt+l"
+   ]
+  },
+  "copy-mode.send-keys -X cursor-centre-vertical": {
+   "desc": "Cursor centre vertical",
+   "keys": [
+    "Ctrl+l"
+   ]
+  },
+  "copy-mode.send-keys -X cursor-down": {
+   "desc": "Select the pane below the active pane",
+   "keys": [
+    "Down",
+    "Ctrl+n"
+   ]
+  },
+  "copy-mode.send-keys -X cursor-left": {
+   "desc": "Select the pane to the left of the active pane",
+   "keys": [
+    "Left",
+    "Ctrl+b"
+   ]
+  },
+  "copy-mode.send-keys -X cursor-right": {
+   "desc": "Select the pane to the right of the active pane",
+   "keys": [
+    "Right",
+    "Ctrl+f"
+   ]
+  },
+  "copy-mode.send-keys -X cursor-up": {
+   "desc": "Select the pane above the active pane",
+   "keys": [
+    "Up",
+    "Ctrl+p"
+   ]
+  },
+  "copy-mode.send-keys -X end-of-line": {
+   "desc": "End of line",
+   "keys": [
+    "End",
+    "Ctrl+e"
+   ]
+  },
+  "copy-mode.send-keys -X halfpage-down": {
+   "desc": "Resize the pane down by 5",
+   "keys": [
+    "Alt+Down"
+   ]
+  },
+  "copy-mode.send-keys -X halfpage-up": {
+   "desc": "Resize the pane up by 5",
+   "keys": [
+    "Alt+Up"
+   ]
+  },
+  "copy-mode.send-keys -X history-bottom": {
+   "desc": "History bottom",
+   "keys": [
+    "Alt+Shift+."
+   ]
+  },
+  "copy-mode.send-keys -X history-top": {
+   "desc": "History top",
+   "keys": [
+    "Alt+Shift+,"
+   ]
+  },
+  "copy-mode.send-keys -X jump-again": {
+   "desc": "Move to the previously active pane",
+   "keys": [
+    ";"
+   ]
+  },
+  "copy-mode.send-keys -X jump-reverse": {
+   "desc": "Rename current window",
+   "keys": [
+    ","
+   ]
+  },
+  "copy-mode.send-keys -X jump-to-mark": {
+   "desc": "Jump to mark",
+   "keys": [
+    "Alt+x"
+   ]
+  },
+  "copy-mode.send-keys -X middle-line": {
+   "desc": "Middle line",
+   "keys": [
+    "Alt+r"
+   ]
+  },
+  "copy-mode.send-keys -X next-matching-bracket": {
+   "desc": "Next matching bracket",
+   "keys": [
+    "Ctrl+Alt+f"
+   ]
+  },
+  "copy-mode.send-keys -X next-paragraph": {
+   "desc": "Next paragraph",
+   "keys": [
+    "Alt+Shift+]"
+   ]
+  },
+  "copy-mode.send-keys -X next-word-end": {
+   "desc": "Next word end",
+   "keys": [
+    "Alt+f"
+   ]
+  },
+  "copy-mode.send-keys -X page-down": {
+   "desc": "Select next layout",
+   "keys": [
+    "space",
+    "Page_Down",
+    "Ctrl+v"
+   ]
+  },
+  "copy-mode.send-keys -X page-up": {
+   "desc": "Enter copy mode and scroll up",
+   "keys": [
+    "Page_Up",
+    "Alt+v"
+   ]
+  },
+  "copy-mode.send-keys -X previous-matching-bracket": {
+   "desc": "Previous matching bracket",
+   "keys": [
+    "Ctrl+Alt+b"
+   ]
+  },
+  "copy-mode.send-keys -X previous-paragraph": {
+   "desc": "Previous paragraph",
+   "keys": [
+    "Alt+Shift+["
+   ]
+  },
+  "copy-mode.send-keys -X previous-word": {
+   "desc": "Previous word",
+   "keys": [
+    "Alt+b"
+   ]
+  },
+  "copy-mode.send-keys -X rectangle-toggle": {
+   "desc": "Rectangle toggle",
+   "keys": [
+    "R"
+   ]
+  },
+  "copy-mode.send-keys -X refresh-from-pane": {
+   "desc": "Redraw the current client",
+   "keys": [
+    "r"
+   ]
+  },
+  "copy-mode.send-keys -X scroll-down": {
+   "desc": "Resize the pane down",
+   "keys": [
+    "Ctrl+Down"
+   ]
+  },
+  "copy-mode.send-keys -X scroll-up": {
+   "desc": "Resize the pane up",
+   "keys": [
+    "Ctrl+Up"
+   ]
+  },
+  "copy-mode.send-keys -X search-again": {
+   "desc": "Select the next window",
+   "keys": [
+    "n"
+   ]
+  },
+  "copy-mode.send-keys -X search-reverse": {
+   "desc": "Search reverse",
+   "keys": [
+    "N"
+   ]
+  },
+  "copy-mode.send-keys -X set-mark": {
+   "desc": "Set mark",
+   "keys": [
+    "X"
+   ]
+  },
+  "copy-mode.send-keys -X start-of-line": {
+   "desc": "Start of line",
+   "keys": [
+    "Home",
+    "Ctrl+a"
+   ]
+  },
+  "copy-mode.send-keys -X toggle-position": {
+   "desc": "Toggle position",
+   "keys": [
+    "P"
+   ]
+  },
+  "copy-mode.send-keys -X top-line": {
+   "desc": "Top line",
+   "keys": [
+    "Alt+Shift+r"
+   ]
+  },
+  "prefix.break-pane": {
+   "desc": "Break pane to a new window",
+   "keys": [
+    "!"
+   ]
+  },
+  "prefix.choose-buffer -Z": {
+   "desc": "Choose a paste buffer from a list",
+   "keys": [
+    "="
+   ]
+  },
+  "prefix.choose-client -Z": {
+   "desc": "Choose and detach a client from a list",
+   "keys": [
+    "D"
+   ]
+  },
+  "prefix.choose-tree -Zs": {
+   "desc": "Choose a session from a list",
+   "keys": [
+    "s"
+   ]
+  },
+  "prefix.choose-tree -Zw": {
+   "desc": "Choose a window from a list",
+   "keys": [
+    "w"
+   ]
+  },
+  "prefix.clock-mode": {
+   "desc": "Show a clock",
+   "keys": [
+    "t"
+   ]
+  },
+  "prefix.command-prompt": {
+   "desc": "Prompt for a command",
+   "keys": [
+    ":"
+   ]
+  },
+  "prefix.command-prompt -I \"#S\" { rename-session \"%%\" }": {
+   "desc": "Rename current session",
+   "keys": [
+    "$"
+   ]
+  },
+  "prefix.command-prompt -I \"#W\" { rename-window \"%%\" }": {
+   "desc": "Rename current window",
+   "keys": [
+    ","
+   ]
+  },
+  "prefix.command-prompt -T target { move-window -t \"%%\" }": {
+   "desc": "Move the current window",
+   "keys": [
+    "."
+   ]
+  },
+  "prefix.command-prompt -T window-target -p index { select-window -t \":%%\" }": {
+   "desc": "Prompt for window index to select",
+   "keys": [
+    "'"
+   ]
+  },
+  "prefix.command-prompt -k -p key { list-keys -1N \"%%\" }": {
+   "desc": "Describe key binding",
+   "keys": [
+    "/"
+   ]
+  },
+  "prefix.command-prompt { find-window -Z \"%%\" }": {
+   "desc": "Search for a pane",
+   "keys": [
+    "f"
+   ]
+  },
+  "prefix.confirm-before -p \"kill-pane #P? (y/n)\" kill-pane": {
+   "desc": "Kill the active pane",
+   "keys": [
+    "x"
+   ]
+  },
+  "prefix.confirm-before -p \"kill-window #W? (y/n)\" kill-window": {
+   "desc": "Kill current window",
+   "keys": [
+    "&"
+   ]
+  },
+  "prefix.copy-mode": {
+   "desc": "Enter copy mode",
+   "keys": [
+    "["
+   ]
+  },
+  "prefix.copy-mode -u": {
+   "desc": "Enter copy mode and scroll up",
+   "keys": [
+    "Page_Up"
+   ]
+  },
+  "prefix.customize-mode -Z": {
+   "desc": "Customize options",
+   "keys": [
+    "C"
+   ]
+  },
+  "prefix.delete-buffer": {
+   "desc": "Delete the most recent paste buffer",
+   "keys": [
+    "-"
+   ]
+  },
+  "prefix.detach-client": {
+   "desc": "Detach the current client",
+   "keys": [
+    "d"
+   ]
+  },
+  "prefix.display-menu -T \"#[align=centre]#{pane_index} (#{pane_id})\" -x P -y P \"#{?#{m/r:(copy|view)-mode,#{pane_mode}},Go To Top,}\" < { send-keys -X history-top } \"#{?#{m/r:(copy|view)-mode,#{pane_mode}},Go To Bottom,}\" > { send-keys -X history-bottom } '' \"#{?mouse_word,Search For #[underscore]#{=/9/...:mouse_word},}\" C-r { if-shell -F \"#{?#{m/r:(copy|view)-mode,#{pane_mode}},0,1}\" \"copy-mode -t=\" ; send-keys -X -t = search-backward -- \"#{q:mouse_word}\" } \"#{?mouse_word,Type #[underscore]#{=/9/...:mouse_word},}\" C-y { copy-mode -q ; send-keys -l \"#{q:mouse_word}\" } \"#{?mouse_word,Copy #[underscore]#{=/9/...:mouse_word},}\" c { copy-mode -q ; set-buffer \"#{q:mouse_word}\" } \"#{?mouse_line,Copy Line,}\" l { copy-mode -q ; set-buffer \"#{q:mouse_line}\" } '' \"#{?mouse_hyperlink,Type #[underscore]#{=/9/...:mouse_hyperlink},}\" C-h { copy-mode -q ; send-keys -l \"#{q:mouse_hyperlink}\" } \"#{?mouse_hyperlink,Copy #[underscore]#{=/9/...:mouse_hyperlink},}\" h { copy-mode -q ; set-buffer \"#{q:mouse_hyperlink}\" } '' \"Horizontal Split\" h { split-window -h } \"Vertical Split\" v { split-window -v } '' \"#{?#{>:#{window_panes},1},,-}Swap Up\" u { swap-pane -U } \"#{?#{>:#{window_panes},1},,-}Swap Down\" d { swap-pane -D } \"#{?pane_marked_set,,-}Swap Marked\" s { swap-pane } '' Kill X { kill-pane } Respawn R { respawn-pane -k } \"#{?pane_marked,Unmark,Mark}\" m { select-pane -m } \"#{?#{>:#{window_panes},1},,-}#{?window_zoomed_flag,Unzoom,Zoom}\" z { resize-pane -Z }": {
+   "desc": "Display pane menu",
+   "keys": [
+    ">"
+   ]
+  },
+  "prefix.display-menu -T \"#[align=centre]#{window_index}:#{window_name}\" -x W -y W \"#{?#{>:#{session_windows},1},,-}Swap Left\" l { swap-window -t :-1 } \"#{?#{>:#{session_windows},1},,-}Swap Right\" r { swap-window -t :+1 } \"#{?pane_marked_set,,-}Swap Marked\" s { swap-window } '' Kill X { kill-window } Respawn R { respawn-window -k } \"#{?pane_marked,Unmark,Mark}\" m { select-pane -m } Rename n { command-prompt -F -I \"#W\" { rename-window -t \"#{window_id}\" \"%%\" } } '' \"New After\" w { new-window -a } \"New At End\" W { new-window }": {
+   "desc": "Display window menu",
+   "keys": [
+    "<"
+   ]
+  },
+  "prefix.display-message": {
+   "desc": "Display window information",
+   "keys": [
+    "i"
+   ]
+  },
+  "prefix.display-panes": {
+   "desc": "Display pane numbers",
+   "keys": [
+    "q"
+   ]
+  },
+  "prefix.last-pane": {
+   "desc": "Move to the previously active pane",
+   "keys": [
+    ";"
+   ]
+  },
+  "prefix.last-window": {
+   "desc": "Select the previously current window",
+   "keys": [
+    "l"
+   ]
+  },
+  "prefix.list-buffers": {
+   "desc": "List all paste buffers",
+   "keys": [
+    "#"
+   ]
+  },
+  "prefix.list-keys -N": {
+   "desc": "List key bindings",
+   "keys": [
+    "?"
+   ]
+  },
+  "prefix.new-window": {
+   "desc": "Create a new window",
+   "keys": [
+    "c"
+   ]
+  },
+  "prefix.next-layout": {
+   "desc": "Select next layout",
+   "keys": [
+    "space"
+   ]
+  },
+  "prefix.next-window": {
+   "desc": "Select the next window",
+   "keys": [
+    "n"
+   ]
+  },
+  "prefix.next-window -a": {
+   "desc": "Select the next window with an alert",
+   "keys": [
+    "Alt+n"
+   ]
+  },
+  "prefix.paste-buffer -p": {
+   "desc": "Paste the most recent paste buffer",
+   "keys": [
+    "]"
+   ]
+  },
+  "prefix.previous-window": {
+   "desc": "Select the previous window",
+   "keys": [
+    "p"
+   ]
+  },
+  "prefix.previous-window -a": {
+   "desc": "Select the previous window with an alert",
+   "keys": [
+    "Alt+p"
+   ]
+  },
+  "prefix.refresh-client": {
+   "desc": "Redraw the current client",
+   "keys": [
+    "r"
+   ]
+  },
+  "prefix.refresh-client -D 10": {
+   "desc": "Move the visible part of the window down",
+   "keys": [
+    "Shift+Down"
+   ]
+  },
+  "prefix.refresh-client -L 10": {
+   "desc": "Move the visible part of the window left",
+   "keys": [
+    "Shift+Left"
+   ]
+  },
+  "prefix.refresh-client -R 10": {
+   "desc": "Move the visible part of the window right",
+   "keys": [
+    "Shift+Right"
+   ]
+  },
+  "prefix.refresh-client -U 10": {
+   "desc": "Move the visible part of the window up",
+   "keys": [
+    "Shift+Up"
+   ]
+  },
+  "prefix.refresh-client -c": {
+   "desc": "Reset so the visible part of the window follows the cursor",
+   "keys": [
+    "Delete"
+   ]
+  },
+  "prefix.resize-pane -D": {
+   "desc": "Resize the pane down",
+   "keys": [
+    "Ctrl+Down"
+   ]
+  },
+  "prefix.resize-pane -D 5": {
+   "desc": "Resize the pane down by 5",
+   "keys": [
+    "Alt+Down"
+   ]
+  },
+  "prefix.resize-pane -L": {
+   "desc": "Resize the pane left",
+   "keys": [
+    "Ctrl+Left"
+   ]
+  },
+  "prefix.resize-pane -L 5": {
+   "desc": "Resize the pane left by 5",
+   "keys": [
+    "Alt+Left"
+   ]
+  },
+  "prefix.resize-pane -R": {
+   "desc": "Resize the pane right",
+   "keys": [
+    "Ctrl+Right"
+   ]
+  },
+  "prefix.resize-pane -R 5": {
+   "desc": "Resize the pane right by 5",
+   "keys": [
+    "Alt+Right"
+   ]
+  },
+  "prefix.resize-pane -U": {
+   "desc": "Resize the pane up",
+   "keys": [
+    "Ctrl+Up"
+   ]
+  },
+  "prefix.resize-pane -U 5": {
+   "desc": "Resize the pane up by 5",
+   "keys": [
+    "Alt+Up"
+   ]
+  },
+  "prefix.resize-pane -Z": {
+   "desc": "Zoom the active pane",
+   "keys": [
+    "z"
+   ]
+  },
+  "prefix.rotate-window": {
+   "desc": "Rotate through the panes",
+   "keys": [
+    "Ctrl+o"
+   ]
+  },
+  "prefix.rotate-window -D": {
+   "desc": "Rotate through the panes in reverse",
+   "keys": [
+    "Alt+o"
+   ]
+  },
+  "prefix.select-layout -E": {
+   "desc": "Spread panes out evenly",
+   "keys": [
+    "E"
+   ]
+  },
+  "prefix.select-layout even-horizontal": {
+   "desc": "Set the even-horizontal layout",
+   "keys": [
+    "Alt+1"
+   ]
+  },
+  "prefix.select-layout even-vertical": {
+   "desc": "Set the even-vertical layout",
+   "keys": [
+    "Alt+2"
+   ]
+  },
+  "prefix.select-layout main-horizontal": {
+   "desc": "Set the main-horizontal layout",
+   "keys": [
+    "Alt+3"
+   ]
+  },
+  "prefix.select-layout main-horizontal-mirrored": {
+   "desc": "Set the main-horizontal-mirrored layout",
+   "keys": [
+    "Alt+6"
+   ]
+  },
+  "prefix.select-layout main-vertical": {
+   "desc": "Set the main-vertical layout",
+   "keys": [
+    "Alt+4"
+   ]
+  },
+  "prefix.select-layout main-vertical-mirrored": {
+   "desc": "Set the main-vertical-mirrored layout",
+   "keys": [
+    "Alt+7"
+   ]
+  },
+  "prefix.select-layout tiled": {
+   "desc": "Select the tiled layout",
+   "keys": [
+    "Alt+5"
+   ]
+  },
+  "prefix.select-pane -D": {
+   "desc": "Select the pane below the active pane",
+   "keys": [
+    "Down"
+   ]
+  },
+  "prefix.select-pane -L": {
+   "desc": "Select the pane to the left of the active pane",
+   "keys": [
+    "Left"
+   ]
+  },
+  "prefix.select-pane -M": {
+   "desc": "Clear the marked pane",
+   "keys": [
+    "M"
+   ]
+  },
+  "prefix.select-pane -R": {
+   "desc": "Select the pane to the right of the active pane",
+   "keys": [
+    "Right"
+   ]
+  },
+  "prefix.select-pane -U": {
+   "desc": "Select the pane above the active pane",
+   "keys": [
+    "Up"
+   ]
+  },
+  "prefix.select-pane -m": {
+   "desc": "Toggle the marked pane",
+   "keys": [
+    "m"
+   ]
+  },
+  "prefix.select-pane -t :.+": {
+   "desc": "Select the next pane",
+   "keys": [
+    "o"
+   ]
+  },
+  "prefix.select-window -t :=0": {
+   "desc": "Select window 0",
+   "keys": [
+    "0"
+   ]
+  },
+  "prefix.select-window -t :=1": {
+   "desc": "Select window 1",
+   "keys": [
+    "1"
+   ]
+  },
+  "prefix.select-window -t :=2": {
+   "desc": "Select window 2",
+   "keys": [
+    "2"
+   ]
+  },
+  "prefix.select-window -t :=3": {
+   "desc": "Select window 3",
+   "keys": [
+    "3"
+   ]
+  },
+  "prefix.select-window -t :=4": {
+   "desc": "Select window 4",
+   "keys": [
+    "4"
+   ]
+  },
+  "prefix.select-window -t :=5": {
+   "desc": "Select window 5",
+   "keys": [
+    "5"
+   ]
+  },
+  "prefix.select-window -t :=6": {
+   "desc": "Select window 6",
+   "keys": [
+    "6"
+   ]
+  },
+  "prefix.select-window -t :=7": {
+   "desc": "Select window 7",
+   "keys": [
+    "7"
+   ]
+  },
+  "prefix.select-window -t :=8": {
+   "desc": "Select window 8",
+   "keys": [
+    "8"
+   ]
+  },
+  "prefix.select-window -t :=9": {
+   "desc": "Select window 9",
+   "keys": [
+    "9"
+   ]
+  },
+  "prefix.send-prefix": {
+   "desc": "Send the prefix key",
+   "keys": [
+    "Ctrl+b"
+   ]
+  },
+  "prefix.show-messages": {
+   "desc": "Show messages",
+   "keys": [
+    "~"
+   ]
+  },
+  "prefix.split-window": {
+   "desc": "Split window vertically",
+   "keys": [
+    "\""
+   ]
+  },
+  "prefix.split-window -h": {
+   "desc": "Split window horizontally",
+   "keys": [
+    "%"
+   ]
+  },
+  "prefix.suspend-client": {
+   "desc": "Suspend the current client",
+   "keys": [
+    "Ctrl+z"
+   ]
+  },
+  "prefix.swap-pane -D": {
+   "desc": "Swap the active pane with the pane below",
+   "keys": [
+    "}"
+   ]
+  },
+  "prefix.swap-pane -U": {
+   "desc": "Swap the active pane with the pane above",
+   "keys": [
+    "{"
+   ]
+  },
+  "prefix.switch-client -l": {
+   "desc": "Switch to the last client",
+   "keys": [
+    "L"
+   ]
+  },
+  "prefix.switch-client -n": {
+   "desc": "Switch to next client",
+   "keys": [
+    ")"
+   ]
+  },
+  "prefix.switch-client -p": {
+   "desc": "Switch to previous client",
+   "keys": [
+    "("
+   ]
+  }
+ },
+ "vscode": {
+  "actions.find": {
+   "desc": "Find",
+   "keys": [
+    "Ctrl+f"
+   ]
+  },
+  "editor.action.addSelectionToNextFindMatch": {
+   "desc": "Add next match to selection",
+   "keys": [
+    "Ctrl+d"
+   ]
+  },
+  "editor.action.commentLine": {
+   "desc": "Toggle line comment",
+   "keys": [
+    "Ctrl+/"
+   ]
+  },
+  "editor.action.copyLinesDownAction": {
+   "desc": "Copy line down",
+   "keys": [
+    "Ctrl+Alt+Shift+Down"
+   ]
+  },
+  "editor.action.formatDocument": {
+   "desc": "Format document",
+   "keys": [
+    "Ctrl+Shift+i"
+   ]
+  },
+  "editor.action.moveLinesDownAction": {
+   "desc": "Move line down",
+   "keys": [
+    "Alt+Down"
+   ]
+  },
+  "editor.action.moveLinesUpAction": {
+   "desc": "Move line up",
+   "keys": [
+    "Alt+Up"
+   ]
+  },
+  "editor.action.quickFix": {
+   "desc": "Quick fix",
+   "keys": [
+    "Ctrl+."
+   ]
+  },
+  "editor.action.rename": {
+   "desc": "Rename symbol",
+   "keys": [
+    "F2"
+   ]
+  },
+  "editor.action.revealDefinition": {
+   "desc": "Go to definition",
+   "keys": [
+    "F12"
+   ]
+  },
+  "editor.action.selectHighlights": {
+   "desc": "Select all matches",
+   "keys": [
+    "Ctrl+Shift+l"
+   ]
+  },
+  "editor.action.startFindReplaceAction": {
+   "desc": "Replace",
+   "keys": [
+    "Ctrl+h"
+   ]
+  },
+  "workbench.action.closeActiveEditor": {
+   "desc": "Close editor",
+   "keys": [
+    "Ctrl+w"
+   ]
+  },
+  "workbench.action.files.save": {
+   "desc": "Save",
+   "keys": [
+    "Ctrl+s"
+   ]
+  },
+  "workbench.action.gotoLine": {
+   "desc": "Go to line",
+   "keys": [
+    "Ctrl+g"
+   ]
+  },
+  "workbench.action.gotoSymbol": {
+   "desc": "Go to symbol in file",
+   "keys": [
+    "Ctrl+Shift+o"
+   ]
+  },
+  "workbench.action.openGlobalKeybindings": {
+   "desc": "Keyboard shortcuts",
+   "keys": [
+    "Ctrl+k Ctrl+s"
+   ]
+  },
+  "workbench.action.quickOpen": {
+   "desc": "Go to file",
+   "keys": [
+    "Ctrl+p"
+   ]
+  },
+  "workbench.action.showAllSymbols": {
+   "desc": "Go to symbol in workspace",
+   "keys": [
+    "Ctrl+t"
+   ]
+  },
+  "workbench.action.showCommands": {
+   "desc": "Command palette",
+   "keys": [
+    "Ctrl+Shift+p"
+   ]
+  },
+  "workbench.action.splitEditor": {
+   "desc": "Split editor",
+   "keys": [
+    "Ctrl+\\"
+   ]
+  },
+  "workbench.action.terminal.toggleTerminal": {
+   "desc": "Toggle terminal",
+   "keys": [
+    "Ctrl+`"
+   ]
+  },
+  "workbench.action.togglePanel": {
+   "desc": "Toggle panel",
+   "keys": [
+    "Ctrl+j"
+   ]
+  },
+  "workbench.action.toggleSidebarVisibility": {
+   "desc": "Toggle sidebar",
+   "keys": [
+    "Ctrl+b"
+   ]
+  },
+  "workbench.view.explorer": {
+   "desc": "Show explorer",
+   "keys": [
+    "Ctrl+Shift+e"
+   ]
+  },
+  "workbench.view.scm": {
+   "desc": "Show source control",
+   "keys": [
+    "Ctrl+Shift+g"
+   ]
+  },
+  "workbench.view.search": {
+   "desc": "Search in files",
+   "keys": [
+    "Ctrl+Shift+f"
+   ]
+  }
+ },
+ "yazi": {
+  "mgr.arrow -100%": {
+   "desc": "Move cursor up one page",
+   "keys": [
+    "Ctrl+b",
+    "Page_Up"
+   ]
+  },
+  "mgr.arrow -50%": {
+   "desc": "Move cursor up half page",
+   "keys": [
+    "Ctrl+u",
+    "Shift+Page_Up"
+   ]
+  },
+  "mgr.arrow 100%": {
+   "desc": "Move cursor down one page",
+   "keys": [
+    "Ctrl+f",
+    "Page_Down"
+   ]
+  },
+  "mgr.arrow 50%": {
+   "desc": "Move cursor down half page",
+   "keys": [
+    "Ctrl+d",
+    "Shift+Page_Down"
+   ]
+  },
+  "mgr.arrow bot": {
+   "desc": "Go to bottom",
+   "keys": [
+    "G",
+    "End"
+   ]
+  },
+  "mgr.arrow next": {
+   "desc": "Next file",
+   "keys": [
+    "j",
+    "Down"
+   ]
+  },
+  "mgr.arrow prev": {
+   "desc": "Previous file",
+   "keys": [
+    "k",
+    "Up"
+   ]
+  },
+  "mgr.arrow top": {
+   "desc": "Go to top",
+   "keys": [
+    "g g",
+    "Home"
+   ]
+  },
+  "mgr.back": {
+   "desc": "Back to previous directory",
+   "keys": [
+    "H"
+   ]
+  },
+  "mgr.bulk_create": {
+   "desc": "Bulk create files",
+   "keys": [
+    "A"
+   ]
+  },
+  "mgr.cd --interactive": {
+   "desc": "Jump interactively",
+   "keys": [
+    "g space"
+   ]
+  },
+  "mgr.cd ~": {
+   "desc": "Go home",
+   "keys": [
+    "g h"
+   ]
+  },
+  "mgr.cd ~/.config": {
+   "desc": "Go to ~/.config",
+   "keys": [
+    "g c"
+   ]
+  },
+  "mgr.cd ~/Downloads": {
+   "desc": "Go to ~/Downloads",
+   "keys": [
+    "g d"
+   ]
+  },
+  "mgr.close": {
+   "desc": "Close the current tab, or quit if it's last",
+   "keys": [
+    "Ctrl+c"
+   ]
+  },
+  "mgr.copy dirpath": {
+   "desc": "Copy directory path",
+   "keys": [
+    "c d"
+   ]
+  },
+  "mgr.copy dirurl": {
+   "desc": "Copy directory URL",
+   "keys": [
+    "c D"
+   ]
+  },
+  "mgr.copy filename": {
+   "desc": "Copy filename",
+   "keys": [
+    "c f"
+   ]
+  },
+  "mgr.copy name_without_ext": {
+   "desc": "Copy filename without extension",
+   "keys": [
+    "c n"
+   ]
+  },
+  "mgr.copy path": {
+   "desc": "Copy file path",
+   "keys": [
+    "c c"
+   ]
+  },
+  "mgr.copy url": {
+   "desc": "Copy file URL",
+   "keys": [
+    "c C"
+   ]
+  },
+  "mgr.create": {
+   "desc": "Create a file (ends with / for directories)",
+   "keys": [
+    "a"
+   ]
+  },
+  "mgr.enter": {
+   "desc": "Enter the child directory",
+   "keys": [
+    "l",
+    "Right"
+   ]
+  },
+  "mgr.escape": {
+   "desc": "Exit visual mode, clear selection, or cancel search",
+   "keys": [
+    "Escape",
+    "Ctrl+["
+   ]
+  },
+  "mgr.escape --search": {
+   "desc": "Cancel the ongoing search",
+   "keys": [
+    "Ctrl+s"
+   ]
+  },
+  "mgr.filter --smart": {
+   "desc": "Filter files",
+   "keys": [
+    "f"
+   ]
+  },
+  "mgr.find --previous --smart": {
+   "desc": "Find previous file",
+   "keys": [
+    "?"
+   ]
+  },
+  "mgr.find --smart": {
+   "desc": "Find next file",
+   "keys": [
+    "/"
+   ]
+  },
+  "mgr.find_arrow": {
+   "desc": "Next found",
+   "keys": [
+    "n"
+   ]
+  },
+  "mgr.find_arrow --previous": {
+   "desc": "Previous found",
+   "keys": [
+    "N"
+   ]
+  },
+  "mgr.follow": {
+   "desc": "Follow hovered symlink",
+   "keys": [
+    "g f"
+   ]
+  },
+  "mgr.forward": {
+   "desc": "Forward to next directory",
+   "keys": [
+    "L"
+   ]
+  },
+  "mgr.hardlink": {
+   "desc": "Hardlink yanked files",
+   "keys": [
+    "Ctrl+-"
+   ]
+  },
+  "mgr.help": {
+   "desc": "Open help",
+   "keys": [
+    "~",
+    "F1"
+   ]
+  },
+  "mgr.hidden toggle": {
+   "desc": "Toggle the visibility of hidden files",
+   "keys": [
+    "."
+   ]
+  },
+  "mgr.leave": {
+   "desc": "Back to the parent directory",
+   "keys": [
+    "h",
+    "Left"
+   ]
+  },
+  "mgr.linemode btime": {
+   "desc": "Linemode: btime",
+   "keys": [
+    "m b"
+   ]
+  },
+  "mgr.linemode mtime": {
+   "desc": "Linemode: mtime",
+   "keys": [
+    "m m"
+   ]
+  },
+  "mgr.linemode none": {
+   "desc": "Linemode: none",
+   "keys": [
+    "m n"
+   ]
+  },
+  "mgr.linemode owner": {
+   "desc": "Linemode: owner",
+   "keys": [
+    "m o"
+   ]
+  },
+  "mgr.linemode permissions": {
+   "desc": "Linemode: permissions",
+   "keys": [
+    "m p"
+   ]
+  },
+  "mgr.linemode size": {
+   "desc": "Linemode: size",
+   "keys": [
+    "m s"
+   ]
+  },
+  "mgr.link": {
+   "desc": "Symlink the absolute path of yanked files",
+   "keys": [
+    "-"
+   ]
+  },
+  "mgr.link --relative": {
+   "desc": "Symlink the relative path of yanked files",
+   "keys": [
+    "_"
+   ]
+  },
+  "mgr.open": {
+   "desc": "Open selected files",
+   "keys": [
+    "o",
+    "Return"
+   ]
+  },
+  "mgr.open --interactive": {
+   "desc": "Open selected files interactively",
+   "keys": [
+    "O",
+    "Shift+Return"
+   ]
+  },
+  "mgr.paste": {
+   "desc": "Paste yanked files",
+   "keys": [
+    "p"
+   ]
+  },
+  "mgr.paste --force": {
+   "desc": "Paste yanked files (overwrite if the destination exists)",
+   "keys": [
+    "P"
+   ]
+  },
+  "mgr.plugin fzf": {
+   "desc": "Jump to a file/directory via fzf",
+   "keys": [
+    "z"
+   ]
+  },
+  "mgr.plugin trash": {
+   "desc": "Go to trash bin",
+   "keys": [
+    "g t"
+   ]
+  },
+  "mgr.plugin zoxide": {
+   "desc": "Jump to a directory via zoxide",
+   "keys": [
+    "Z"
+   ]
+  },
+  "mgr.quit": {
+   "desc": "Quit the process",
+   "keys": [
+    "q"
+   ]
+  },
+  "mgr.quit --no-cwd-file": {
+   "desc": "Quit without outputting cwd-file",
+   "keys": [
+    "Q"
+   ]
+  },
+  "mgr.remove": {
+   "desc": "Trash selected files",
+   "keys": [
+    "d"
+   ]
+  },
+  "mgr.remove --permanently": {
+   "desc": "Permanently delete selected files",
+   "keys": [
+    "D"
+   ]
+  },
+  "mgr.rename --cursor=before_ext": {
+   "desc": "Rename selected file(s)",
+   "keys": [
+    "r"
+   ]
+  },
+  "mgr.search --via=fd": {
+   "desc": "Search files by name via fd",
+   "keys": [
+    "s"
+   ]
+  },
+  "mgr.search --via=rg": {
+   "desc": "Search files by content via ripgrep",
+   "keys": [
+    "S"
+   ]
+  },
+  "mgr.seek -5": {
+   "desc": "Seek up 5 units in the preview",
+   "keys": [
+    "K"
+   ]
+  },
+  "mgr.seek 5": {
+   "desc": "Seek down 5 units in the preview",
+   "keys": [
+    "J"
+   ]
+  },
+  "mgr.shell --block --interactive": {
+   "desc": "Run a shell command (block until finishes)",
+   "keys": [
+    ":"
+   ]
+  },
+  "mgr.shell --interactive": {
+   "desc": "Run a shell command",
+   "keys": [
+    ";"
+   ]
+  },
+  "mgr.sort alphabetical --reverse=no": {
+   "desc": "Sort alphabetically",
+   "keys": [
+    ", a"
+   ]
+  },
+  "mgr.sort alphabetical --reverse=yes": {
+   "desc": "Sort alphabetically (reverse)",
+   "keys": [
+    ", A"
+   ]
+  },
+  "mgr.sort btime --reverse=no; linemode btime": {
+   "desc": "Sort by birth time",
+   "keys": [
+    ", b"
+   ]
+  },
+  "mgr.sort btime --reverse=yes; linemode btime": {
+   "desc": "Sort by birth time (reverse)",
+   "keys": [
+    ", B"
+   ]
+  },
+  "mgr.sort extension --reverse=no": {
+   "desc": "Sort by extension",
+   "keys": [
+    ", e"
+   ]
+  },
+  "mgr.sort extension --reverse=yes": {
+   "desc": "Sort by extension (reverse)",
+   "keys": [
+    ", E"
+   ]
+  },
+  "mgr.sort mtime --reverse=no; linemode mtime": {
+   "desc": "Sort by modified time",
+   "keys": [
+    ", m"
+   ]
+  },
+  "mgr.sort mtime --reverse=yes; linemode mtime": {
+   "desc": "Sort by modified time (reverse)",
+   "keys": [
+    ", M"
+   ]
+  },
+  "mgr.sort natural --reverse=no": {
+   "desc": "Sort naturally",
+   "keys": [
+    ", n"
+   ]
+  },
+  "mgr.sort natural --reverse=yes": {
+   "desc": "Sort naturally (reverse)",
+   "keys": [
+    ", N"
+   ]
+  },
+  "mgr.sort random --reverse=no": {
+   "desc": "Sort randomly",
+   "keys": [
+    ", r"
+   ]
+  },
+  "mgr.sort size --reverse=no; linemode size": {
+   "desc": "Sort by size",
+   "keys": [
+    ", s"
+   ]
+  },
+  "mgr.sort size --reverse=yes; linemode size": {
+   "desc": "Sort by size (reverse)",
+   "keys": [
+    ", S"
+   ]
+  },
+  "mgr.spot": {
+   "desc": "Spot hovered file",
+   "keys": [
+    "Tab"
+   ]
+  },
+  "mgr.suspend": {
+   "desc": "Suspend the process",
+   "keys": [
+    "Ctrl+z"
+   ]
+  },
+  "mgr.tab_create --current": {
+   "desc": "Create a new tab in CWD",
+   "keys": [
+    "t t"
+   ]
+  },
+  "mgr.tab_rename --interactive": {
+   "desc": "Rename current tab",
+   "keys": [
+    "t r"
+   ]
+  },
+  "mgr.tab_swap -1": {
+   "desc": "Swap current tab with previous tab",
+   "keys": [
+    "{"
+   ]
+  },
+  "mgr.tab_swap 1": {
+   "desc": "Swap current tab with next tab",
+   "keys": [
+    "}"
+   ]
+  },
+  "mgr.tab_switch -1 --relative": {
+   "desc": "Switch to previous tab",
+   "keys": [
+    "["
+   ]
+  },
+  "mgr.tab_switch 0": {
+   "desc": "Switch to first tab",
+   "keys": [
+    "1"
+   ]
+  },
+  "mgr.tab_switch 1": {
+   "desc": "Switch to second tab",
+   "keys": [
+    "2"
+   ]
+  },
+  "mgr.tab_switch 1 --relative": {
+   "desc": "Switch to next tab",
+   "keys": [
+    "]"
+   ]
+  },
+  "mgr.tab_switch 2": {
+   "desc": "Switch to third tab",
+   "keys": [
+    "3"
+   ]
+  },
+  "mgr.tab_switch 3": {
+   "desc": "Switch to fourth tab",
+   "keys": [
+    "4"
+   ]
+  },
+  "mgr.tab_switch 4": {
+   "desc": "Switch to fifth tab",
+   "keys": [
+    "5"
+   ]
+  },
+  "mgr.tab_switch 5": {
+   "desc": "Switch to sixth tab",
+   "keys": [
+    "6"
+   ]
+  },
+  "mgr.tab_switch 6": {
+   "desc": "Switch to seventh tab",
+   "keys": [
+    "7"
+   ]
+  },
+  "mgr.tab_switch 7": {
+   "desc": "Switch to eighth tab",
+   "keys": [
+    "8"
+   ]
+  },
+  "mgr.tab_switch 8": {
+   "desc": "Switch to ninth tab",
+   "keys": [
+    "9"
+   ]
+  },
+  "mgr.tasks:show": {
+   "desc": "Show task manager",
+   "keys": [
+    "w"
+   ]
+  },
+  "mgr.toggle; arrow 1": {
+   "desc": "Toggle the current selection state",
+   "keys": [
+    "space"
+   ]
+  },
+  "mgr.toggle_all": {
+   "desc": "Invert selection of all files",
+   "keys": [
+    "Ctrl+r"
+   ]
+  },
+  "mgr.toggle_all --state=on": {
+   "desc": "Select all files",
+   "keys": [
+    "Ctrl+a"
+   ]
+  },
+  "mgr.unyank": {
+   "desc": "Cancel the yank status",
+   "keys": [
+    "Y",
+    "X"
+   ]
+  },
+  "mgr.visual_mode": {
+   "desc": "Enter visual mode (selection mode)",
+   "keys": [
+    "v"
+   ]
+  },
+  "mgr.visual_mode --unset": {
+   "desc": "Enter visual mode (unset mode)",
+   "keys": [
+    "V"
+   ]
+  },
+  "mgr.yank": {
+   "desc": "Yank selected files (copy)",
+   "keys": [
+    "y"
+   ]
+  },
+  "mgr.yank --cut": {
+   "desc": "Yank selected files (cut)",
+   "keys": [
+    "x"
+   ]
+  }
+ }
+}

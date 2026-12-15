@@ -1,0 +1,7 @@
+[
+ {"id": "typing-15s", "title": "15 seconds", "goal": "Type as many words as you can in 15 seconds.", "why": "A short burst shows your top speed before fatigue.", "seconds": 15},
+ {"id": "typing-30s", "title": "30 seconds", "goal": "Type common English words for 30 seconds.", "why": "The standard short test; compare it day to day.", "seconds": 30},
+ {"id": "typing-25w", "title": "25 words", "goal": "Type 25 words as fast and cleanly as you can.", "why": "No clock pressure: the run ends on the last word.", "words": 25},
+ {"id": "typing-60s", "title": "60 seconds", "goal": "Keep a steady pace for a full minute.", "why": "A minute shows the speed you can hold, not just burst.", "seconds": 60},
+ {"id": "typing-sentences", "title": "Sentences", "goal": "Type real sentences, capitals and punctuation included, for 60 seconds.", "why": "Shift and punctuation slow most typists down; this finds out by how much.", "seconds": 60, "text": "sentences"}
+]

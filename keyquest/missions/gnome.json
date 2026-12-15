@@ -1,0 +1,228 @@
+[
+ {
+  "id": "gnome-clear-desktop",
+  "title": "Clear the desktop",
+  "goal": "Hide every window on this workspace to reach the desktop.",
+  "why": "Quick look at the desktop or a shared screen without closing a colcon build or rviz.",
+  "start": {
+   "ws": 1,
+   "windows": [
+    {
+     "id": "colcon",
+     "app": "terminator",
+     "title": "dev@robot1: ~/rover_ws",
+     "ws": 1
+    },
+    {
+     "id": "rviz",
+     "app": "rviz2",
+     "title": "RViz",
+     "ws": 1
+    },
+    {
+     "id": "docs",
+     "app": "brave",
+     "title": "Nav2 docs - Brave",
+     "ws": 1
+    }
+   ]
+  },
+  "check": {
+   "desktop_shown": true,
+   "visible": 0
+  },
+  "solution": [
+   "wm.show-desktop"
+  ],
+  "teaches": [
+   "wm.show-desktop"
+  ]
+ },
+ {
+  "id": "gnome-open-term-browser",
+  "title": "Open terminal and browser",
+  "goal": "Open a terminal and a browser on this workspace without touching the mouse.",
+  "why": "Fresh workspace for a new worktree: shell for colcon, browser for the Nav2 docs.",
+  "start": {
+   "ws": 1,
+   "windows": []
+  },
+  "check": {
+   "terminal": true,
+   "browser": true
+  },
+  "solution": {
+   "mine": [
+    "media.terminal",
+    "media.www"
+   ],
+   "stock": [
+    "media.terminal",
+    "shell.switch-to-application-1"
+   ]
+  },
+  "teaches": [
+   "media.terminal",
+   "media.www",
+   "shell.switch-to-application-1"
+  ]
+ },
+ {
+  "id": "gnome-max-min",
+  "title": "Maximize, then minimize",
+  "goal": "Maximize the focused RViz window, then minimize it.",
+  "why": "Give rviz the full screen to inspect a costmap, then get it out of the way while you edit mppi.yaml.",
+  "start": {
+   "ws": 1,
+   "windows": [
+    {
+     "id": "rviz",
+     "app": "rviz2",
+     "title": "RViz",
+     "ws": 1
+    },
+    {
+     "id": "editor",
+     "app": "code",
+     "title": "nav2_params.yaml - Visual Studio Code",
+     "ws": 1
+    }
+   ]
+  },
+  "check": {
+   "rviz_max": true,
+   "rviz_min": true,
+   "focused": "editor"
+  },
+  "solution": [
+   "wm.toggle-maximized",
+   "wm.minimize"
+  ],
+  "teaches": [
+   "wm.toggle-maximized",
+   "wm.minimize"
+  ]
+ },
+ {
+  "id": "gnome-follow-ws3",
+  "title": "Send window to workspace 3",
+  "goal": "Send the focused terminal to workspace 3 and go there with it.",
+  "why": "Park a long colcon build on its own workspace per worktree and follow it.",
+  "start": {
+   "ws": 1,
+   "windows": [
+    {
+     "id": "colcon",
+     "app": "terminator",
+     "title": "dev@robot1: ~/rover_ws",
+     "ws": 1
+    },
+    {
+     "id": "docs",
+     "app": "brave",
+     "title": "Nav2 docs - Brave",
+     "ws": 1
+    },
+    {
+     "id": "rviz",
+     "app": "rviz2",
+     "title": "RViz",
+     "ws": 2
+    }
+   ]
+  },
+  "check": {
+   "ws": 3,
+   "focused": "colcon",
+   "ws3": [
+    "colcon"
+   ]
+  },
+  "solution": {
+   "mine": [
+    "wm.move-to-workspace-3",
+    "wm.switch-to-workspace-3"
+   ],
+   "stock": [
+    "wm.move-to-workspace-right",
+    "wm.switch-to-workspace-right",
+    "wm.move-to-workspace-right",
+    "wm.switch-to-workspace-right"
+   ]
+  },
+  "teaches": [
+   "wm.move-to-workspace-3",
+   "wm.switch-to-workspace-3",
+   "wm.move-to-workspace-right",
+   "wm.switch-to-workspace-right"
+  ]
+ },
+ {
+  "id": "gnome-tile-pair",
+  "title": "Tile two windows side by side",
+  "goal": "Put the terminal on the right half and the editor on the left half.",
+  "why": "Edit nav2_params.yaml next to a running launch file without resizing by hand.",
+  "start": {
+   "ws": 1,
+   "windows": [
+    {
+     "id": "colcon",
+     "app": "terminator",
+     "title": "dev@robot1: ~/rover_ws",
+     "ws": 1
+    },
+    {
+     "id": "editor",
+     "app": "code",
+     "title": "nav2_params.yaml - Visual Studio Code",
+     "ws": 1
+    }
+   ]
+  },
+  "check": {
+   "colcon_tile": "right",
+   "editor_tile": "left"
+  },
+  "solution": [
+   "mutter.toggle-tiled-right",
+   "wm.switch-windows",
+   "mutter.toggle-tiled-left"
+  ],
+  "teaches": [
+   "mutter.toggle-tiled-left",
+   "mutter.toggle-tiled-right",
+   "wm.switch-windows"
+  ]
+ },
+ {
+  "id": "gnome-clip-second",
+  "title": "Paste an earlier clipboard entry",
+  "goal": "Open clipboard history and paste the second entry into the terminal.",
+  "why": "Recover the colcon build command copied before the last rosbag path.",
+  "start": {
+   "ws": 1,
+   "windows": [
+    {
+     "id": "colcon",
+     "app": "terminator",
+     "title": "dev@robot1: ~/rover_ws",
+     "ws": 1
+    }
+   ]
+  },
+  "check": {
+   "pasted": "colcon build --packages-select nav2_mppi_controller"
+  },
+  "solution": {
+   "mine": [
+    "custom.Clipboard history (clip-deck)",
+    {
+     "keys": "Alt+2"
+    }
+   ]
+  },
+  "teaches": [
+   "custom.Clipboard history (clip-deck)"
+  ]
+ }
+]
